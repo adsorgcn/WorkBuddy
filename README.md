@@ -220,7 +220,7 @@ Claude Code、Codex、CodeBuddy 命令行、Hermes、OpenClaw、豆包、Muse、
 
 第二家是 Apify。选题技能里的 `apify_wechat.py` 调 Apify 上的公众号采集器，多三样 wxrank 这条没接的：低粉爆文日榜（小号里阅读远超平时的文章，每条带这个号平时的阅读和倍率）、微信指数、文章留言；按词找号、搜文章、单篇阅读、一个号的历史发文（带头条阅读中位和每篇倍率）、正文、联想词也都有。接口国内能直连。按条计费，单价是美元：爆文榜每条 0.012、搜文章每篇 0.006、单篇数据每篇 0.03、微信指数每词 0.30，每次运行另收 0.05 启动费，每个命令都能用 `--max-usd` 封顶。注册：https://www.apify.com?fpr=tqio9f （这是我们的推广链接，免费套餐每月有 5 美元额度）。令牌在 Apify 后台的 API & Integrations 页建，写进用户主目录的 `.apify.env`，一行 `TOKEN=你的令牌`，脚本自己读，不要贴进任何对话。
 
-第三家是红狐（RedFoxHub）。它自己开了官方 MCP，照它官网的原话是「把新媒体数据接入你的 AI」，公众号之外，小红书、抖音、视频号、B 站、快手、头条、TikTok、X、YouTube、Instagram 也在里面。这条路不用我们的脚本，你的 Agent 照它官方 MCP 页直接接：https://redfox.hk/mcp 。钥匙在 https://redfox.hk/settings/api-keys 取，按次计费，价格以 https://redfox.hk/pricing 为准。没钥匙时它自己会告诉你去哪注册。
+第三家是红狐（RedFoxHub）。它自己开了官方 MCP，照它官网的原话是「把新媒体数据接入你的 AI」，公众号之外，小红书、抖音、视频号、B 站、快手、头条、TikTok、X、YouTube、Instagram 也在里面。这条路不用我们的脚本，你的 Agent 照它官方 MCP 页直接接：https://redfox.hk/mcp 。钥匙在 https://redfox.hk/settings/api-keys 取，按次计费，价格以 https://redfox.hk/pricing 为准。没钥匙时连不上，去取钥匙页注册拿一把就行。
 
 可选的第二笔钱：封面和配图想让 AI 直接出，接一个 OpenAI 兼容的出图接口，比如 apikey.fun 的 gpt-image-2。不接也行，专家会给你封面提示词，你自己出图。
 
@@ -350,6 +350,7 @@ Claude Code、Codex、CodeBuddy 命令行、Hermes、OpenClaw、豆包、Muse、
 
 每日清单的增减在 [UPDATES.md](UPDATES.md)，每个版本改了什么在 [发布页](https://github.com/adsorgcn/WorkBuddy/releases)。最近几版：
 
+- 2.3.73（2026-11-29）：推草稿箱：没有固定 IP 的，白名单直接填 0.0.0.0/0，IP 变了不用再加，也用不着借远程机 IP 的隧道；有固定 IP 的照旧填它的 IP。选题技能红狐这条路：没钥匙时红狐的远程地址直接拒绝连接，专家直接给你取钥匙页；有的客户端跑命令时读不到名字带 KEY 的环境变量，钥匙走客户端自己的 MCP 配置；红狐出错时返回里不标错，先看内容再说成没成。
 - 2.3.71（2026-11-29）：选题技能加第三条数据路红狐：有红狐钥匙的，直接接红狐官方 MCP，不经我们的脚本，公众号之外，小红书、抖音这些平台的爆文也能看。按次计费，调之前照样报价；没钥匙时它自己会告诉你去哪注册。
 - 2.3.65（2026-11-26）：Apify 这条路补三样：`accounts` 按词找公众号（名称、微信号、原始ID、主体、原创篇数）；`suggest` 看联想词；`history` 算出这个号头条的阅读中位和每篇的倍率，一次一毛钱就能对标一个号。采集器跑成功但没数据时把它给的原因打出来。
 - 2.3.64（2026-11-26）：选题技能加第二条数据路 Apify：`apify_wechat.py` 用你自己的 Apify 令牌调公众号采集器，新增低粉爆文日榜（带基线和倍率）、微信指数、留言，另有搜文章、单篇阅读、历史发文、正文。按条计费，跑之前报单价，`--max-usd` 封顶。wxrank 那条不变。

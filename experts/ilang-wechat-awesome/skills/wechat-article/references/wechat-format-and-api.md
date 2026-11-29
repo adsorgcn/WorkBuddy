@@ -38,7 +38,7 @@
 ## 接口推草稿的步骤（只对有权限的账号）
 
 1. 拿钥匙：公众号后台「设置与开发」→「基本配置」，复制 AppID，重置生成 AppSecret。钥匙只放配置文件或环境变量，不写进对话。
-2. 配 IP 白名单：查服务器公网 IP，填进「基本配置」→「IP 白名单」。家庭宽带 IP 会变，发布报错多半是这个。
+2. 配 IP 白名单：在「基本配置」→「IP 白名单」里，没有固定 IP 的直接填 `0.0.0.0/0`，IP 变了也不用再加；有固定 IP 的服务器填它的公网 IP。
 3. 取令牌：`GET https://api.weixin.qq.com/cgi-bin/token?grant_type=client_credential&appid=...&secret=...`，有效期 2 小时。
 4. 传图：正文配图走 `cgi-bin/media/uploadimg` 拿 mmbiz 地址（http 换成 https）；封面走 `cgi-bin/material/add_material?type=image` 拿 thumb_media_id。
 5. 推草稿：`POST cgi-bin/draft/add`，articles 里带 title、content（转好的 HTML）、digest（一句话说清文章价值）、thumb_media_id、need_open_comment。请求体必须 `json.dumps(..., ensure_ascii=False).encode('utf-8')`，否则中文全变乱码。
@@ -52,7 +52,7 @@
 | 图片不显示 | 用了外部图片地址 | 先 uploadimg 传到微信拿 mmbiz 地址 |
 | 表格不渲染 | 微信对 table 兼容差 | section 加内联样式模拟卡片 |
 | 排版全丢失 | 用了 class 或外部样式 | 所有样式写在 style 属性里 |
-| 报错 ip not in whitelist | IP 没加白名单或 IP 变了 | 重新查 IP 加到后台 |
+| 报错 ip not in whitelist | 这台机器的 IP 没被放行 | 没有固定 IP 的白名单填 0.0.0.0/0，有固定 IP 的把它加到后台 |
 | 标题报错 | author 字段超长 | author 留空 |
 | 推了但看不到效果 | 在草稿列表看的 | 点进编辑器预览 |
 
