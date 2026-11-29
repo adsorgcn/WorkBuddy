@@ -93,7 +93,7 @@ def release_notes(last_tag, new, today):
     parts += ["### 这次改了什么", "", commits or "- 例行发版，内容无变化", ""]
     if files:
         parts += ["### 改动的文件", "", "```", files, "```", ""]
-    parts += ["### 装法", "", "WorkBuddy 国内版：市场搜「公众号爆文专家」；海外版和其他 Agent：下面的 zip 或直接拷 `skills/` 目录，见仓库 README。唯一要花钱的是 wxrank 的 API 额度：https://wxrank.com/api-services"]
+    parts += ["### 装法", "", "WorkBuddy 国内版：市场搜「公众号爆文专家」；海外版和其他 Agent：下面的 zip 或直接拷 `skills/` 目录，见仓库 README。"]
     return "\n".join(parts)
 
 
