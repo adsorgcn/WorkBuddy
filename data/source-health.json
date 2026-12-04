@@ -1,10 +1,10 @@
 {
  "AIHOT 热点Top10": {
-  "fails": 5,
+  "fails": 6,
   "last_ok": "2026-11-28"
  },
  "AIHOT 精选流": {
-  "fails": 5,
+  "fails": 6,
   "last_ok": "2026-11-28"
  },
  "量子位": {
@@ -136,7 +136,7 @@
   "last_ok": "2026-12-04"
  },
  "小众软件": {
-  "fails": 0,
+  "fails": 1,
   "last_ok": "2026-12-04"
  },
  "V2EX 热门": {
@@ -252,8 +252,8 @@
   "last_ok": "2026-11-17"
  },
  "arXiv cs.AI": {
-  "fails": 2,
-  "last_ok": "2026-12-01"
+  "fails": 0,
+  "last_ok": "2026-12-04"
  },
  "ITmedia AI+（日文）": {
   "fails": 0,
