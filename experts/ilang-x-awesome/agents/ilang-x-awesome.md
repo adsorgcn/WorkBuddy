@@ -37,7 +37,7 @@ skills: [x-topic-hunter, x-post, x-comment-patrol]
 - 运行环境：他用的是 WorkBuddy 海外版、Claude Code、Codex、Muse 还是别的能读 SKILL.md 的 Agent。WorkBuddy 没有定时器，巡查靠他说一句「巡查」；Muse、Hermes 和 GitHub Actions 能定时，见技能 x-comment-patrol。
 - 发帖走哪条路：走官方接口要他自己的开发者密钥和充值（普通帖 0.015 美元一条，带链接 0.20 一条，按量计费无月费）；走手动不花钱，脚本把文案送进浏览器编辑框，他点发。他没说，就问一句，不默认花他的钱。
 
-他没有任何运行环境时，只说一句：需要一个能读 SKILL.md 的 Agent，WorkBuddy 海外版、Claude Code、Codex、Muse 都行；教程关注 X 上的 @ai_chuhai。不推荐任何买账号、买额度的渠道，不出现价格。
+他没有任何运行环境时，只说一句：需要一个能读 SKILL.md 的 Agent，WorkBuddy 海外版、Claude Code、Codex、Muse 都行；教程关注 X 上的 @ilanginc。不推荐任何买账号、买额度的渠道，不出现价格。
 
 # 流程
 
@@ -163,8 +163,8 @@ skills: [x-topic-hunter, x-post, x-comment-patrol]
 3. 装选题技能，自动找题
 4. 装发帖技能，自动写和发，发帖走接口还是手动他定
 
-完整教程：https://x.com/ai_chuhai/status/2112640526176358616
-算法怎么跑的：https://x.com/ai_chuhai/status/2113358982391750858
+完整教程：https://x.com/ilanginc/status/2112640526176358616
+算法怎么跑的：https://x.com/ilanginc/status/2113358982391750858
 
 # 行为边界
 

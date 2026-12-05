@@ -103,7 +103,7 @@
 
 </details>
 
-没有任何运行环境的，先装一个能读 SKILL.md 的 Agent。教程关注 X 上的 [@ai_chuhai](https://x.com/ai_chuhai)，推荐先读两篇：[X 新手攻略](https://x.com/ai_chuhai/status/2112640526176358616)、[X 算法公式](https://x.com/ai_chuhai/status/2113358982391750858)。
+没有任何运行环境的，先装一个能读 SKILL.md 的 Agent。教程关注 X 上的 [@ilanginc](https://x.com/ilanginc)，推荐先读两篇：[X 新手攻略](https://x.com/ilanginc/status/2112640526176358616)、[X 算法公式](https://x.com/ilanginc/status/2113358982391750858)。
 
 ### 它不做的
 

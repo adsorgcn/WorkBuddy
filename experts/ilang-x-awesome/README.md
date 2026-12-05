@@ -57,12 +57,12 @@ ilang-x-awesome/
 
 ## 推荐阅读
 
-- X 新手攻略：https://x.com/ai_chuhai/status/2112640526176358616
-- X 算法公式：https://x.com/ai_chuhai/status/2113358982391750858
+- X 新手攻略：https://x.com/ilanginc/status/2112640526176358616
+- X 算法公式：https://x.com/ilanginc/status/2113358982391750858
 
 ## 怎么装
 
-见仓库首页 README。没有运行环境的，需要一个能读 SKILL.md 的 Agent，WorkBuddy 海外版、Claude Code、Codex、Muse 都行；教程关注 X 上的 @ai_chuhai。
+见仓库首页 README。没有运行环境的，需要一个能读 SKILL.md 的 Agent，WorkBuddy 海外版、Claude Code、Codex、Muse 都行；教程关注 X 上的 @ilanginc。
 
 ## 许可
 

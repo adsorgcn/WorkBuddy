@@ -103,7 +103,7 @@ One command. You need an agent that reads SKILL.md: the international WorkBuddy,
 
 </details>
 
-No agent runtime yet? Install one that reads SKILL.md first. Tutorials: follow [@ai_chuhai](https://x.com/ai_chuhai) on X; start with [the X beginner guide](https://x.com/ai_chuhai/status/2112640526176358616) and [the X algorithm formula](https://x.com/ai_chuhai/status/2113358982391750858).
+No agent runtime yet? Install one that reads SKILL.md first. Tutorials: follow [@ilanginc](https://x.com/ilanginc) on X; start with [the X beginner guide](https://x.com/ilanginc/status/2112640526176358616) and [the X algorithm formula](https://x.com/ilanginc/status/2113358982391750858).
 
 ### What it never does
 
