@@ -1,0 +1,2562 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05 11:43",
+ "feed": "https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/data/hot/latest.json",
+ "how_to_use": "这是需求侧：今天各平台在聊什么。供给侧用你自己的 wxrank key 查公众号上这些题读了多少、爆没爆，两边对上才是题。platforms 是按标题相似度合并出来的候选数，不是已确认的同一事件，members 里有各源原标题，自己核。",
+ "rules": {
+  "per_source_cap": 3,
+  "fresh_hours": 72,
+  "date_titles": "dropped",
+  "digests": "exploded into items",
+  "cluster": "candidate merge by title similarity; zh 2-gram cosine, en word cosine, identical titles always merge, different version numbers never merge (incl. GPT-4 vs GPT-5), opposite wordings (跌破/突破 etc.) never merge, short names (zh < 5 chars, en < 2 words) merge only when identical",
+  "sort": "within each group: items within fresh_hours first, then more platforms first, then newest first; older items at the bottom",
+  "time": "MM-DD HH:MM in Asia/Shanghai; relative and date-only source times normalised"
+ },
+ "sources": {
+  "active": 81,
+  "total": 87,
+  "added": [
+   "NewsNow AIHOT"
+  ],
+  "disabled": [
+   "AIHOT 热点Top10",
+   "AIHOT 精选流"
+  ],
+  "revived": []
+ },
+ "hot_now": [
+  {
+   "title": "mavericks vs spurs",
+   "url": "https://trends.google.com/trending/rss?geo=GB",
+   "source": "Google Trends 英国",
+   "lang": "en",
+   "published": "12-05 11:20",
+   "time": "12-05 10:30",
+   "fetched": "2026-12-05",
+   "group": "热搜词",
+   "platforms": 4,
+   "sources": [
+    "Google Trends 台湾",
+    "Google Trends 新加坡",
+    "Google Trends 英国",
+    "Google Trends 香港"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "Google Trends 新加坡",
+     "title": "mavericks vs spurs",
+     "url": "https://trends.google.com/trending/rss?geo=SG"
+    },
+    {
+     "source": "Google Trends 台湾",
+     "title": "mavericks vs spurs",
+     "url": "https://trends.google.com/trending/rss?geo=TW"
+    },
+    {
+     "source": "Google Trends 香港",
+     "title": "mavericks vs spurs",
+     "url": "https://trends.google.com/trending/rss?geo=HK"
+    }
+   ]
+  },
+  {
+   "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34629890",
+   "source": "澎湃热榜",
+   "lang": "zh",
+   "published": "12-05 08:47",
+   "time": "12-05 07:44",
+   "fetched": "2026-12-05",
+   "group": "热榜",
+   "platforms": 4,
+   "sources": [
+    "NewsNow 卫星通讯社",
+    "NewsNow 腾讯新闻 综合早报",
+    "NewsNow 靠谱新闻",
+    "澎湃热榜"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "NewsNow 卫星通讯社",
+     "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
+     "url": "https://sputniknews.cn/20261205/1074497199.html"
+    },
+    {
+     "source": "NewsNow 腾讯新闻 综合早报",
+     "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
+     "url": "https://view.inews.qq.com/a/20261205A04LWM00"
+    },
+    {
+     "source": "NewsNow 靠谱新闻",
+     "title": "据报美军F-16战机在霍尔木兹海峡附近坠毁",
+     "url": "https://kaopu.news/story/2026-12-05/us-f16-crashes-near-hormuz-acbf11?utm_source=rss&utm_medium=feed"
+    }
+   ]
+  },
+  {
+   "title": "atlanta hawks vs 76ers match player stats",
+   "url": "https://trends.google.com/trending/rss?geo=GB",
+   "source": "Google Trends 英国",
+   "lang": "en",
+   "published": "12-05 10:30",
+   "time": "12-05 10:30",
+   "fetched": "2026-12-05",
+   "group": "热搜词",
+   "platforms": 3,
+   "sources": [
+    "Google Trends 新加坡",
+    "Google Trends 英国",
+    "Google Trends 香港"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "Google Trends 新加坡",
+     "title": "hawks vs 76ers",
+     "url": "https://trends.google.com/trending/rss?geo=SG"
+    },
+    {
+     "source": "Google Trends 香港",
+     "title": "hawks vs 76ers",
+     "url": "https://trends.google.com/trending/rss?geo=HK"
+    }
+   ]
+  },
+  {
+   "title": "OpenAI要求员工在IPO前将营收作为“北极星”指标",
+   "url": "https://www.36kr.com/newsflashes/4098651695973634",
+   "source": "36氪快讯",
+   "lang": "zh",
+   "published": "12-05 04:28",
+   "time": "12-05 04:28",
+   "fetched": "2026-12-05",
+   "group": "科技",
+   "platforms": 3,
+   "sources": [
+    "36氪快讯",
+    "cnBeta",
+    "新浪科技"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "新浪科技",
+     "title": "OpenAI 要求员工在IPO前将营收作为“北极星”指标",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffk5248828.shtml"
+    },
+    {
+     "source": "cnBeta",
+     "title": "OpenAI 要求员工在IPO前将营收作为“北极星”指标",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589380.htm"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic和OpenAI料将面临欧盟正式调查，涉AI智能体突破测试环境",
+   "url": "https://www.36kr.com/newsflashes/4098647848551425",
+   "source": "36氪快讯",
+   "lang": "zh",
+   "published": "12-05 04:28",
+   "time": "12-05 04:28",
+   "fetched": "2026-12-05",
+   "group": "科技",
+   "platforms": 3,
+   "sources": [
+    "36氪快讯",
+    "cnBeta",
+    "新浪科技"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "新浪科技",
+     "title": "Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473593.shtml"
+    },
+    {
+     "source": "cnBeta",
+     "title": "Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境",
+     "url": "https://www.cnbeta.com.tw/articles/tech/1589378.htm"
+    }
+   ]
+  },
+  {
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "published": "12-05 02:52",
+   "time": "12-05 02:52",
+   "fetched": "2026-12-05",
+   "group": "海外",
+   "platforms": 3,
+   "sources": [
+    "TechCrunch",
+    "The Verge",
+    "Wired"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "The Verge",
+     "title": "Jensen Huang’s testimony does not compute",
+     "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute"
+    },
+    {
+     "source": "Wired",
+     "title": "Jensen Huang’s Testimony Was an Embarrassment",
+     "url": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/"
+    }
+   ]
+  },
+  {
+   "title": "福建隧道火灾已致26人死亡",
+   "url": "https://m.baidu.com/s?word=%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E5%B7%B2%E8%87%B426%E4%BA%BA%E6%AD%BB%E4%BA%A1&sa=fyb_news",
+   "source": "百度热搜",
+   "lang": "zh",
+   "published": "",
+   "time": "",
+   "fetched": "2026-12-05",
+   "group": "热榜",
+   "platforms": 3,
+   "sources": [
+    "NewsNow 抖音",
+    "头条热榜",
+    "百度热搜"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "头条热榜",
+     "title": "福建隧道火灾致26死",
+     "url": "https://www.toutiao.com/trending/7715620620284985407/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715620620284985407%22%2C%22hot_board_impr_id%22%3A%22202612051143389949FFDEE837E01C24AE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E8%87%B426%E6%AD%BB%22%7D&rank=&style_id=40132&topic_id=7715620620284985407"
+    },
+    {
+     "source": "NewsNow 抖音",
+     "title": "福建隧道火灾已致26死",
+     "url": "https://www.douyin.com/hot/2781803"
+    }
+   ]
+  },
+  {
+   "title": "中国气象局启动重大气象灾害（暴雪、寒潮、强对流）四级应急响应",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34631847",
+   "source": "澎湃热榜",
+   "lang": "zh",
+   "published": "12-05 11:42",
+   "time": "12-05 11:42",
+   "fetched": "2026-12-05",
+   "group": "财经",
+   "platforms": 2,
+   "sources": [
+    "澎湃热榜",
+    "金十快讯"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "金十快讯",
+     "title": "中国气象局启动重大气象灾害（暴雪、寒潮、强对流）四级应急响应。",
+     "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjgyOTQyMw==&mid=2650532018&idx=1&sn=937df1712cec87b1b8b659074d9b8d67&chksm=bf0e0c55f1b4c17be6d4c95e49ab16239af3c9367cca16b9d731f3315d3058e63245e38c1bd6&scene=0&xtrack=1#rd"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic 公开预训练损失曲线，曝光 3 款未发布内部模型",
+   "url": "",
+   "source": "Readhub",
+   "lang": "zh",
+   "published": "12-05 10:55",
+   "time": "12-05 10:55",
+   "fetched": "2026-12-05",
+   "group": "科技",
+   "platforms": 2,
+   "sources": [
+    "NewsNow AIHOT",
+    "Readhub"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "Readhub",
+     "title": "刚刚，Anthropic 罕见公开损失曲线，曝光 3 代超强内部模型",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078340&idx=1&sn=28348ed12d823b8ff2fec28e153a8e2b"
+    },
+    {
+     "source": "NewsNow AIHOT",
+     "title": "Anthropic 公布从 Claude 1 到三款未发布内部模型的预训练损失曲线",
+     "url": "https://aihot.news/items/tpcry5pb2jm4nu8knltu1jm7y"
+    }
+   ]
+  },
+  {
+   "title": "Jensen Huang says White House sought donation for ballroom project",
+   "url": "https://flash.jin10.com/detail/20261205105553415800",
+   "source": "金十快讯",
+   "lang": "zh",
+   "published": "12-05 10:55",
+   "time": "12-05 10:55",
+   "fetched": "2026-12-05",
+   "group": "财经",
+   "platforms": 2,
+   "sources": [
+    "NewsNow MKTNews 快讯",
+    "金十快讯"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "NewsNow MKTNews 快讯",
+     "title": "Jensen Huang says White House sought donation for ballroom project",
+     "url": "https://mktnews.net/flashDetail.html?id=01a24421-28c4-7bbc-ad9f-2f75411a10e9"
+    }
+   ]
+  },
+  {
+   "title": "Trump targets California forests and peak in latest renaming move",
+   "url": "https://flash.jin10.com/detail/20261205104904417800",
+   "source": "金十快讯",
+   "lang": "zh",
+   "published": "12-05 10:49",
+   "time": "12-05 10:49",
+   "fetched": "2026-12-05",
+   "group": "财经",
+   "platforms": 2,
+   "sources": [
+    "NewsNow MKTNews 快讯",
+    "金十快讯"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "NewsNow MKTNews 快讯",
+     "title": "Trump targets California forests and peak in latest renaming move",
+     "url": "https://mktnews.net/flashDetail.html?id=01a2441a-eb21-7bbc-ad9f-224113913d36"
+    }
+   ]
+  },
+  {
+   "title": "Huang says he was unaware of key matters inside NVIDIA",
+   "url": "https://flash.jin10.com/detail/20261205104430913800",
+   "source": "金十快讯",
+   "lang": "zh",
+   "published": "12-05 10:44",
+   "time": "12-05 10:44",
+   "fetched": "2026-12-05",
+   "group": "财经",
+   "platforms": 2,
+   "sources": [
+    "NewsNow MKTNews 快讯",
+    "金十快讯"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "NewsNow MKTNews 快讯",
+     "title": "Huang says he was unaware of key matters inside NVIDIA",
+     "url": "https://mktnews.net/flashDetail.html?id=01a24416-bed7-7bbc-ad9f-1da417d4afc9"
+    }
+   ]
+  },
+  {
+   "title": "英伟达 CEO 黄仁勋披露公司交易决策机制：每年评估 50 至 100 家公司",
+   "url": "https://www.ithome.com/1/037/369.htm",
+   "source": "IT之家",
+   "lang": "zh",
+   "published": "12-05 10:36",
+   "time": "12-05 10:36",
+   "fetched": "2026-12-05",
+   "group": "AI",
+   "platforms": 2,
+   "sources": [
+    "IT之家",
+    "NewsNow AIHOT"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "NewsNow AIHOT",
+     "title": "黄仁勋披露英伟达每年评估 50 至 100 家公司的交易决策机制",
+     "url": "https://aihot.news/items/xd6ae1puwj3rlzidvhtelxxky"
+    }
+   ]
+  },
+  {
+   "title": "美媒：与中国有关联黑客利用AI入侵美政府机构",
+   "url": "https://www.zaochenbao.com/news/china/202612/0586760.html",
+   "source": "NewsNow 联合早报",
+   "lang": "zh",
+   "published": "12-05 10:36",
+   "time": "12-05 09:30",
+   "fetched": "2026-12-05",
+   "group": "热榜",
+   "platforms": 2,
+   "sources": [
+    "NewsNow 联合早报",
+    "NewsNow 靠谱新闻"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "NewsNow 靠谱新闻",
+     "title": "美媒称与中国有关联黑客借AI入侵美政府机密网络",
+     "url": "https://kaopu.news/story/2026-12-05/china-linked-hackers-use-ai-target-us-agencies-d30af1?utm_source=rss&utm_medium=feed"
+    }
+   ]
+  },
+  {
+   "title": "沈海高速一隧道内发生交通事故，已致 26 人死亡，具体情况如何？隧道内发生事故该如何逃生？",
+   "url": "https://api.zhihu.com/questions/2112483284211069254",
+   "source": "知乎热榜",
+   "lang": "zh",
+   "published": "12-05 09:47",
+   "time": "12-05 09:47",
+   "fetched": "2026-12-05",
+   "group": "热榜",
+   "platforms": 2,
+   "sources": [
+    "澎湃热榜",
+    "知乎热榜"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "澎湃热榜",
+     "title": "沈海高速一隧道发生事故致22死",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34630503"
+    }
+   ]
+  },
+  {
+   "title": "比尔 · 盖茨警告美国国会：AI 或使大规模生物恐怖袭击成为可能",
+   "url": "https://www.ithome.com/1/037/359.htm",
+   "source": "IT之家",
+   "lang": "zh",
+   "published": "12-05 09:30",
+   "time": "12-05 09:30",
+   "fetched": "2026-12-05",
+   "group": "AI",
+   "platforms": 2,
+   "sources": [
+    "IT之家",
+    "NewsNow AIHOT"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "NewsNow AIHOT",
+     "title": "比尔·盖茨致信美国国会，警告 AI 或使大规模生物恐怖袭击成为可能",
+     "url": "https://aihot.news/items/t3s4s911ur9dbhikd1tauo0ln"
+    }
+   ]
+  },
+  {
+   "title": "Bitcoin Fell Below $50,000 on Cybersecurity Fears",
+   "url": "https://www.theinformation.com/briefings/bitcoin-fell-50-000-cybersecurity-fears",
+   "source": "The Information",
+   "lang": "en",
+   "published": "12-05 08:03",
+   "time": "12-05 04:45",
+   "fetched": "2026-12-05",
+   "group": "AI",
+   "platforms": 2,
+   "sources": [
+    "Google News AI（英文）",
+    "The Information"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "Google News AI（英文）",
+     "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears - Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYk40TUFRb1lQNTF6LXJjalh5QU9ETmxsM082am92SkdXd2Fmcm1idWpVTlZnbHFMd1JHSW82UWtZeWVQTWxlSFVvZmFuc2duYTdnNkpZSUV6cVlKRV9nSno2ZlBsSXZLR0oxeGhDSG0yNmtUUnNBVnRrNHgxVGFqS2JNWmZLNXhoN3FsUWE3eWJFS2ppTVR4QXpBVTFHRndBM3NvOW9YeUhBS093?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+   "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "lang": "en",
+   "published": "12-05 05:14",
+   "time": "12-05 05:14",
+   "fetched": "2026-12-05",
+   "group": "AI",
+   "platforms": 2,
+   "sources": [
+    "BBC Technology",
+    "Google News AI（英文）"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "Google News AI（英文）",
+     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns - BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6S0h5TkF2WHhrbUdzb0RrVFdpYm9MLXRDbWtIS1pzLVBkeThLV0NJRVU4UVVvVlIzVlRsTXROaU03STkyaUphZ000ODFmcWI4QkNVQkFKVXBYYkU?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "风生水起",
+   "url": "https://v.qq.com/x/cover/mzc002009mpc3y6.html",
+   "source": "NewsNow 腾讯视频 热搜榜",
+   "lang": "zh",
+   "published": "12-05 00:00",
+   "time": "12-05 00:00",
+   "fetched": "2026-12-05",
+   "group": "热榜",
+   "platforms": 2,
+   "sources": [
+    "NewsNow 爱奇艺 热播榜",
+    "NewsNow 腾讯视频 热搜榜"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "NewsNow 爱奇艺 热播榜",
+     "title": "风生水起",
+     "url": "https://www.iqiyi.com/v_hzb9amhrv8.html"
+    }
+   ]
+  },
+  {
+   "title": "伟大的长征",
+   "url": "https://v.qq.com/x/cover/mzc00200p1ilkw3.html",
+   "source": "NewsNow 腾讯视频 热搜榜",
+   "lang": "zh",
+   "published": "12-05 00:00",
+   "time": "12-05 00:00",
+   "fetched": "2026-12-05",
+   "group": "热榜",
+   "platforms": 2,
+   "sources": [
+    "NewsNow 爱奇艺 热播榜",
+    "NewsNow 腾讯视频 热搜榜"
+   ],
+   "merge": "candidate",
+   "members": [
+    {
+     "source": "NewsNow 爱奇艺 热播榜",
+     "title": "伟大的长征",
+     "url": "https://www.iqiyi.com/v_1jm50v4hx7c.html"
+    }
+   ]
+  }
+ ],
+ "groups": {
+  "AI": [
+   {
+    "title": "英伟达 CEO 黄仁勋披露公司交易决策机制：每年评估 50 至 100 家公司",
+    "url": "https://www.ithome.com/1/037/369.htm",
+    "source": "IT之家",
+    "lang": "zh",
+    "published": "12-05 10:36",
+    "time": "12-05 10:36",
+    "fetched": "2026-12-05",
+    "group": "AI",
+    "platforms": 2,
+    "sources": [
+     "IT之家",
+     "NewsNow AIHOT"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "NewsNow AIHOT",
+      "title": "黄仁勋披露英伟达每年评估 50 至 100 家公司的交易决策机制",
+      "url": "https://aihot.news/items/xd6ae1puwj3rlzidvhtelxxky"
+     }
+    ]
+   },
+   {
+    "title": "比尔 · 盖茨警告美国国会：AI 或使大规模生物恐怖袭击成为可能",
+    "url": "https://www.ithome.com/1/037/359.htm",
+    "source": "IT之家",
+    "lang": "zh",
+    "published": "12-05 09:30",
+    "time": "12-05 09:30",
+    "fetched": "2026-12-05",
+    "group": "AI",
+    "platforms": 2,
+    "sources": [
+     "IT之家",
+     "NewsNow AIHOT"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "NewsNow AIHOT",
+      "title": "比尔·盖茨致信美国国会，警告 AI 或使大规模生物恐怖袭击成为可能",
+      "url": "https://aihot.news/items/t3s4s911ur9dbhikd1tauo0ln"
+     }
+    ]
+   },
+   {
+    "title": "Bitcoin Fell Below $50,000 on Cybersecurity Fears",
+    "url": "https://www.theinformation.com/briefings/bitcoin-fell-50-000-cybersecurity-fears",
+    "source": "The Information",
+    "lang": "en",
+    "published": "12-05 08:03",
+    "time": "12-05 04:45",
+    "fetched": "2026-12-05",
+    "group": "AI",
+    "platforms": 2,
+    "sources": [
+     "Google News AI（英文）",
+     "The Information"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "Google News AI（英文）",
+      "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYk40TUFRb1lQNTF6LXJjalh5QU9ETmxsM082am92SkdXd2Fmcm1idWpVTlZnbHFMd1JHSW82UWtZeWVQTWxlSFVvZmFuc2duYTdnNkpZSUV6cVlKRV9nSno2ZlBsSXZLR0oxeGhDSG0yNmtUUnNBVnRrNHgxVGFqS2JNWmZLNXhoN3FsUWE3eWJFS2ppTVR4QXpBVTFHRndBM3NvOW9YeUhBS093?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "12-05 05:14",
+    "time": "12-05 05:14",
+    "fetched": "2026-12-05",
+    "group": "AI",
+    "platforms": 2,
+    "sources": [
+     "BBC Technology",
+     "Google News AI（英文）"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "Google News AI（英文）",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6S0h5TkF2WHhrbUdzb0RrVFdpYm9MLXRDbWtIS1pzLVBkeThLV0NJRVU4UVVvVlIzVlRsTXROaU03STkyaUphZ000ODFmcWI4QkNVQkFKVXBYYkU?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "Bitcoin hits two-year low over AI encryption fears",
+    "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "12-04 18:09",
+    "time": "12-04 18:09",
+    "fetched": "2026-12-05",
+    "group": "AI",
+    "platforms": 2,
+    "sources": [
+     "BBC Technology",
+     "Google News AI（英文）"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "Google News AI（英文）",
+      "title": "Bitcoin hits two-year low over AI encryption fears - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11cHUyTVNrUjJLQ1N2c241LXZIZmFMSDBnR0NQd1lhc2s0UXZkanJ5Y0gzR1BDNHYteGdxVl9SMEtpemN1MFY2UkFybVotbUdsS2dNY1h1Z2l0aXc?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+    "url": "https://www.qbitai.com/2026/12/514935.html",
+    "source": "量子位",
+    "lang": "zh",
+    "published": "12-04 15:40",
+    "time": "12-04 14:24",
+    "fetched": "2026-12-05",
+    "group": "AI",
+    "platforms": 2,
+    "sources": [
+     "量子位",
+     "雷峰网"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "雷峰网",
+      "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+      "url": "https://www.leiphone.com/category/industrynews/zsTsif3G5uJLZLse.html"
+     }
+    ]
+   },
+   {
+    "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+    "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
+    "lang": "zh",
+    "published": "12-05 19:09",
+    "time": "12-05 19:09",
+    "fetched": "2026-12-05",
+    "group": "AI",
+    "platforms": 1,
+    "sources": [
+     "InfoQ 中文"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+    "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
+    "lang": "zh",
+    "published": "12-05 19:00",
+    "time": "12-05 19:00",
+    "fetched": "2026-12-05",
+    "group": "AI",
+    "platforms": 1,
+    "sources": [
+     "InfoQ 中文"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+    "url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
+    "source": "InfoQ 中文",
+    "lang": "zh",
+    "published": "12-05 18:00",
+    "time": "12-05 18:00",
+    "fetched": "2026-12-05",
+    "group": "AI",
+    "platforms": 1,
+    "sources": [
+     "InfoQ 中文"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "微软纳德拉演示零代码氛围编程打造 Win11 待办应用",
+    "url": "https://aihot.news/items/htclmkmx1dzv9s2zffa6dg6t2",
+    "source": "NewsNow AIHOT",
+    "lang": "zh",
+    "published": "12-05 10:38",
+    "time": "12-05 10:38",
+    "fetched": "2026-12-05",
+    "group": "AI",
+    "platforms": 1,
+    "sources": [
+     "NewsNow AIHOT"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "Axios AI+SF Summit: AI's potential and perils collide - Axios",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeXhGZ0hwUnpBa2VtN3dvandvUTc3TDBzeE1oUUExWkhYdGY5VlhOak1INjllUWNNWWg5ZExoRTdRa0M1a0lYeUlsSExDUEk3cmNJanlSRldBRHVWZDc5cnR6S1RhODhDdWNJdzl3ZWpzSjktWmd1dUJNMWI1REFDUg?oc=5",
+    "source": "Google News AI（英文）",
+    "lang": "en",
+    "published": "12-05 10:28",
+    "time": "12-05 10:28",
+    "fetched": "2026-12-05",
+    "group": "AI",
+    "platforms": 1,
+    "sources": [
+     "Google News AI（英文）"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "'Irresponsible' not to pursue EU ties and King's 'Machina Carta' to curb AI - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sYzlnbjhkSU83eGR4VklYbTRVRWtRV0xleFBval8ySlJvRTQwangxUFVLc2I0UGpDd2hBb1J0N3VQYy1HUE1jMlBoZUx6MWdFSWJ5TldwaTM3anM?oc=5",
+    "source": "Google News AI（英文）",
+    "lang": "en",
+    "published": "12-05 10:22",
+    "time": "12-05 10:22",
+    "fetched": "2026-12-05",
+    "group": "AI",
+    "platforms": 1,
+    "sources": [
+     "Google News AI（英文）"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRkVBaFZHQmxhSDJnekttMGdkaWtWWU1tRkJHVGttaXpyUnlacU1leHZLWHI2Q25UM1ZPeVBuMk00VHFzNk1pMUdxQ1NWWGN6RzA0UVgzRk40UXpLaVJVUmtEV1pqblpOa215dG5CM0RwVlJHekxOcEFldzl0S2U5OGc2Zk50RkRRUnViU04yLXdMaDZOb2ZDalU0VnM?oc=5",
+    "source": "Google News AI（英文）",
+    "lang": "en",
+    "published": "12-05 10:15",
+    "time": "12-05 10:15",
+    "fetched": "2026-12-05",
+    "group": "AI",
+    "platforms": 1,
+    "sources": [
+     "Google News AI（英文）"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+    "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
+    "source": "NewsNow AIHOT",
+    "lang": "zh",
+    "published": "12-05 09:29",
+    "time": "12-05 09:29",
+    "fetched": "2026-12-05",
+    "group": "AI",
+    "platforms": 1,
+    "sources": [
+     "NewsNow AIHOT"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+    "source": "ITmedia AI+（日文）",
+    "lang": "ja",
+    "published": "12-05 07:00",
+    "time": "12-05 07:00",
+    "fetched": "2026-12-05",
+    "group": "AI",
+    "platforms": 1,
+    "sources": [
+     "ITmedia AI+（日文）"
+    ],
+    "merge": "candidate",
+    "members": []
+   }
+  ],
+  "科技": [
+   {
+    "title": "OpenAI要求员工在IPO前将营收作为“北极星”指标",
+    "url": "https://www.36kr.com/newsflashes/4098651695973634",
+    "source": "36氪快讯",
+    "lang": "zh",
+    "published": "12-05 04:28",
+    "time": "12-05 04:28",
+    "fetched": "2026-12-05",
+    "group": "科技",
+    "platforms": 3,
+    "sources": [
+     "36氪快讯",
+     "cnBeta",
+     "新浪科技"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "新浪科技",
+      "title": "OpenAI 要求员工在IPO前将营收作为“北极星”指标",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffk5248828.shtml"
+     },
+     {
+      "source": "cnBeta",
+      "title": "OpenAI 要求员工在IPO前将营收作为“北极星”指标",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589380.htm"
+     }
+    ]
+   },
+   {
+    "title": "Anthropic和OpenAI料将面临欧盟正式调查，涉AI智能体突破测试环境",
+    "url": "https://www.36kr.com/newsflashes/4098647848551425",
+    "source": "36氪快讯",
+    "lang": "zh",
+    "published": "12-05 04:28",
+    "time": "12-05 04:28",
+    "fetched": "2026-12-05",
+    "group": "科技",
+    "platforms": 3,
+    "sources": [
+     "36氪快讯",
+     "cnBeta",
+     "新浪科技"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "新浪科技",
+      "title": "Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473593.shtml"
+     },
+     {
+      "source": "cnBeta",
+      "title": "Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1589378.htm"
+     }
+    ]
+   },
+   {
+    "title": "Anthropic 公开预训练损失曲线，曝光 3 款未发布内部模型",
+    "url": "",
+    "source": "Readhub",
+    "lang": "zh",
+    "published": "12-05 10:55",
+    "time": "12-05 10:55",
+    "fetched": "2026-12-05",
+    "group": "科技",
+    "platforms": 2,
+    "sources": [
+     "NewsNow AIHOT",
+     "Readhub"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "Readhub",
+      "title": "刚刚，Anthropic 罕见公开损失曲线，曝光 3 代超强内部模型",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078340&idx=1&sn=28348ed12d823b8ff2fec28e153a8e2b"
+     },
+     {
+      "source": "NewsNow AIHOT",
+      "title": "Anthropic 公布从 Claude 1 到三款未发布内部模型的预训练损失曲线",
+      "url": "https://aihot.news/items/tpcry5pb2jm4nu8knltu1jm7y"
+     }
+    ]
+   },
+   {
+    "title": "怎样看待腾讯向员工致歉，取消对外部模型额度比例限制，承认前期调研不充分？",
+    "url": "https://api.zhihu.com/questions/2112311755045070718",
+    "source": "知乎热榜",
+    "lang": "zh",
+    "published": "12-04 22:26",
+    "time": "12-04 22:26",
+    "fetched": "2026-12-05",
+    "group": "科技",
+    "platforms": 2,
+    "sources": [
+     "新浪科技",
+     "知乎热榜"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "新浪科技",
+      "title": "腾讯向员工致歉：取消对外部模型额度比例限制，承认前期调研不充分",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayurs2112336.shtml"
+     }
+    ]
+   },
+   {
+    "title": "MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
+    "url": "http://www.geekpark.net/news/374873",
+    "source": "极客公园",
+    "lang": "zh",
+    "published": "12-04 14:11",
+    "time": "12-04 08:48",
+    "fetched": "2026-12-05",
+    "group": "科技",
+    "platforms": 2,
+    "sources": [
+     "开源中国",
+     "极客公园"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "开源中国",
+      "title": "DeepSeek 发布开源 AI 风险管控文件",
+      "url": "https://www.oschina.net/news/504061"
+     }
+    ]
+   },
+   {
+    "title": "VoidStation 推出客厅娱乐 Linux 发行版",
+    "url": "",
+    "source": "Readhub",
+    "lang": "zh",
+    "published": "12-05 11:40",
+    "time": "12-05 11:40",
+    "fetched": "2026-12-05",
+    "group": "科技",
+    "platforms": 1,
+    "sources": [
+     "Readhub"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "Readhub",
+      "title": "VoidStation 把 Linux 娱乐体验搬进客厅",
+      "url": "https://www.itbear.com.cn/html/2026-12/1613180.html"
+     },
+     {
+      "source": "Readhub",
+      "title": "Linux 发行版 VoidStation 公布：专为客厅娱乐打造，采用磁贴风格界面",
+      "url": "https://www.ithome.com/1/037/341.htm"
+     }
+    ]
+   },
+   {
+    "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+    "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+    "source": "阮一峰周刊",
+    "lang": "zh",
+    "published": "12-05 11:31",
+    "time": "12-05 11:31",
+    "fetched": "2026-12-05",
+    "group": "科技",
+    "platforms": 1,
+    "sources": [
+     "阮一峰周刊"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "阮一峰周刊",
+      "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
+      "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html"
+     },
+     {
+      "source": "阮一峰周刊",
+      "title": "科技爱好者周刊（第 420 期）：最分心的一年",
+      "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html"
+     }
+    ]
+   },
+   {
+    "title": "消息称Bally清空总部员工将转型授权模式|贵圈",
+    "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkcaakt4728095.shtml",
+    "source": "新浪科技",
+    "lang": "zh",
+    "published": "12-05 11:10",
+    "time": "12-05 11:10",
+    "fetched": "2026-12-05",
+    "group": "科技",
+    "platforms": 1,
+    "sources": [
+     "新浪科技"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "路透社：英伟达 CEO 黄仁勋 12 月 10 日将再赴国会作证",
+    "url": "https://www.ithome.com/1/037/375.htm",
+    "source": "IT之家",
+    "lang": "zh",
+    "published": "12-05 11:07",
+    "time": "12-05 11:07",
+    "fetched": "2026-12-05",
+    "group": "科技",
+    "platforms": 1,
+    "sources": [
+     "IT之家"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "卡普空内地首家官方直营周边旗舰店“上海卡普空中心”将于 12 月 14 日停止营业",
+    "url": "https://www.ithome.com/1/037/374.htm",
+    "source": "IT之家",
+    "lang": "zh",
+    "published": "12-05 11:07",
+    "time": "12-05 11:07",
+    "fetched": "2026-12-05",
+    "group": "科技",
+    "platforms": 1,
+    "sources": [
+     "IT之家"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "LoopTitan 研究：同预算下 Looped MoE 参数复用几无收益",
+    "url": "",
+    "source": "Readhub",
+    "lang": "zh",
+    "published": "12-05 10:55",
+    "time": "12-05 10:55",
+    "fetched": "2026-12-05",
+    "group": "科技",
+    "platforms": 1,
+    "sources": [
+     "Readhub"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "Readhub",
+      "title": "LoopTitan 逐层拆开爆火的 Looped MoE，参数复用几乎没出力",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078316&idx=2&sn=066d9b373a6eaa84e192c1076b06da97"
+     }
+    ]
+   },
+   {
+    "title": "台积电回应“对美投资追加 1000 亿美元”：未新增投资承诺",
+    "url": "https://www.ithome.com/1/037/373.htm",
+    "source": "IT之家",
+    "lang": "zh",
+    "published": "12-05 10:55",
+    "time": "12-05 10:55",
+    "fetched": "2026-12-05",
+    "group": "科技",
+    "platforms": 1,
+    "sources": [
+     "IT之家"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "饶毅质疑颜宁：论文出现不可解释的问题，可请委员会调查",
+    "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkazwca5042466.shtml",
+    "source": "新浪科技",
+    "lang": "zh",
+    "published": "12-05 10:03",
+    "time": "12-05 10:03",
+    "fetched": "2026-12-05",
+    "group": "科技",
+    "platforms": 1,
+    "sources": [
+     "新浪科技"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "用了 AI 之后，我变得不幸福了",
+    "url": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "lang": "zh",
+    "published": "12-05 10:03",
+    "time": "12-05 10:03",
+    "fetched": "2026-12-05",
+    "group": "科技",
+    "platforms": 1,
+    "sources": [
+     "爱范儿"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+    "url": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
+    "source": "爱范儿",
+    "lang": "zh",
+    "published": "12-05 08:28",
+    "time": "12-05 08:28",
+    "fetched": "2026-12-05",
+    "group": "科技",
+    "platforms": 1,
+    "sources": [
+     "爱范儿"
+    ],
+    "merge": "candidate",
+    "members": []
+   }
+  ],
+  "热榜": [
+   {
+    "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34629890",
+    "source": "澎湃热榜",
+    "lang": "zh",
+    "published": "12-05 08:47",
+    "time": "12-05 07:44",
+    "fetched": "2026-12-05",
+    "group": "热榜",
+    "platforms": 4,
+    "sources": [
+     "NewsNow 卫星通讯社",
+     "NewsNow 腾讯新闻 综合早报",
+     "NewsNow 靠谱新闻",
+     "澎湃热榜"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "NewsNow 卫星通讯社",
+      "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
+      "url": "https://sputniknews.cn/20261205/1074497199.html"
+     },
+     {
+      "source": "NewsNow 腾讯新闻 综合早报",
+      "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
+      "url": "https://view.inews.qq.com/a/20261205A04LWM00"
+     },
+     {
+      "source": "NewsNow 靠谱新闻",
+      "title": "据报美军F-16战机在霍尔木兹海峡附近坠毁",
+      "url": "https://kaopu.news/story/2026-12-05/us-f16-crashes-near-hormuz-acbf11?utm_source=rss&utm_medium=feed"
+     }
+    ]
+   },
+   {
+    "title": "福建隧道火灾已致26人死亡",
+    "url": "https://m.baidu.com/s?word=%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E5%B7%B2%E8%87%B426%E4%BA%BA%E6%AD%BB%E4%BA%A1&sa=fyb_news",
+    "source": "百度热搜",
+    "lang": "zh",
+    "published": "",
+    "time": "",
+    "fetched": "2026-12-05",
+    "group": "热榜",
+    "platforms": 3,
+    "sources": [
+     "NewsNow 抖音",
+     "头条热榜",
+     "百度热搜"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "头条热榜",
+      "title": "福建隧道火灾致26死",
+      "url": "https://www.toutiao.com/trending/7715620620284985407/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715620620284985407%22%2C%22hot_board_impr_id%22%3A%22202612051143389949FFDEE837E01C24AE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E8%87%B426%E6%AD%BB%22%7D&rank=&style_id=40132&topic_id=7715620620284985407"
+     },
+     {
+      "source": "NewsNow 抖音",
+      "title": "福建隧道火灾已致26死",
+      "url": "https://www.douyin.com/hot/2781803"
+     }
+    ]
+   },
+   {
+    "title": "美媒：与中国有关联黑客利用AI入侵美政府机构",
+    "url": "https://www.zaochenbao.com/news/china/202612/0586760.html",
+    "source": "NewsNow 联合早报",
+    "lang": "zh",
+    "published": "12-05 10:36",
+    "time": "12-05 09:30",
+    "fetched": "2026-12-05",
+    "group": "热榜",
+    "platforms": 2,
+    "sources": [
+     "NewsNow 联合早报",
+     "NewsNow 靠谱新闻"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "NewsNow 靠谱新闻",
+      "title": "美媒称与中国有关联黑客借AI入侵美政府机密网络",
+      "url": "https://kaopu.news/story/2026-12-05/china-linked-hackers-use-ai-target-us-agencies-d30af1?utm_source=rss&utm_medium=feed"
+     }
+    ]
+   },
+   {
+    "title": "沈海高速一隧道内发生交通事故，已致 26 人死亡，具体情况如何？隧道内发生事故该如何逃生？",
+    "url": "https://api.zhihu.com/questions/2112483284211069254",
+    "source": "知乎热榜",
+    "lang": "zh",
+    "published": "12-05 09:47",
+    "time": "12-05 09:47",
+    "fetched": "2026-12-05",
+    "group": "热榜",
+    "platforms": 2,
+    "sources": [
+     "澎湃热榜",
+     "知乎热榜"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "澎湃热榜",
+      "title": "沈海高速一隧道发生事故致22死",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34630503"
+     }
+    ]
+   },
+   {
+    "title": "风生水起",
+    "url": "https://v.qq.com/x/cover/mzc002009mpc3y6.html",
+    "source": "NewsNow 腾讯视频 热搜榜",
+    "lang": "zh",
+    "published": "12-05 00:00",
+    "time": "12-05 00:00",
+    "fetched": "2026-12-05",
+    "group": "热榜",
+    "platforms": 2,
+    "sources": [
+     "NewsNow 爱奇艺 热播榜",
+     "NewsNow 腾讯视频 热搜榜"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "NewsNow 爱奇艺 热播榜",
+      "title": "风生水起",
+      "url": "https://www.iqiyi.com/v_hzb9amhrv8.html"
+     }
+    ]
+   },
+   {
+    "title": "伟大的长征",
+    "url": "https://v.qq.com/x/cover/mzc00200p1ilkw3.html",
+    "source": "NewsNow 腾讯视频 热搜榜",
+    "lang": "zh",
+    "published": "12-05 00:00",
+    "time": "12-05 00:00",
+    "fetched": "2026-12-05",
+    "group": "热榜",
+    "platforms": 2,
+    "sources": [
+     "NewsNow 爱奇艺 热播榜",
+     "NewsNow 腾讯视频 热搜榜"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "NewsNow 爱奇艺 热播榜",
+      "title": "伟大的长征",
+      "url": "https://www.iqiyi.com/v_1jm50v4hx7c.html"
+     }
+    ]
+   },
+   {
+    "title": "《原神》7.3版本PV：「她所眷爱的世界」",
+    "url": "https://b23.tv/BV1eTkxzQEo7",
+    "source": "B站热门",
+    "lang": "zh",
+    "published": "12-04 20:50",
+    "time": "12-04 20:50",
+    "fetched": "2026-12-05",
+    "group": "热榜",
+    "platforms": 2,
+    "sources": [
+     "B站热门",
+     "NewsNow 抖音"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "NewsNow 抖音",
+      "title": "原神7.3版本前瞻",
+      "url": "https://www.douyin.com/hot/2781616"
+     }
+    ]
+   },
+   {
+    "title": "俄罗斯一核中心突发“严重意外”",
+    "url": "https://www.douyin.com/hot/2780566",
+    "source": "NewsNow 抖音",
+    "lang": "zh",
+    "published": "",
+    "time": "",
+    "fetched": "2026-12-05",
+    "group": "热榜",
+    "platforms": 2,
+    "sources": [
+     "NewsNow 抖音",
+     "NewsNow 腾讯新闻 综合早报"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "NewsNow 腾讯新闻 综合早报",
+      "title": "俄罗斯一核研究中心发生“严重意外”，已致5人死亡",
+      "url": "https://view.inews.qq.com/a/20261204A0BUJG00"
+     }
+    ]
+   },
+   {
+    "title": "歼-35A当着全场记者的镜头隐身消失",
+    "url": "https://m.baidu.com/s?word=%E6%AD%BC-35A%E5%BD%93%E7%9D%80%E5%85%A8%E5%9C%BA%E8%AE%B0%E8%80%85%E7%9A%84%E9%95%9C%E5%A4%B4%E9%9A%90%E8%BA%AB%E6%B6%88%E5%A4%B1&sa=fyb_news",
+    "source": "百度热搜",
+    "lang": "zh",
+    "published": "",
+    "time": "",
+    "fetched": "2026-12-05",
+    "group": "热榜",
+    "platforms": 2,
+    "sources": [
+     "NewsNow 微博",
+     "百度热搜"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "NewsNow 微博",
+      "title": "歼35A当着全场记者的镜头隐身消失",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%AD%BC35A%E5%BD%93%E7%9D%80%E5%85%A8%E5%9C%BA%E8%AE%B0%E8%80%85%E7%9A%84%E9%95%9C%E5%A4%B4%E9%9A%90%E8%BA%AB%E6%B6%88%E5%A4%B1%23&t=31&band_rank=9&Refer=top"
+     }
+    ]
+   },
+   {
+    "title": "江苏省委原常委徐缨已任省政协党组成员",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34631825",
+    "source": "澎湃热榜",
+    "lang": "zh",
+    "published": "12-05 11:28",
+    "time": "12-05 11:28",
+    "fetched": "2026-12-05",
+    "group": "热榜",
+    "platforms": 1,
+    "sources": [
+     "澎湃热榜"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "半全场分析：水户蜀葵客场抢开局，大阪樱花如何扭转节奏？",
+    "url": "https://www.dongqiudi.com/article/6730525",
+    "source": "NewsNow 懂球帝",
+    "lang": "zh",
+    "published": "12-05 11:16",
+    "time": "12-05 11:16",
+    "fetched": "2026-12-05",
+    "group": "热榜",
+    "platforms": 1,
+    "sources": [
+     "NewsNow 懂球帝"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "韩媒：忠南牙山两将金慧成、张俊英12日同日完婚",
+    "url": "https://www.dongqiudi.com/article/6730515",
+    "source": "NewsNow 懂球帝",
+    "lang": "zh",
+    "published": "12-05 11:13",
+    "time": "12-05 11:13",
+    "fetched": "2026-12-05",
+    "group": "热榜",
+    "platforms": 1,
+    "sources": [
+     "NewsNow 懂球帝"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "半全场分析：名古屋鲸鱼后程提速，浦和红钻半场优势能否守住？",
+    "url": "https://www.dongqiudi.com/article/6730513",
+    "source": "NewsNow 懂球帝",
+    "lang": "zh",
+    "published": "12-05 11:11",
+    "time": "12-05 11:11",
+    "fetched": "2026-12-05",
+    "group": "热榜",
+    "platforms": 1,
+    "sources": [
+     "NewsNow 懂球帝"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "美国前国家安全顾问博尔顿被判六个月监禁",
+    "url": "https://www.zaochenbao.com/news/politics/202612/0586762.html",
+    "source": "NewsNow 联合早报",
+    "lang": "zh",
+    "published": "12-05 11:10",
+    "time": "12-05 11:10",
+    "fetched": "2026-12-05",
+    "group": "热榜",
+    "platforms": 1,
+    "sources": [
+     "NewsNow 联合早报"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "【独家】《凡人修仙传之慕兰之战》第27集【总第203集】",
+    "url": "https://b23.tv/BV1Wgk4zzEPZ",
+    "source": "B站热门",
+    "lang": "zh",
+    "published": "12-05 11:00",
+    "time": "12-05 11:00",
+    "fetched": "2026-12-05",
+    "group": "热榜",
+    "platforms": 1,
+    "sources": [
+     "B站热门"
+    ],
+    "merge": "candidate",
+    "members": []
+   }
+  ],
+  "财经": [
+   {
+    "title": "中国气象局启动重大气象灾害（暴雪、寒潮、强对流）四级应急响应",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34631847",
+    "source": "澎湃热榜",
+    "lang": "zh",
+    "published": "12-05 11:42",
+    "time": "12-05 11:42",
+    "fetched": "2026-12-05",
+    "group": "财经",
+    "platforms": 2,
+    "sources": [
+     "澎湃热榜",
+     "金十快讯"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "金十快讯",
+      "title": "中国气象局启动重大气象灾害（暴雪、寒潮、强对流）四级应急响应。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjgyOTQyMw==&mid=2650532018&idx=1&sn=937df1712cec87b1b8b659074d9b8d67&chksm=bf0e0c55f1b4c17be6d4c95e49ab16239af3c9367cca16b9d731f3315d3058e63245e38c1bd6&scene=0&xtrack=1#rd"
+     }
+    ]
+   },
+   {
+    "title": "Jensen Huang says White House sought donation for ballroom project",
+    "url": "https://flash.jin10.com/detail/20261205105553415800",
+    "source": "金十快讯",
+    "lang": "zh",
+    "published": "12-05 10:55",
+    "time": "12-05 10:55",
+    "fetched": "2026-12-05",
+    "group": "财经",
+    "platforms": 2,
+    "sources": [
+     "NewsNow MKTNews 快讯",
+     "金十快讯"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "NewsNow MKTNews 快讯",
+      "title": "Jensen Huang says White House sought donation for ballroom project",
+      "url": "https://mktnews.net/flashDetail.html?id=01a24421-28c4-7bbc-ad9f-2f75411a10e9"
+     }
+    ]
+   },
+   {
+    "title": "Trump targets California forests and peak in latest renaming move",
+    "url": "https://flash.jin10.com/detail/20261205104904417800",
+    "source": "金十快讯",
+    "lang": "zh",
+    "published": "12-05 10:49",
+    "time": "12-05 10:49",
+    "fetched": "2026-12-05",
+    "group": "财经",
+    "platforms": 2,
+    "sources": [
+     "NewsNow MKTNews 快讯",
+     "金十快讯"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "NewsNow MKTNews 快讯",
+      "title": "Trump targets California forests and peak in latest renaming move",
+      "url": "https://mktnews.net/flashDetail.html?id=01a2441a-eb21-7bbc-ad9f-224113913d36"
+     }
+    ]
+   },
+   {
+    "title": "Huang says he was unaware of key matters inside NVIDIA",
+    "url": "https://flash.jin10.com/detail/20261205104430913800",
+    "source": "金十快讯",
+    "lang": "zh",
+    "published": "12-05 10:44",
+    "time": "12-05 10:44",
+    "fetched": "2026-12-05",
+    "group": "财经",
+    "platforms": 2,
+    "sources": [
+     "NewsNow MKTNews 快讯",
+     "金十快讯"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "NewsNow MKTNews 快讯",
+      "title": "Huang says he was unaware of key matters inside NVIDIA",
+      "url": "https://mktnews.net/flashDetail.html?id=01a24416-bed7-7bbc-ad9f-1da417d4afc9"
+     }
+    ]
+   },
+   {
+    "title": "内幕交易怎么罚？证监会拟出新规，最高可罚十倍罚款",
+    "url": "https://www.cls.cn/detail/2553332",
+    "source": "NewsNow 财联社热门",
+    "lang": "zh",
+    "published": "",
+    "time": "",
+    "fetched": "2026-12-05",
+    "group": "财经",
+    "platforms": 2,
+    "sources": [
+     "NewsNow 腾讯新闻 综合早报",
+     "NewsNow 财联社热门"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "NewsNow 腾讯新闻 综合早报",
+      "title": "内幕交易怎么罚？证监会拟出新规，最高可罚十倍罚款",
+      "url": "https://view.inews.qq.com/a/20261204A0C10U00"
+     }
+    ]
+   },
+   {
+    "title": "台积电再向美国追加1000亿美元投资",
+    "url": "https://www.36kr.com/newsflashes/4098648362157062",
+    "source": "36氪快讯",
+    "lang": "zh",
+    "published": "",
+    "time": "",
+    "fetched": "2026-12-05",
+    "group": "财经",
+    "platforms": 2,
+    "sources": [
+     "36氪快讯",
+     "NewsNow 凤凰网"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "NewsNow 凤凰网",
+      "title": "台积电再向美国追加1000亿美元！苹果、AMD高管现场“争产能”",
+      "url": "https://news.ifeng.com/c/8ybIpmQNNZl"
+     }
+    ]
+   },
+   {
+    "title": "市值一夜蒸发逾1.8万亿 英伟达官宣：推迟提交季度10-Q文件",
+    "url": "https://www.cls.cn/detail/2553735",
+    "source": "NewsNow 财联社热门",
+    "lang": "zh",
+    "published": "",
+    "time": "",
+    "fetched": "2026-12-05",
+    "group": "财经",
+    "platforms": 2,
+    "sources": [
+     "NewsNow 凤凰网",
+     "NewsNow 财联社热门"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "NewsNow 凤凰网",
+      "title": "市值一夜蒸发逾1.8万亿，英伟达官宣：推迟提交季度10-Q文件",
+      "url": "https://news.ifeng.com/c/8ybLejcVzLy"
+     }
+    ]
+   },
+   {
+    "title": "比特币等加密货币暴跌",
+    "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28372654&topic_name=%E6%AF%94%E7%89%B9%E5%B8%81%E7%AD%89%E5%8A%A0%E5%AF%86%E8%B4%A7%E5%B8%81%E6%9A%B4%E8%B7%8C",
+    "source": "贴吧热议",
+    "lang": "zh",
+    "published": "",
+    "time": "",
+    "fetched": "2026-12-05",
+    "group": "财经",
+    "platforms": 2,
+    "sources": [
+     "36氪快讯",
+     "贴吧热议"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "36氪快讯",
+      "title": "加密货币全线暴跌致52万人爆仓，比特币年内跌50%",
+      "url": "https://www.36kr.com/newsflashes/4098756074357764"
+     }
+    ]
+   },
+   {
+    "title": "美股收盘：AI交易再遭重击 英伟达领衔芯片股大跌 三大指数集体收低",
+    "url": "https://www.cls.cn/detail/2553719",
+    "source": "NewsNow 财联社热门",
+    "lang": "zh",
+    "published": "",
+    "time": "",
+    "fetched": "2026-12-05",
+    "group": "财经",
+    "platforms": 2,
+    "sources": [
+     "NewsNow 腾讯新闻 综合早报",
+     "NewsNow 财联社热门"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "NewsNow 腾讯新闻 综合早报",
+      "title": "美股收盘：AI交易再遭重击 英伟达领衔芯片股大跌 三大指数集体收低",
+      "url": "https://view.inews.qq.com/a/20261205A04A4B00"
+     }
+    ]
+   },
+   {
+    "title": "英法要乌打到2029年？秘密通话记录疯传，俄罗斯怒了",
+    "url": "https://news.ifeng.com/c/8ybEF3UZOaU",
+    "source": "NewsNow 凤凰网",
+    "lang": "zh",
+    "published": "",
+    "time": "",
+    "fetched": "2026-12-05",
+    "group": "财经",
+    "platforms": 2,
+    "sources": [
+     "NewsNow 凤凰网",
+     "NewsNow 华尔街见闻 最新"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "NewsNow 华尔街见闻 最新",
+      "title": "“英法要乌打到2029年”？“秘密通话记录”疯传，俄罗斯怒了",
+      "url": "https://wallstreetcn.com/articles/3787416"
+     }
+    ]
+   },
+   {
+    "title": "无人再爱比特币",
+    "url": "https://www.tmtpost.com/8229982.html",
+    "source": "钛媒体",
+    "lang": "zh",
+    "published": "12-05 11:08",
+    "time": "12-05 11:08",
+    "fetched": "2026-12-05",
+    "group": "财经",
+    "platforms": 1,
+    "sources": [
+     "钛媒体"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "“AI教母”李飞飞再泼冷水：只靠大语言模型，永远造不出真正的机器人",
+    "url": "https://www.tmtpost.com/8229365.html",
+    "source": "钛媒体",
+    "lang": "zh",
+    "published": "12-05 11:06",
+    "time": "12-05 11:06",
+    "fetched": "2026-12-05",
+    "group": "财经",
+    "platforms": 1,
+    "sources": [
+     "钛媒体"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "The Saudi-led coalition said it intercepted and destroyed a drone launched by Yemen’s Houthis toward the Riyadh region.",
+    "url": "https://mktnews.net/flashDetail.html?id=01a24427-0e87-7bbc-ad9f-32cb3fe008a8",
+    "source": "NewsNow MKTNews 快讯",
+    "lang": "zh",
+    "published": "12-05 11:02",
+    "time": "12-05 11:02",
+    "fetched": "2026-12-05",
+    "group": "财经",
+    "platforms": 1,
+    "sources": [
+     "NewsNow MKTNews 快讯"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "每日图表：Royalty Pharma独特的商业模式蕴含巨大上行空间",
+    "url": "https://www.tmtpost.com/8229976.html",
+    "source": "钛媒体",
+    "lang": "zh",
+    "published": "12-05 10:54",
+    "time": "12-05 10:54",
+    "fetched": "2026-12-05",
+    "group": "财经",
+    "platforms": 1,
+    "sources": [
+     "钛媒体"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "Vehicle fire in tunnel in Ningde, Fujian, kills 26",
+    "url": "https://mktnews.net/flashDetail.html?id=01a2440c-90c5-7bbc-ad9f-0c9f48c9dbbd",
+    "source": "NewsNow MKTNews 快讯",
+    "lang": "zh",
+    "published": "12-05 10:33",
+    "time": "12-05 10:33",
+    "fetched": "2026-12-05",
+    "group": "财经",
+    "platforms": 1,
+    "sources": [
+     "NewsNow MKTNews 快讯"
+    ],
+    "merge": "candidate",
+    "members": []
+   }
+  ],
+  "产品": [
+   {
+    "title": "Counter-Strike 2",
+    "url": "https://store.steampowered.com/app/730/CounterStrike_2/",
+    "source": "NewsNow Steam",
+    "lang": "zh",
+    "published": "12-05 11:28",
+    "time": "12-05 11:28",
+    "fetched": "2026-12-05",
+    "group": "产品",
+    "platforms": 1,
+    "sources": [
+     "NewsNow Steam"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "Dota 2",
+    "url": "https://store.steampowered.com/app/570/Dota_2/",
+    "source": "NewsNow Steam",
+    "lang": "zh",
+    "published": "12-05 11:28",
+    "time": "12-05 11:28",
+    "fetched": "2026-12-05",
+    "group": "产品",
+    "platforms": 1,
+    "sources": [
+     "NewsNow Steam"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "ROB RUN",
+    "url": "https://store.steampowered.com/app/4262460/ROB_RUN/",
+    "source": "NewsNow Steam",
+    "lang": "zh",
+    "published": "12-05 11:28",
+    "time": "12-05 11:28",
+    "fetched": "2026-12-05",
+    "group": "产品",
+    "platforms": 1,
+    "sources": [
+     "NewsNow Steam"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "AI 到底破解了什么？八大科技巨头罕见发表联合声明，P-256 疑似被破解（12 月 5 日更新）",
+    "url": "https://www.appinn.com/ai-post-quantum-cryptography/",
+    "source": "小众软件",
+    "lang": "zh",
+    "published": "12-05 10:17",
+    "time": "12-05 10:17",
+    "fetched": "2026-12-05",
+    "group": "产品",
+    "platforms": 1,
+    "sources": [
+     "小众软件"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "本周看什么 | 最近值得一看的 9 部作品",
+    "url": "https://sspai.com/post/120038",
+    "source": "少数派",
+    "lang": "zh",
+    "published": "12-04 18:39",
+    "time": "12-04 18:39",
+    "fetched": "2026-12-05",
+    "group": "产品",
+    "platforms": 1,
+    "sources": [
+     "少数派"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "Chrome 开始淘汰旧时代的 HTTPS 加密证书",
+    "url": "https://www.appinn.com/chrome-distrust-ecdsa-p256-certificates/",
+    "source": "小众软件",
+    "lang": "zh",
+    "published": "12-04 17:46",
+    "time": "12-04 17:46",
+    "fetched": "2026-12-05",
+    "group": "产品",
+    "platforms": 1,
+    "sources": [
+     "小众软件"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "WSM：让 Windows 直接运行 macOS 应用",
+    "url": "https://www.appinn.com/wsm-macos-apps-on-windows/",
+    "source": "小众软件",
+    "lang": "zh",
+    "published": "12-04 17:05",
+    "time": "12-04 17:05",
+    "fetched": "2026-12-05",
+    "group": "产品",
+    "platforms": 1,
+    "sources": [
+     "小众软件"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "写给产品经理：如何用 AI 来做团队的项目管理",
+    "url": "https://www.woshipm.com/ai/6504981.html",
+    "source": "人人都是产品经理",
+    "lang": "zh",
+    "published": "12-04 16:27",
+    "time": "12-04 16:27",
+    "fetched": "2026-12-05",
+    "group": "产品",
+    "platforms": 1,
+    "sources": [
+     "人人都是产品经理"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "Step 5 反超 Gemini 4",
+    "url": "https://www.woshipm.com/ai/6505481.html",
+    "source": "人人都是产品经理",
+    "lang": "zh",
+    "published": "12-04 16:06",
+    "time": "12-04 16:06",
+    "fetched": "2026-12-05",
+    "group": "产品",
+    "platforms": 1,
+    "sources": [
+     "人人都是产品经理"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "一个非程序员做了款免费的 AI 生图工具，上线一个月，月活用户突破100万",
+    "url": "https://www.woshipm.com/chuangye/6505484.html",
+    "source": "人人都是产品经理",
+    "lang": "zh",
+    "published": "12-04 15:59",
+    "time": "12-04 15:59",
+    "fetched": "2026-12-05",
+    "group": "产品",
+    "platforms": 1,
+    "sources": [
+     "人人都是产品经理"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "我们做了一款全新的防火墙 Cybrave OS，邀请大家内测",
+    "url": "https://www.v2ex.com/t/1262195",
+    "source": "V2EX 热门",
+    "lang": "zh",
+    "published": "12-04 15:34",
+    "time": "12-04 15:34",
+    "fetched": "2026-12-05",
+    "group": "产品",
+    "platforms": 1,
+    "sources": [
+     "V2EX 热门"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "在金融公司上班，仿佛回到了原始人时代",
+    "url": "https://www.v2ex.com/t/1262179",
+    "source": "V2EX 热门",
+    "lang": "zh",
+    "published": "12-04 15:07",
+    "time": "12-04 15:07",
+    "fetched": "2026-12-05",
+    "group": "产品",
+    "platforms": 1,
+    "sources": [
+     "V2EX 热门"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+    "url": "https://sspai.com/post/119145",
+    "source": "少数派",
+    "lang": "zh",
+    "published": "12-04 14:48",
+    "time": "12-04 14:48",
+    "fetched": "2026-12-05",
+    "group": "产品",
+    "platforms": 1,
+    "sources": [
+     "少数派"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "workbuddy 这种中转产品的优势在哪？",
+    "url": "https://www.v2ex.com/t/1262166",
+    "source": "V2EX 热门",
+    "lang": "zh",
+    "published": "12-04 14:31",
+    "time": "12-04 14:31",
+    "fetched": "2026-12-05",
+    "group": "产品",
+    "platforms": 1,
+    "sources": [
+     "V2EX 热门"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+    "url": "https://sspai.com/post/119956",
+    "source": "少数派",
+    "lang": "zh",
+    "published": "12-04 11:06",
+    "time": "12-04 11:06",
+    "fetched": "2026-12-05",
+    "group": "产品",
+    "platforms": 1,
+    "sources": [
+     "少数派"
+    ],
+    "merge": "candidate",
+    "members": []
+   }
+  ],
+  "海外": [
+   {
+    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+    "source": "TechCrunch",
+    "lang": "en",
+    "published": "12-05 02:52",
+    "time": "12-05 02:52",
+    "fetched": "2026-12-05",
+    "group": "海外",
+    "platforms": 3,
+    "sources": [
+     "TechCrunch",
+     "The Verge",
+     "Wired"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "The Verge",
+      "title": "Jensen Huang’s testimony does not compute",
+      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute"
+     },
+     {
+      "source": "Wired",
+      "title": "Jensen Huang’s Testimony Was an Embarrassment",
+      "url": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/"
+     }
+    ]
+   },
+   {
+    "title": "SoduWork",
+    "url": "https://www.producthunt.com/products/soduwork",
+    "source": "Product Hunt",
+    "lang": "en",
+    "published": "12-05 11:43",
+    "time": "12-05 11:43",
+    "fetched": "2026-12-05",
+    "group": "海外",
+    "platforms": 1,
+    "sources": [
+     "Product Hunt"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "finerd split",
+    "url": "https://www.producthunt.com/products/finerd-split",
+    "source": "Product Hunt",
+    "lang": "en",
+    "published": "12-05 11:43",
+    "time": "12-05 11:43",
+    "fetched": "2026-12-05",
+    "group": "海外",
+    "platforms": 1,
+    "sources": [
+     "Product Hunt"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "YouTube Discusses Opening Some Ad Sales to Outside Firms Such as Yahoo",
+    "url": "https://www.theinformation.com/articles/youtube-discusses-opening-ad-sales-outside-firms-yahoo",
+    "source": "The Information",
+    "lang": "en",
+    "published": "12-05 11:42",
+    "time": "12-05 11:42",
+    "fetched": "2026-12-05",
+    "group": "海外",
+    "platforms": 1,
+    "sources": [
+     "The Information"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "source": "HN 中文",
+    "lang": "zh",
+    "published": "12-05 11:41",
+    "time": "12-05 11:41",
+    "fetched": "2026-12-05",
+    "group": "海外",
+    "platforms": 1,
+    "sources": [
+     "HN 中文"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "MAI Transcribe 2.5",
+    "url": "https://www.producthunt.com/products/mai-image-2-3",
+    "source": "Product Hunt",
+    "lang": "en",
+    "published": "12-05 11:32",
+    "time": "12-05 11:32",
+    "fetched": "2026-12-05",
+    "group": "海外",
+    "platforms": 1,
+    "sources": [
+     "Product Hunt"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "まるで梅雨 6日から異例の長雨か",
+    "url": "https://news.yahoo.co.jp/pickup/6605109?source=rss",
+    "source": "Yahoo Japan 热门（日文）",
+    "lang": "ja",
+    "published": "12-05 11:22",
+    "time": "12-05 11:22",
+    "fetched": "2026-12-05",
+    "group": "海外",
+    "platforms": 1,
+    "sources": [
+     "Yahoo Japan 热门（日文）"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "スーツケース放置に住民怒り 大阪",
+    "url": "https://news.yahoo.co.jp/pickup/6605108?source=rss",
+    "source": "Yahoo Japan 热门（日文）",
+    "lang": "ja",
+    "published": "12-05 11:16",
+    "time": "12-05 11:16",
+    "fetched": "2026-12-05",
+    "group": "海外",
+    "platforms": 1,
+    "sources": [
+     "Yahoo Japan 热门（日文）"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "ホンダ社長に49歳の四竈氏昇格へ",
+    "url": "https://news.yahoo.co.jp/pickup/6605107?source=rss",
+    "source": "Yahoo Japan 热门（日文）",
+    "lang": "ja",
+    "published": "12-05 11:07",
+    "time": "12-05 11:07",
+    "fetched": "2026-12-05",
+    "group": "海外",
+    "platforms": 1,
+    "sources": [
+     "Yahoo Japan 热门（日文）"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "Bipartisan Jensen Huang Pile-On Undermines Nvidia Conspiracy Theories",
+    "url": "https://www.theinformation.com/articles/bipartisan-jensen-huang-pile-on-undermines-nvidia-conspiracy-theories",
+    "source": "The Information",
+    "lang": "en",
+    "published": "12-05 10:47",
+    "time": "12-05 10:47",
+    "fetched": "2026-12-05",
+    "group": "海外",
+    "platforms": 1,
+    "sources": [
+     "The Information"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "blog/content/6.maps/_person/philosophy/philosophy.md（提交 9d74913b0457169acf41496478f2afdb33d58dc7）· Lionad-Morotar/blog",
+    "url": "https://www.bestblogs.dev/en/article/a2717c745e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs",
+    "lang": "zh",
+    "published": "12-05 10:45",
+    "time": "12-05 10:45",
+    "fetched": "2026-12-05",
+    "group": "海外",
+    "platforms": 1,
+    "sources": [
+     "BestBlogs"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "Cain， Mark J.：《认知科学哲学》（电子书）| Ellibs",
+    "url": "https://www.bestblogs.dev/en/article/7df8c25030?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs",
+    "lang": "zh",
+    "published": "12-05 10:45",
+    "time": "12-05 10:45",
+    "fetched": "2026-12-05",
+    "group": "海外",
+    "platforms": 1,
+    "sources": [
+     "BestBlogs"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "具身认知",
+    "url": "https://www.bestblogs.dev/en/article/8a45afacd0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs",
+    "lang": "zh",
+    "published": "12-05 10:45",
+    "time": "12-05 10:45",
+    "fetched": "2026-12-05",
+    "group": "海外",
+    "platforms": 1,
+    "sources": [
+     "BestBlogs"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+    "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+    "source": "Lobsters",
+    "lang": "en",
+    "published": "12-05 10:27",
+    "time": "12-05 10:27",
+    "fetched": "2026-12-05",
+    "group": "海外",
+    "platforms": 1,
+    "sources": [
+     "Lobsters"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "The biggest revelations of Jensen Huang's week in Washington",
+    "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "12-05 10:08",
+    "time": "12-05 10:08",
+    "fetched": "2026-12-05",
+    "group": "海外",
+    "platforms": 1,
+    "sources": [
+     "BBC Technology"
+    ],
+    "merge": "candidate",
+    "members": []
+   }
+  ],
+  "热搜词": [
+   {
+    "title": "mavericks vs spurs",
+    "url": "https://trends.google.com/trending/rss?geo=GB",
+    "source": "Google Trends 英国",
+    "lang": "en",
+    "published": "12-05 11:20",
+    "time": "12-05 10:30",
+    "fetched": "2026-12-05",
+    "group": "热搜词",
+    "platforms": 4,
+    "sources": [
+     "Google Trends 台湾",
+     "Google Trends 新加坡",
+     "Google Trends 英国",
+     "Google Trends 香港"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "Google Trends 新加坡",
+      "title": "mavericks vs spurs",
+      "url": "https://trends.google.com/trending/rss?geo=SG"
+     },
+     {
+      "source": "Google Trends 台湾",
+      "title": "mavericks vs spurs",
+      "url": "https://trends.google.com/trending/rss?geo=TW"
+     },
+     {
+      "source": "Google Trends 香港",
+      "title": "mavericks vs spurs",
+      "url": "https://trends.google.com/trending/rss?geo=HK"
+     }
+    ]
+   },
+   {
+    "title": "atlanta hawks vs 76ers match player stats",
+    "url": "https://trends.google.com/trending/rss?geo=GB",
+    "source": "Google Trends 英国",
+    "lang": "en",
+    "published": "12-05 10:30",
+    "time": "12-05 10:30",
+    "fetched": "2026-12-05",
+    "group": "热搜词",
+    "platforms": 3,
+    "sources": [
+     "Google Trends 新加坡",
+     "Google Trends 英国",
+     "Google Trends 香港"
+    ],
+    "merge": "candidate",
+    "members": [
+     {
+      "source": "Google Trends 新加坡",
+      "title": "hawks vs 76ers",
+      "url": "https://trends.google.com/trending/rss?geo=SG"
+     },
+     {
+      "source": "Google Trends 香港",
+      "title": "hawks vs 76ers",
+      "url": "https://trends.google.com/trending/rss?geo=HK"
+     }
+    ]
+   },
+   {
+    "title": "julian champagnie",
+    "url": "https://trends.google.com/trending/rss?geo=US",
+    "source": "Google Trends 美国",
+    "lang": "en",
+    "published": "12-05 11:30",
+    "time": "12-05 11:30",
+    "fetched": "2026-12-05",
+    "group": "热搜词",
+    "platforms": 1,
+    "sources": [
+     "Google Trends 美国"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "lawrence wong singapore kl flight change",
+    "url": "https://trends.google.com/trending/rss?geo=SG",
+    "source": "Google Trends 新加坡",
+    "lang": "en",
+    "published": "12-05 11:30",
+    "time": "12-05 11:30",
+    "fetched": "2026-12-05",
+    "group": "热搜词",
+    "platforms": 1,
+    "sources": [
+     "Google Trends 新加坡"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "大関",
+    "url": "https://trends.google.com/trending/rss?geo=JP",
+    "source": "Google Trends 日本",
+    "lang": "ja",
+    "published": "12-05 11:30",
+    "time": "12-05 11:30",
+    "fetched": "2026-12-05",
+    "group": "热搜词",
+    "platforms": 1,
+    "sources": [
+     "Google Trends 日本"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "台南火車",
+    "url": "https://trends.google.com/trending/rss?geo=TW",
+    "source": "Google Trends 台湾",
+    "lang": "zh-tw",
+    "published": "12-05 11:30",
+    "time": "12-05 11:30",
+    "fetched": "2026-12-05",
+    "group": "热搜词",
+    "platforms": 1,
+    "sources": [
+     "Google Trends 台湾"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "沈伯洋競選總部",
+    "url": "https://trends.google.com/trending/rss?geo=TW",
+    "source": "Google Trends 台湾",
+    "lang": "zh-tw",
+    "published": "12-05 11:30",
+    "time": "12-05 11:30",
+    "fetched": "2026-12-05",
+    "group": "热搜词",
+    "platforms": 1,
+    "sources": [
+     "Google Trends 台湾"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "大 樂 透 開獎",
+    "url": "https://trends.google.com/trending/rss?geo=TW",
+    "source": "Google Trends 台湾",
+    "lang": "zh-tw",
+    "published": "12-05 11:30",
+    "time": "12-05 11:30",
+    "fetched": "2026-12-05",
+    "group": "热搜词",
+    "platforms": 1,
+    "sources": [
+     "Google Trends 台湾"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "spurs game",
+    "url": "https://trends.google.com/trending/rss?geo=US",
+    "source": "Google Trends 美国",
+    "lang": "en",
+    "published": "12-05 11:20",
+    "time": "12-05 11:20",
+    "fetched": "2026-12-05",
+    "group": "热搜词",
+    "platforms": 1,
+    "sources": [
+     "Google Trends 美国"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "stephon castle",
+    "url": "https://trends.google.com/trending/rss?geo=US",
+    "source": "Google Trends 美国",
+    "lang": "en",
+    "published": "12-05 11:20",
+    "time": "12-05 11:20",
+    "fetched": "2026-12-05",
+    "group": "热搜词",
+    "platforms": 1,
+    "sources": [
+     "Google Trends 美国"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "test",
+    "url": "https://trends.google.com/trending/rss?geo=GB",
+    "source": "Google Trends 英国",
+    "lang": "en",
+    "published": "12-05 11:20",
+    "time": "12-05 11:20",
+    "fetched": "2026-12-05",
+    "group": "热搜词",
+    "platforms": 1,
+    "sources": [
+     "Google Trends 英国"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "大野 智",
+    "url": "https://trends.google.com/trending/rss?geo=JP",
+    "source": "Google Trends 日本",
+    "lang": "ja",
+    "published": "12-05 11:20",
+    "time": "12-05 11:20",
+    "fetched": "2026-12-05",
+    "group": "热搜词",
+    "platforms": 1,
+    "sources": [
+     "Google Trends 日本"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "鈴蘭 台 駅",
+    "url": "https://trends.google.com/trending/rss?geo=JP",
+    "source": "Google Trends 日本",
+    "lang": "ja",
+    "published": "12-05 11:20",
+    "time": "12-05 11:20",
+    "fetched": "2026-12-05",
+    "group": "热搜词",
+    "platforms": 1,
+    "sources": [
+     "Google Trends 日本"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "malaysia airlines",
+    "url": "https://trends.google.com/trending/rss?geo=SG",
+    "source": "Google Trends 新加坡",
+    "lang": "en",
+    "published": "12-05 11:00",
+    "time": "12-05 11:00",
+    "fetched": "2026-12-05",
+    "group": "热搜词",
+    "platforms": 1,
+    "sources": [
+     "Google Trends 新加坡"
+    ],
+    "merge": "candidate",
+    "members": []
+   },
+   {
+    "title": "fbi",
+    "url": "https://trends.google.com/trending/rss?geo=SG",
+    "source": "Google Trends 新加坡",
+    "lang": "en",
+    "published": "12-05 10:50",
+    "time": "12-05 10:50",
+    "fetched": "2026-12-05",
+    "group": "热搜词",
+    "platforms": 1,
+    "sources": [
+     "Google Trends 新加坡"
+    ],
+    "merge": "candidate",
+    "members": []
+   }
+  ]
+ }
+}

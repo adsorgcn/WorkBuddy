@@ -7,7 +7,9 @@
    "type": "json",
    "group": "AI",
    "platform": "aihot",
-   "lang": "zh"
+   "lang": "zh",
+   "disabled": true,
+   "disabled_on": "2026-12-05"
   },
   {
    "name": "AIHOT 精选流",
@@ -15,7 +17,9 @@
    "type": "rss",
    "group": "AI",
    "platform": "aihot",
-   "lang": "zh"
+   "lang": "zh",
+   "disabled": true,
+   "disabled_on": "2026-12-05"
   },
   {
    "name": "量子位",
@@ -721,6 +725,14 @@
    "group": "财经",
    "platform": "wallstreetcn",
    "added": "2026-11-30"
+  },
+  {
+   "name": "NewsNow AIHOT",
+   "url": "https://newsnow.busiyi.world/api/s?id=aihot",
+   "type": "json",
+   "group": "AI",
+   "platform": "aihot",
+   "added": "2026-12-05"
   }
  ]
 }
