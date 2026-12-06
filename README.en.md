@@ -387,4 +387,4 @@ Daily list changes are in [UPDATES.md](UPDATES.md); what each version changed is
 
 <br>
 
-<p align="center"><sub>MIT · © 2026 静水流深 · <a href="https://ilang.ai">ilang.ai</a></sub></p>
+<p align="center"><sub>MIT · © 2026 iLang Inc. · <a href="https://ilang.ai">ilang.ai</a></sub></p>

@@ -75,4 +75,4 @@ ilang-wechat-awesome/
 
 ## 许可
 
-MIT · © 2026 静水流深 / iLang Inc.
+MIT · © 2026 iLang Inc.

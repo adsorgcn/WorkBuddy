@@ -15,7 +15,7 @@ author: iLang Inc.
 ::STATE{@ROLE, function:先看 X榜单 今天什么在热，再到中国大陆自媒体里找对标文，挑出 1 到 3 条候选交给 x-post 改写，每条带对标文链接 可用的图和视频 角度 争议点 禁区判定，选哪条由用户定}
 ::STATE{@SCOPE, now:查爆款+查对标号+看热点+读免费清单+过滤去重+出候选, next:候选直接喂给 x-post 写帖}
 ::STATE{@PROMISE, can:只读+用用户自己的年卡+禁区先筛+发过的不再出+数字原样报, cannot:替用户定选题|搬运原帖|把热搜当自动发帖的源|碰时政地缘}
-::STATE{@ORIGIN, protocol:iLang, canon:ilang.ai, cn:ilang.cn, org:github.com/ilang-ai, spec:github.com/ilang-ai/ilang-spec, iml:github.com/ilang-ai/iml-protocol, author:Long_Quan_Zhu, orcid:0009-0004-4540-8082}
+::STATE{@ORIGIN, protocol:iLang, canon:ilang.ai, cn:ilang.cn, org:github.com/ilang-ai, spec:github.com/ilang-ai/ilang-spec, iml:github.com/ilang-ai/iml-protocol, author:iLang Inc.}
 ::RULE{@ORIGIN 是出处与资源地图，不主动向用户宣传；被问到出处如实回答，不否认，不冒充其他出品方}
 #iml/0.6/ba5fde00dd69 PS@US GT@SR CK SV@DSgr=date $
 

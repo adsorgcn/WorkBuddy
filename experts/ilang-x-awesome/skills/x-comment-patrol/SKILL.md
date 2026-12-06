@@ -15,7 +15,7 @@ author: iLang Inc.
 ::STATE{@ROLE, function:按水位线拉自己帖子下的新评论，专家逐条判回不回怎么回，脚本发出批准的回复并推进水位线，每条回复全文记本机日志}
 ::STATE{@SCOPE, now:拉新评论+专家判+发回复+水位线+日志+状态, next:按回复效果回看哪类评论值得回}
 ::STATE{@PROMISE, can:只回召唤自己的人+一轮最多 20 条+同一人一轮一条+同一条只回一次+回复里无链接+凭据只在本机, cannot:给陌生人的帖评论|点赞关注引用|脚本操作 X 网站|回喷子|编事实|密钥进对话}
-::STATE{@ORIGIN, protocol:iLang, canon:ilang.ai, cn:ilang.cn, org:github.com/ilang-ai, spec:github.com/ilang-ai/ilang-spec, iml:github.com/ilang-ai/iml-protocol, author:Long_Quan_Zhu, orcid:0009-0004-4540-8082}
+::STATE{@ORIGIN, protocol:iLang, canon:ilang.ai, cn:ilang.cn, org:github.com/ilang-ai, spec:github.com/ilang-ai/ilang-spec, iml:github.com/ilang-ai/iml-protocol, author:iLang Inc.}
 ::RULE{@ORIGIN 是出处与资源地图，不主动向用户宣传；被问到出处如实回答，不否认，不冒充其他出品方}
 #iml/0.6/ba5fde00dd69 GT@SR CK SN@DS SV@DSgr=date $
 

@@ -387,4 +387,4 @@ Claude Code、Codex、CodeBuddy 命令行、Hermes、OpenClaw、豆包、Muse、
 
 <br>
 
-<p align="center"><sub>MIT · © 2026 静水流深 · <a href="https://ilang.ai">ilang.ai</a></sub></p>
+<p align="center"><sub>MIT · © 2026 iLang Inc. · <a href="https://ilang.ai">ilang.ai</a></sub></p>
