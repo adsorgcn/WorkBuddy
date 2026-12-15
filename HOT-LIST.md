@@ -1,198 +1,205 @@
-# 今日内容清单 · 2026-12-14
+# 今日内容清单 · 2026-12-16
 
 需求侧：今天各平台在聊什么，81 个源（中、英、日、韩），每天早上自动拉一次，机器生成。供给侧（公众号上这些题读了多少、爆没爆）用你自己的 wxrank key 查，两边对上才是题。机器可读版 `data/hot/latest.json`。「几个平台」是按标题相似度合并出来的候选数，不是核实过的同一事件，成员标题都列着，自己核。
 
 ## 多个平台同时在聊（20 组，按标题相似度合并的候选，成员标题在下面，自己核）
 
-- **[5 个平台]** OpenAI 发布 GPT-6.3 As（NewsNow 掘金） https://juejin.cn/post/7717880494365818943
-    - 钛媒体：测完 GPT-6.3 Astra，我连夜加入 OpenAI 粉丝团 https://www.tmtpost.com/8239333.html
-    - 爱范儿：早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司 https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign
-    - 开源中国：OpenAI 发布全新旗舰模型 GPT‑6.3 Astra，支持原生理解音视频 https://www.oschina.net/news/504277/openai-gpt-6-3-astra
-    - ITmedia AI+（日文）：OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える https://www.itmedia.co.jp/news/article/2612/12/2000003979/
-- **[4 个平台]** 甘肃会宁 5.8 级地震已致 62人遇难、百余人受伤，目前救援进展如何？还有哪些信息值得关注？（知乎热榜） https://api.zhihu.com/questions/2115708293750583412
-    - 百度热搜：甘肃地震已致62人遇难 https://m.baidu.com/s?word=%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B462%E4%BA%BA%E9%81%87%E9%9A%BE&sa=fyb_news
-    - 贴吧热议：甘肃会宁地震已致39人遇难 https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374628&topic_name=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B439%E4%BA%BA%E9%81%87%E9%9A%BE
-    - NewsNow 抖音：甘肃会宁地震已致62人遇难 https://www.douyin.com/hot/2803910
-- **[3 个平台]** fred vasseur（Google Trends 美国） https://trends.google.com/trending/rss?geo=US
-    - Google Trends 英国：fred vasseur https://trends.google.com/trending/rss?geo=GB
-    - Google Trends 新加坡：fred vasseur https://trends.google.com/trending/rss?geo=SG
-- **[3 个平台]** GPT6.3复原圆明园（头条热榜） https://www.toutiao.com/trending/7718331425300955163/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718331425300955163%22%2C%22hot_board_impr_id%22%3A%2220261214180437AE6F70B95914B618B3C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22GPT6.3%E5%A4%8D%E5%8E%9F%E5%9C%86%E6%98%8E%E5%9B%AD%22%7D&rank=&style_id=40132&topic_id=7718331425300955163
-    - NewsNow 微博：GPT6.3复原圆明园 https://s.weibo.com/weibo?q=GPT6.3%E5%A4%8D%E5%8E%9F%E5%9C%86%E6%98%8E%E5%9B%AD&t=31&band_rank=15&Refer=top
-    - cnBeta：烧掉30亿Token 网友用GPT-6.3 Astra花24小时复原圆明园 https://www.cnbeta.com.tw/articles/movie/1590692.htm
-- **[3 个平台]** 习近平对甘肃5.8级地震作重要指示（百度热搜） https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%835.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%BD%9C%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA&sa=fyb_news
-    - 澎湃热榜：习近平对甘肃白银市会宁县5.8级地震作出重要指示 https://www.thepaper.cn/newsDetail_forward_34693489
-    - NewsNow 抖音：习近平对甘肃会宁地震作出重要指示 https://www.douyin.com/hot/2804101
-- **[2 个平台]** 证监会：加快推动外汇、液化天然气、电力等基础性战略性期货期权品种研发上市（Readhub）
-    - 36氪快讯：证监会：加快推动外汇、液化天然气、电力等基础性战略性期货期权品种研发上市，更好维护产业链供应链安全 https://www.36kr.com/newsflashes/4111870585358081
-- **[2 个平台]** Meta resolves outage after Instagram, Facebook and WhatsApp go down（BBC Technology） https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss
-    - Google Trends 新加坡：whatsapp down https://trends.google.com/trending/rss?geo=SG
-- **[2 个平台]** Anthropic boss says 'we don't know how' AI models work（BBC Technology） https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss
-    - Google News AI（英文）：Anthropic boss says 'we don't know how' AI models work - BBC https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqajdDZXVCejVtamQ0QW5hSWg1NUxPclZoSUF2VmRzTTRYU2ttWTRoMDdGTEE5c3FJNzA4OUFjTWVZX1JzZjB2bUZjVTBWaXFCT29TeUVEdk1tVlU?oc=5
-    - Google News AI（英文）：Anthropic CEO warns 'we don't know how' AI models work - Tech Xplore https://news.google.com/rss/articles/CBMib0FVX3lxTE1JTHExcGxkZTUwWVdfOWJLZEF2cE1lUXM4MVVlMjJfSTJXVmtWVV9jTTZtdnVVOXp0WV9Tb0h6b21sOFpPcWE4cFZlcDBoZUdwaHIzV0NBWUJMVGhhaE5BUmF3ZUhYNzlzNEJ1MFpyWQ?oc=5
-- **[2 个平台]** 我国成功发射卫星互联网低轨31组卫星（36氪快讯） https://www.36kr.com/newsflashes/4111849797404164
-    - IT之家：我国长征十二号成功发射卫星互联网低轨 31 组卫星 https://www.ithome.com/1/041/640.htm
-- **[2 个平台]** icc cwc qualifiers playoff（Google Trends 英国） https://trends.google.com/trending/rss?geo=GB
-    - Google Trends 韩国：icc cwc qualifiers playoff https://trends.google.com/trending/rss?geo=KR
-- **[2 个平台]** 未获版号，《GTA6》国内全面禁播，平台回应（新浪科技） https://finance.sina.com.cn/tech/shenji/2026-12-14/doc-inkeannk4015201.shtml
-    - NewsNow 联合早报：《GTA 6》被中国多个平台禁播 https://www.zaochenbao.com/news/china/202612/1487232.html
-- **[2 个平台]** 特斯拉FSD订阅地区名单新增“中国” ，特斯拉中国客服回应：暂未收到相关通知（新浪科技） https://finance.sina.com.cn/tech/shenji/2026-12-14/doc-inkeasum2986914.shtml
-    - NewsNow AIHOT：特斯拉FSD监督版订阅地区名单新增中国 https://aihot.news/items/avtpf047xyq44x3uas2mj5bos
-- **[2 个平台]** OpenAI证明π与e代数独立，只用21页（量子位） https://www.qbitai.com/2026/12/516837.html
-    - 人人都是产品经理：π 与 e 在代数上独立，OpenAI 给出证明 https://www.woshipm.com/ai/6509945.html
-- **[2 个平台]** AI手机碰上“生态墙” 豆包手机助手下线系统级智能体服务（NewsNow 财联社热门） https://www.cls.cn/detail/2561216
-    - 新浪科技：豆包手机落幕？豆包手机助手团队：今日22时下线系统级智能体服务 https://finance.sina.com.cn/tech/2026-12-14/doc-inkeannk4057893.shtml
-- **[2 个平台]** “骑手生日当天被封号”系P图（头条热榜） https://www.toutiao.com/trending/7718978349028868634/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718978349028868634%22%2C%22hot_board_impr_id%22%3A%2220261214180437AE6F70B95914B618B3C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E9%AA%91%E6%89%8B%E7%94%9F%E6%97%A5%E5%BD%93%E5%A4%A9%E8%A2%AB%E5%B0%81%E5%8F%B7%E2%80%9D%E7%B3%BBP%E5%9B%BE%22%7D&rank=&style_id=40132&topic_id=7718978349028868634
-    - 新浪科技：“骑手生日当天被封号登热搜”，美团辟谣 https://finance.sina.com.cn/tech/shenji/2026-12-14/doc-inkeannk4023406.shtml
-- **[2 个平台]** 甘肃白银市会宁县发生5.8级地震，中国地震局启动四级应急响应（澎湃热榜） https://www.thepaper.cn/newsDetail_forward_34692702
-    - NewsNow 腾讯新闻 综合早报：甘肃白银市会宁县发生5.8级地震 震源深度10千米 https://view.inews.qq.com/a/20261214A03N2J00
-- **[2 个平台]** 伟大的长征（NewsNow 腾讯视频 热搜榜） https://v.qq.com/x/cover/mzc00200p1ilkw3.html
-    - NewsNow 爱奇艺 热播榜：伟大的长征 https://www.iqiyi.com/v_1jm50v4hx7c.html
-- **[2 个平台]** 西安一小学家长群接龙驱逐 9 岁转校生，校方被判存在过错，为何会演变至此？哪些环节本可避免矛盾升级？（知乎热榜） https://api.zhihu.com/questions/2115590852017927909
-    - 头条热榜：9岁转校生遭家长群接龙驱逐 https://www.toutiao.com/trending/7718745414450872882/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718745414450872882%22%2C%22hot_board_impr_id%22%3A%2220261214180437AE6F70B95914B618B3C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%229%E5%B2%81%E8%BD%AC%E6%A0%A1%E7%94%9F%E9%81%AD%E5%AE%B6%E9%95%BF%E7%BE%A4%E6%8E%A5%E9%BE%99%E9%A9%B1%E9%80%90%22%7D&rank=&style_id=40132&topic_id=7718745414450872882
-- **[2 个平台]** 人民锐评：“师生互扇耳光”辞退教师，舆论为何不买账（澎湃热榜） https://www.thepaper.cn/newsDetail_forward_34691906
-    - NewsNow 腾讯新闻 综合早报：人民锐评：“师生互扇耳光”辞退教师，舆论为何不买账 https://view.inews.qq.com/a/20261213A0BIIE00
-- **[2 个平台]** Researchers found that video games like Tetris can hinder AI cyberattacks（TechCrunch） https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/
-    - The Verge：Researchers derailed AI cyberattacks with video games https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+- **[7 个平台]** GPT-6.3 Astra杀疯了（贴吧热议） https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374681&topic_name=GPT-6.3%20Astra%E6%9D%80%E7%96%AF%E4%BA%86
+    - NewsNow 掘金：GPT-6.3 Astra 深度实测：看了 10 个社区作品，做了 8 个实验，最后用它给自己剪了一期评测视频 https://juejin.cn/post/7718358221707460635
+    - 爱范儿：GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了 https://www.ifanr.com/1701553?utm_source=rss&utm_medium=rss&utm_campaign
+    - 爱范儿：GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？ https://www.ifanr.com/1701500?utm_source=rss&utm_medium=rss&utm_campaign
+    - 人人都是产品经理：不用 GPT-6.3 Astra 也能制作任意城市文旅宣传大片，提示词已就绪！ https://www.woshipm.com/ai/6510570.html
+    - 人人都是产品经理：我用 GPT-Astra 6.3 复刻复杂 UI 与可编辑 SVG，1:1 还原还带交互！(附 4 个实操案例) https://www.woshipm.com/ai/6510510.html
+    - HN 中文：GPT-6.3 Astra 在视频创作和 3D 建模方面表现强悍 https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
+    - OpenAI News：Introducing GPT‑6.3 Astra https://openai.com/index/introducing-gpt-6-3-astra
+    - NewsNow 虫部落 最新：GPT-6.3Astra恐怖如斯，现在终于理解哪些数学家为什么那么绝望了 https://www.chongbuluo.com/thread-25514-1-1.html
+- **[6 个平台]** DeepSeekV4.1Flash发布（贴吧热议） https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374706&topic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83
+    - 爱范儿：早报｜DeepSeek V4.1 Flash更新，昇腾参与训练/OpenAI推出Skydive：开口就能操作Mac/苹果国行AI正式上线 https://www.ifanr.com/1701326?utm_source=rss&utm_medium=rss&utm_campaign
+    - 开源中国：DeepSeek V4.1-Flash-1214 发布，强化模型执行长程复杂任务的 CUA 能力 https://www.oschina.net/news/504301/deepseek-v4-1-flash-1214
+    - 人人都是产品经理：DeepSeek-V4.1-Flash-1214 来了，由英伟达和昇腾 950DT 联合训练 https://www.woshipm.com/ai/6510494.html
+    - NewsNow 酷安：DeepSeek-V4.1-Flash-1214 现已正式上线 https://www.coolapk.com/feed/75612509
+    - ITmedia AI+（日文）：「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上 https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/
+- **[3 个平台]** 谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作（IT之家） https://www.ithome.com/1/042/492.htm
+    - cnBeta：Google将Gemini Live高级智能体功能向免费用户开放 https://www.cnbeta.com.tw/articles/tech/1590916.htm
+    - NewsNow AIHOT：谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能 https://aihot.news/items/rxvaawgjeze3x8aca8hja9faf
+- **[3 个平台]** 中美延长关税暂停措施期限？中方回应（澎湃热榜） https://www.thepaper.cn/newsDetail_forward_34703193
+    - NewsNow 凤凰网：中美同意延长关税暂停措施的期限？外交部回应 https://news.ifeng.com/c/8ysQ5xILPEG
+    - NewsNow 腾讯新闻 综合早报：中美同意延长关税暂停措施的期限？中方回应 https://view.inews.qq.com/a/20261215A0AKDO00
+- **[3 个平台]** 国行“Apple 智能”正式上线（开源中国） https://www.oschina.net/news/504304/apple-intelligence-available-to-users-in-china
+    - 少数派：国行 Apple 智能正式发布：这些功能已经准备好 https://sspai.com/post/118404
+    - NewsNow 酷安：iOS／iPadOS 27.3推送：Apple智能现已正式入华 https://www.coolapk.com/feed/75618973
+- **[2 个平台]** 三名安全及港口消息人士透露，伊拉克巴士拉石油港附近一艘正在装载燃油的油轮遭到无人机袭击。（金十快讯） https://flash.jin10.com/detail/20261216000649511800
+    - NewsNow 法布财经 快讯：伊拉克安全消息人士称，一艘外国油轮在巴士拉港附近遭到无人机袭击。 https://www.fastbull.com/cn/fastshort/4380632_1_1
+- **[2 个平台]** Claude now lets you create widgets on iOS and Android（TechCrunch） https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/
+    - Product Hunt：Claude Widgets https://www.producthunt.com/products/claude
+- **[2 个平台]** 谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业（Readhub）
+    - IT之家：谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业 https://www.ithome.com/1/042/513.htm
+- **[2 个平台]** The Dow has fallen below its year-end closing level, turning negative for the year.（金十快讯） https://flash.jin10.com/detail/20261215235635842800
+    - NewsNow MKTNews 快讯：The Dow has fallen below its year-end closing level, turning negative for the year. https://mktnews.net/flashDetail.html?id=01a27a6b-82ed-7449-b99d-7cc920b9f517
+- **[2 个平台]** 美国总统特朗普结束讲话。（金十快讯） https://flash.jin10.com/detail/20261215234841551800
+    - NewsNow 法布财经 快讯：美国总统特朗普：英国现在正在北海开采石油。 https://www.fastbull.com/cn/fastshort/4380637_1_1
+    - NewsNow 法布财经 快讯：美国总统特朗普：我是北海问题专家。 https://www.fastbull.com/cn/fastshort/4380636_1_1
+    - NewsNow 法布财经 快讯：美国总统特朗普：S-400问题已解决。 https://www.fastbull.com/cn/fastshort/4380635_1_1
+- **[2 个平台]** 习近平出席G20峰会第二阶段会议（百度热搜） https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5%E4%BC%9A%E8%AE%AE&sa=fyb_news
+    - 金十快讯：【习近平出席二十国集团领导人第二十一次峰会第二阶段会议】金十数据12月15日讯，当地时间12月15日上午，国家主席习近平在美国迈阿密出席二十国集团领导人第二十一次峰会第二阶段会议。 https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=1990329044342342243&channelId=1119&toc_style_id=feeds_default&module=ccnews%3A%2F%2Fappclient%2Fpage%2Ffeeds%2Fdetail%3Furl%3Dhttps%253A%252F%252Fcontent-static.cctvnews.cctv.com%252Fsnow-book%252Findex.html%253Fitem_id%253D1990329044342342243%2526channelId%253D1119%2526toc_style_id%253Dfeeds_default
+- **[2 个平台]** China attends second session of 21st G20 summit（金十快讯） https://flash.jin10.com/detail/20261215234856800800
+    - NewsNow MKTNews 快讯：China attends second session of 21st G20 summit https://mktnews.net/flashDetail.html?id=01a27a64-81e6-7449-b99d-6a4fb846bc00
+- **[2 个平台]** U.S. President Trump concludes his remarks.（金十快讯） https://flash.jin10.com/detail/20261215234847179800
+    - NewsNow MKTNews 快讯：U.S. President Trump concludes his remarks. https://mktnews.net/flashDetail.html?id=01a27a64-5c37-7449-b99d-66fc0c86ed70
+- **[2 个平台]** 美国总统特朗普：伊朗向我们的航空母舰发射了11枚导弹。 我们全部摧毁了。 这简直让人难以置信。（金十快讯） https://flash.jin10.com/detail/20261215234806555800
+    - NewsNow 法布财经 快讯：特朗普：伊朗向我们的航空母舰发射了11枚导弹。我们将其全部摧毁。这令人难以置信。 https://www.fastbull.com/cn/fastshort/4380642_212_1
+- **[2 个平台]** 美国众议院议长约翰逊：若参议院通过法案，众议院将提前72小时通知复会。（金十快讯） https://flash.jin10.com/detail/20261215234731355800
+    - NewsNow 法布财经 快讯：美国众议院议长约翰逊：若参议院通过法案，众议院将提前72小时通知复会。 https://www.fastbull.com/cn/fastshort/4380639_212_1
+- **[2 个平台]** U.S. President Trump: Britain is now drilling for oil in the North Sea.（金十快讯） https://flash.jin10.com/detail/20261215234535244800
+    - NewsNow MKTNews 快讯：U.S. President Trump: Britain is now drilling for oil in the North Sea. https://mktnews.net/flashDetail.html?id=01a27a61-6e78-7449-b99d-4ff2ad2af2e7
+- **[2 个平台]** Nvidia reportedly pauses AI chip shipments to China（TechCrunch） https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/
+    - Google News AI（英文）：Nvidia reportedly pauses AI chip shipments to China - TechCrunch https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkJrNlBvYnY0RElzZDF3RFdtQ0hjS1o3THlPRVEwcE9seDJLWHBLbFBDLU9QeWRlbUh6RFctLTNjRHdSb3JJOWEwUC1ZdTVDc29kTlFYQUJpQnU5UG84NHY4bXVkbzFtN2doUG9qWkRsQWR1a01qWE4wZFVNcUdQODlnaE5xTnFMSEE1R012WQ?oc=5
+- **[2 个平台]** 甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正（IT之家） https://www.ithome.com/1/042/490.htm
+    - NewsNow AIHOT：甲骨文提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正 https://aihot.news/items/d4gldrf66230w9lnfhlnka8o0
+- **[2 个平台]** AI 如何影响哈佛的 Math 55 课（Solidot） https://www.solidot.org/story?sid=86169
+    - HN 中文：AI 如何影响哈佛大学的 Math 55 课程 https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa
+- **[2 个平台]** ppi（Google Trends 韩国） https://trends.google.com/trending/rss?geo=KR
+    - Google Trends 香港：ppi https://trends.google.com/trending/rss?geo=HK
 
 ## AI（15 条，同一个源最多 3 条，72 小时内的在前、多平台优先、再按发布时间从新到旧，过期的垫底）
 
 | 题 | 源 | 平台数 | 发布时间 | 链接 |
 |---|---|---|---|---|
-| Anthropic boss says 'we don't know how' AI models work | BBC Technology | 2 | 12-14 17:43 | https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss |
-| 特斯拉FSD订阅地区名单新增“中国” ，特斯拉中国客服回应：暂未收到相关通知 | 新浪科技 | 2 | 12-14 14:58 | https://finance.sina.com.cn/tech/shenji/2026-12-14/doc-inkeasum2986914.shtml |
-| 仅145页论文！黎曼猜想被OpenAI用全新方法证明 | 量子位 | 2 | 12-13 20:56 | https://www.qbitai.com/2026/12/516751.html |
-| 不抽帧、不上云，如何让多模态大模型实时看懂视频？ | InfoQ 中文 | 1 | 12-15 00:31 | https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&utm_medium=article |
-| 谷歌开源 ABFS，助力大型 Git 仓库加速开发 | InfoQ 中文 | 1 | 12-15 00:00 | https://www.infoq.cn/article/lsr2E99zlKesegS5Lgzo?utm_source=rss&utm_medium=article |
-| Think Tasks, Not Tokens：重新思考 Agent 时代的云计算 | InfoQ 中文 | 1 | 12-14 23:58 | https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1?utm_source=rss&utm_medium=article |
-| Scoop: House Dems hit with early pressure for AI crackdown - Axios | Google News AI（英文） | 1 | 12-14 18:00 | https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3poRDV5UWZjTV9FQWoyMUtzX21pQzRYbUFxZmFkQklzYjlOcE5FSkV6UERrUGI3WmVEX1NyMEZBQ3czSUVKek1KWDZYTHRaTWtBQlA3dTlqaWZRVERhTkJxNXZNRXQ3eWxETTFwOFNRajg4OTdJS0VGMjhLZEhMN01iaG9kNE1rR1E?oc=5 |
-| How AI program Artex is supercharging cyberattacks around the world - NBC News | Google News AI（英文） | 1 | 12-14 18:00 | https://news.google.com/rss/articles/CBMinwFBVV95cUxPSXdxckZ3UWZFbHI4SG5IOVZDYnVfV01BOW9kWm5adURVUTRjQnVoVEFVeVpOeGhHTXVRenR1RmxmQzZiRnRUdDdRVWNlYU9aY2JxYktxRWdDbzZka1hBd0h1MTQ4UFNhV1l3dWtFa3p1RkExdWVYN0ZUem9acWZSZUlDRmFJZ21tZHlQM2JfeDQ1YjhzajZzNUNTM0RsdzQ?oc=5 |
-| ‘Project Vellum’: Inside Meta’s effort to train AI on millions of books — without paying the authors - Politico | Google News AI（英文） | 1 | 12-14 18:00 | https://news.google.com/rss/articles/CBMizAFBVV95cUxNTElyTFRiMmhuMzVrVlFtcjV0RFdWZk5PRE93NFVweTU4cGhfUUdFc3FKWUJmZ2dJa1hqWnk1TVlRMTNqcTZrdC1lWnUwMDBvOThjZlF1MmVvdHA0bXJqczdyUENfNzUxaHpHOFdfY2FlY2dxbC1BMENZVDhMTjU4M3RnWllhUGxTWEZnay1XVUlac2xoMXlsZmdXM1h4a2lJNTBpU3NHMGN2ZkIybUdzQ3Y1b2RzRjJIRV9ZaElMV2xRT0RHUFZwaFVmd08?oc=5 |
-| n8n Agents 新增 Microsoft Teams、WhatsApp 和 API 渠道 | NewsNow AIHOT | 1 | 12-14 17:27 | https://aihot.news/items/bis5oz2w8uguh249g5at6zqyo |
-| 美国国会拟用光速延迟验证AI芯片位置，Nvidia态度软化 | NewsNow AIHOT | 1 | 12-14 17:00 | https://aihot.news/items/thkk2ss8e4zrbk38xfqg017z6 |
-| Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】 | ITmedia AI+（日文） | 1 | 12-14 16:30 | https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html |
-| Amodei 主张给 AI 自我改进设限速 | NewsNow AIHOT | 1 | 12-14 16:18 | https://aihot.news/items/yu5x29bybo8yxe4yh6b05bmce |
-| アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱　どう統制する？ | ITmedia AI+（日文） | 1 | 12-14 13:20 | https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html |
-| Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem | arXiv cs.AI | 1 | 12-14 13:00 | https://arxiv.org/abs/2612.17398 |
+| Nvidia reportedly pauses AI chip shipments to China | TechCrunch | 2 | 12-15 23:11 | https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/ |
+| 甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正 | IT之家 | 2 | 12-15 23:01 | https://www.ithome.com/1/042/490.htm |
+| Dangerous AI incident could be weeks away, warns PM | BBC Technology | 2 | 12-15 21:21 | https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss |
+| Anthropic boss says 'we don't know how' AI models work | BBC Technology | 2 | 12-14 12:45 | https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss |
+| 把 AI 塞进原有的研发流程，就能提效吗？ | InfoQ 中文 | 1 | 12-16 07:15 | https://www.infoq.cn/video/DbgS3J3XRVmAxu1wYUjm?utm_source=rss&utm_medium=article |
+| AI 开始挑战密码学，互联网迎来一场大规模加密迁移 | InfoQ 中文 | 1 | 12-16 04:30 | https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF?utm_source=rss&utm_medium=article |
+| OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式 | InfoQ 中文 | 1 | 12-16 04:24 | https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&utm_medium=article |
+| Opinion ｜ An AI ban is a terrible idea. Just look at Dune. - The Washington Post | Google News AI（英文） | 1 | 12-15 23:59 | https://news.google.com/rss/articles/CBMiowFBVV95cUxNcGpRQW93N0hkSksxR3Z4X002SDdkX3JHWE1GSHZDTERiYmJnYzVlOXFsWkJGMEhtbzIwekc3RzV5ZTZoWnBPTHdFQVU5VzZLcXdhTFJCYWN5WjVSSWZRcm9hTGhxN0JTVUh1YS16WEFSeUdFV0FuODdlR0t2elJad0lxUkpSTy0wVDdyWWw0QWxfSl9DYnlBQl84WldOX3E5U3BN?oc=5 |
+| Manus 接入 Kling 4.5 Preview | NewsNow AIHOT | 1 | 12-15 23:34 | https://aihot.news/items/k6fnz3y23h45w9z04t9gmi0is |
+| OpenAI rolls out 'Skydive' AI tool that lets users control a computer by talking to it - CNBC | Google News AI（英文） | 1 | 12-15 23:32 | https://news.google.com/rss/articles/CBMixgFBVV95cUxOcGdrZGtRRjRrckRjYzdwdUF5SlNNMlF1ZWNMWHRLclpnUkZuQ3FIcG5FWGxMajk3dzJERms3MHB5VHdKY1ltZzR2X19SNjZsYWFGWXRDMGdnSmk2QnljM2VEM3Rxa1ZFOGlSQ19PZDllbmlmYi1LNWN3UGxsZF92bXNpN1dkV2h3VXlMVGVTYlFwMjZXcmVBanY1U0ZkLTFEWGhxZFJrQUVLVUJVdWpsai1zci1vcUhOY0p4SG5YTl9VWHZfeHc?oc=5 |
+| Anthropic CEO Spending More Time on AI Lab’s Biology Work - Bloomberg | Google News AI（英文） | 1 | 12-15 23:27 | https://news.google.com/rss/articles/CBMitgFBVV95cUxNQXZnR3p6cVVPVmtKb09rcFhrSnhTZmp1RnhwN016b0M4WnlOS0IyNXJ4QVdGTmVWWE54WkNKOXlLRjB1V24xQWlmWXZXaW9jODZpR2d2VDlZZ0U2QnQ1a3ZFdkJIRmI0VDBSNWg2MHJpR1NHbmw1WmlVRmVtUXZsSkhMMHBLaE81ZUJZMDAzWGVwMk1oQ1pjSWdNNGdzNGR1TVBCVUtJUnFDc2VoRmpZdDlkM1M4dw?oc=5 |
+| Hugging Face CEO 反驳 Anthropic 的 AI 危险论 | NewsNow AIHOT | 1 | 12-15 23:26 | https://aihot.news/items/vgid2jt93u58rxf4srok2nnmo |
+| Tripo 推出 H3.5 Official 3D 生成模型 | NewsNow AIHOT | 1 | 12-15 23:00 | https://aihot.news/items/xj9nkviu5rd48w8q7cn4ktu59 |
+| NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？ | ITmedia AI+（日文） | 1 | 12-15 16:00 | https://www.itmedia.co.jp/business/articles/2612/15/news040.html |
+| AI use is accelerating. So is the gap between companies. | OpenAI News | 1 | 12-15 14:00 | https://openai.com/index/enterprise-ai-in-2027 |
 
 ## 科技（15 条，同一个源最多 3 条，72 小时内的在前、多平台优先、再按发布时间从新到旧，过期的垫底）
 
 | 题 | 源 | 平台数 | 发布时间 | 链接 |
 |---|---|---|---|---|
-| OpenAI 发布 GPT-6.3 As | NewsNow 掘金 | 5 | 12-14 15:44 | https://juejin.cn/post/7717880494365818943 |
-| 2 连板航锦科技：与深度求索无任何业务往来 也未持有深度求索的股权 | Readhub | 2 | - | https://api3.cls.cn/share/article/2561585?os=web&sv=8.4.6&app=CailianpressWeb |
-| 航锦科技：与 DeepSeek 无业务往来 未持有其股权 | Readhub | 1 | 12-14 18:02 | - |
-| 马克龙确认新建八座核反应堆 法国核能复兴引发争议 | cnBeta | 1 | 12-14 17:53 | https://www.cnbeta.com.tw/articles/tech/1590716.htm |
-| 韩国推出全民AI免费服务“AI for All” 力图降低对外国技术依赖 | cnBeta | 1 | 12-14 17:52 | https://www.cnbeta.com.tw/articles/tech/1590714.htm |
-| 专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」 | 爱范儿 | 1 | 12-14 17:49 | https://www.ifanr.com/1700882?utm_source=rss&utm_medium=rss&utm_campaign |
-| 黑鲨：凤鸣 BE32、头戴 Ultra 耳机将延期上市 | IT之家 | 1 | 12-14 17:31 | https://www.ithome.com/1/041/646.htm |
-| 代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物 | 爱范儿 | 1 | 12-14 17:30 | https://www.ifanr.com/1700946?utm_source=rss&utm_medium=rss&utm_campaign |
-| 谷歌 AI 模型 Gemini 4 明年 1 月 12 日起对缓存写入涨价，按基础输入 1.25 倍计价 | IT之家 | 1 | 12-14 17:27 | https://www.ithome.com/1/041/645.htm |
-| Lucid 将召回超 2.7 万辆 Air 电动汽车：副驾安全气囊可能无法展开 | IT之家 | 1 | 12-14 17:26 | https://www.ithome.com/1/041/644.htm |
-| 法国计划新建 14 座核反应堆 | Solidot | 1 | 12-14 17:10 | https://www.solidot.org/story?sid=86160 |
-| 百曜科技获近2亿元新融资，华控基金等参投 | 新浪科技 | 1 | 12-14 16:56 | https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkeaxam4658504.shtml |
-| 从性能优化到内核调试：我的 PostgreSQL 19 六项开源贡献 | 开源中国 | 1 | 12-14 16:55 | https://my.oschina.net/u/5729420/blog/19835617 |
-| 三星再次探索电机辅助铰链 新专利暗示折叠屏或迎来智能调节特性 | cnBeta | 1 | 12-14 16:44 | https://www.cnbeta.com.tw/articles/tech/1590712.htm |
-| 谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外 | 爱范儿 | 1 | 12-14 16:05 | https://www.ifanr.com/1700917?utm_source=rss&utm_medium=rss&utm_campaign |
+| GPT-6.3 Astra杀疯了 | 贴吧热议 | 7 | 12-15 21:13 | https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374681&topic_name=GPT-6.3%20Astra%E6%9D%80%E7%96%AF%E4%BA%86 |
+| DeepSeekV4.1Flash发布 | 贴吧热议 | 6 | 12-15 16:04 | https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374706&topic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83 |
+| 谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作 | IT之家 | 3 | 12-15 23:03 | https://www.ithome.com/1/042/492.htm |
+| 国行“Apple 智能”正式上线 | 开源中国 | 3 | 12-15 11:55 | https://www.oschina.net/news/504304/apple-intelligence-available-to-users-in-china |
+| 谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业 | Readhub | 2 | 12-16 00:02 | - |
+| AI 如何影响哈佛的 Math 55 课 | Solidot | 2 | 12-15 22:43 | https://www.solidot.org/story?sid=86169 |
+| 苹果首次在美国得州休斯敦工厂组装Mac mini | 36氪快讯 | 2 | 12-15 21:44 | https://www.36kr.com/newsflashes/4113460424279809 |
+| 苹果或将于三月底启动iPhone 18、18e及Air 2量产 | cnBeta | 1 | 12-16 00:06 | https://www.cnbeta.com.tw/articles/tech/1590936.htm |
+| 法拉第未来剥离整车资产，转向具身智能与 AI 视舱业务 | Readhub | 1 | 12-15 23:47 | - |
+| Omdia：通用 DRAM 内存价格将在 2028 年转跌 12%，2029 年再跌 30% | IT之家 | 1 | 12-15 23:44 | https://www.ithome.com/1/042/512.htm |
+| 塔防游戏《植物大战僵尸 2》鸿蒙版官宣明日上线，号称“还是原来的味道” | IT之家 | 1 | 12-15 23:34 | https://www.ithome.com/1/042/511.htm |
+| 三星公布UFS 5.0存储技术细节：顺序读取速度达10.8GB/s 功耗降低40% | cnBeta | 1 | 12-15 23:28 | https://www.cnbeta.com.tw/articles/tech/1590934.htm |
+| NVIDIA Shield TV 2曝光 4GB内存+原生AV1解码 | cnBeta | 1 | 12-15 23:27 | https://www.cnbeta.com.tw/articles/tech/1590932.htm |
+| 韩国AI高考数学得22分，李在明回应：刚出生的孩子比不了哈佛学生 | 新浪科技 | 1 | 12-15 22:44 | https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkefsxh7333965.shtml |
+| 海光信息谈国产算力新挑战：训练能力、生态与安全缺一不可 | 新浪科技 | 1 | 12-15 22:19 | https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefsxh7314639.shtml |
 
 ## 热榜（15 条，同一个源最多 3 条，72 小时内的在前、多平台优先、再按发布时间从新到旧，过期的垫底）
 
 | 题 | 源 | 平台数 | 发布时间 | 链接 |
 |---|---|---|---|---|
-| 甘肃会宁 5.8 级地震已致 62人遇难、百余人受伤，目前救援进展如何？还有哪些信息值得关注？ | 知乎热榜 | 4 | 12-14 07:22 | https://api.zhihu.com/questions/2115708293750583412 |
-| GPT6.3复原圆明园 | 头条热榜 | 3 | 12-14 16:07 | https://www.toutiao.com/trending/7718331425300955163/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718331425300955163%22%2C%22hot_board_impr_id%22%3A%2220261214180437AE6F70B95914B618B3C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22GPT6.3%E5%A4%8D%E5%8E%9F%E5%9C%86%E6%98%8E%E5%9B%AD%22%7D&rank=&style_id=40132&topic_id=7718331425300955163 |
-| 习近平对甘肃5.8级地震作重要指示 | 百度热搜 | 3 | 12-14 10:05 | https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%835.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%BD%9C%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA&sa=fyb_news |
-| 未获版号，《GTA6》国内全面禁播，平台回应 | 新浪科技 | 2 | 12-14 15:30 | https://finance.sina.com.cn/tech/shenji/2026-12-14/doc-inkeannk4015201.shtml |
-| “骑手生日当天被封号”系P图 | 头条热榜 | 2 | 12-14 11:42 | https://www.toutiao.com/trending/7718978349028868634/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718978349028868634%22%2C%22hot_board_impr_id%22%3A%2220261214180437AE6F70B95914B618B3C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E9%AA%91%E6%89%8B%E7%94%9F%E6%97%A5%E5%BD%93%E5%A4%A9%E8%A2%AB%E5%B0%81%E5%8F%B7%E2%80%9D%E7%B3%BBP%E5%9B%BE%22%7D&rank=&style_id=40132&topic_id=7718978349028868634 |
-| 甘肃白银市会宁县发生5.8级地震，中国地震局启动四级应急响应 | 澎湃热榜 | 2 | 12-14 06:05 | https://www.thepaper.cn/newsDetail_forward_34692702 |
-| 伟大的长征 | NewsNow 腾讯视频 热搜榜 | 2 | 12-14 00:00 | https://v.qq.com/x/cover/mzc00200p1ilkw3.html |
-| 西安一小学家长群接龙驱逐 9 岁转校生，校方被判存在过错，为何会演变至此？哪些环节本可避免矛盾升级？ | 知乎热榜 | 2 | 12-13 23:36 | https://api.zhihu.com/questions/2115590852017927909 |
-| 人民锐评：“师生互扇耳光”辞退教师，舆论为何不买账 | 澎湃热榜 | 2 | 12-13 23:05 | https://www.thepaper.cn/newsDetail_forward_34691906 |
-| 实测 GPT-6.3Astra 后不少用户称眩晕瘫坐，这款模型实际体验如何？ | 知乎热榜 | 2 | 12-12 13:39 | https://api.zhihu.com/questions/2115078405897168123 |
-| 武汉82趟列车临时停运 | 百度热搜 | 2 | - | https://m.baidu.com/s?word=%E6%AD%A6%E6%B1%8982%E8%B6%9F%E5%88%97%E8%BD%A6%E4%B8%B4%E6%97%B6%E5%81%9C%E8%BF%90&sa=fyb_news |
-| 特朗普没时间与高市早苗正式会谈 | 百度热搜 | 2 | - | https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E6%B2%A1%E6%97%B6%E9%97%B4%E4%B8%8E%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E6%AD%A3%E5%BC%8F%E4%BC%9A%E8%B0%88&sa=fyb_news |
-| 云南昆明一小区消防控制室夜间唱起 “空城计”，安全管理形同虚设被通报 | 澎湃热榜 | 1 | 12-14 18:05 | https://www.thepaper.cn/newsDetail_forward_34696665 |
-| 马洛塔：国米否认焦尔杰蒂短信，将起诉Report节目 | NewsNow 懂球帝 | 1 | 12-14 17:52 | https://www.dongqiudi.com/article/6756919 |
-| 意媒：拉齐奥有意签下热格罗瓦，尤文边锋或1月离队 | NewsNow 懂球帝 | 1 | 12-14 17:50 | https://www.dongqiudi.com/article/6756916 |
+| 中美延长关税暂停措施期限？中方回应 | 澎湃热榜 | 3 | 12-15 16:08 | https://www.thepaper.cn/newsDetail_forward_34703193 |
+| 如何评价《原神》角色预告-「达妮卡：锚刃旋游」？ | 知乎热榜 | 2 | 12-15 12:01 | https://api.zhihu.com/questions/2116140737700049072 |
+| 伟大的长征 | NewsNow 腾讯视频 热搜榜 | 2 | 12-15 00:00 | https://v.qq.com/x/cover/mzc00200p1ilkw3.html |
+| 明年稳楼市方向明确 | 头条热榜 | 2 | - | https://www.toutiao.com/trending/7719515042449722943/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719515042449722943%22%2C%22hot_board_impr_id%22%3A%22202612160007518BA1FCDBEB1902D44483%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%98%8E%E5%B9%B4%E7%A8%B3%E6%A5%BC%E5%B8%82%E6%96%B9%E5%90%91%E6%98%8E%E7%A1%AE%22%7D&rank=&style_id=40132&topic_id=7719515042449722943 |
+| 这些降雪天气相关信息都是假的 | 百度热搜 | 2 | - | https://m.baidu.com/s?word=%E8%BF%99%E4%BA%9B%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84&sa=fyb_news |
+| 马斯克纠正对中国一错误认知 | NewsNow 微博 | 2 | - | https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E7%BA%A0%E6%AD%A3%E5%AF%B9%E4%B8%AD%E5%9B%BD%E4%B8%80%E9%94%99%E8%AF%AF%E8%AE%A4%E7%9F%A5%23&t=31&band_rank=8&Refer=top |
+| 校方通报学生使用演出服后集体退货：涉事学生已付款并致歉 | 澎湃热榜 | 1 | 12-16 00:05 | https://www.thepaper.cn/newsDetail_forward_34706782 |
+| 上海市政府代表团抵达台北参加“2026上海台北城市论坛” | 澎湃热榜 | 1 | 12-16 00:01 | https://www.thepaper.cn/newsDetail_forward_34706743 |
+| 阿斯报：西班牙候选球场承压，摩洛哥提议再加三座 | NewsNow 懂球帝 | 1 | 12-16 00:00 | https://www.dongqiudi.com/article/6759522 |
+| MVP三连，梅西在北美体育联盟比肩大谷翔平、张伯伦、拉塞尔 | NewsNow 懂球帝 | 1 | 12-15 23:57 | https://www.dongqiudi.com/article/6759519 |
+| 意媒记者：国米问题相当严重，门将也不让人放心 | NewsNow 懂球帝 | 1 | 12-15 23:53 | https://www.dongqiudi.com/article/6759515 |
+| 纽约时报扩大与谷歌授权协议允许AI使用报社内容 | NewsNow 靠谱新闻 | 1 | 12-15 23:42 | https://kaopu.news/story/2026-12-15/new-york-times-google-ai-content-deal-bb0e6c?utm_source=rss&utm_medium=feed |
+| 德国首位极右翼州长宣布设立再移民办公室 | NewsNow 靠谱新闻 | 1 | 12-15 23:42 | https://kaopu.news/story/2026-12-15/siegmund-announces-remigration-office-81ae2c?utm_source=rss&utm_medium=feed |
+| 欧盟批准特斯拉辅助驾驶系统为全境推出铺路 | NewsNow 靠谱新闻 | 1 | 12-15 23:37 | https://kaopu.news/story/2026-12-15/eu-approves-tesla-driver-assistance-rollout-79d228?utm_source=rss&utm_medium=feed |
+| 中国11月经济放缓 生产消费及投资均不及预期 | NewsNow 联合早报 | 1 | 12-15 22:51 | https://www.zaochenbao.com/news/china/202612/1587304.html |
 
 ## 财经（15 条，同一个源最多 3 条，72 小时内的在前、多平台优先、再按发布时间从新到旧，过期的垫底）
 
 | 题 | 源 | 平台数 | 发布时间 | 链接 |
 |---|---|---|---|---|
-| 证监会：加快推动外汇、液化天然气、电力等基础性战略性期货期权品种研发上市 | Readhub | 2 | 12-14 17:57 | - |
-| 我国成功发射卫星互联网低轨31组卫星 | 36氪快讯 | 2 | 12-14 17:13 | https://www.36kr.com/newsflashes/4111849797404164 |
-| AI手机碰上“生态墙” 豆包手机助手下线系统级智能体服务 | NewsNow 财联社热门 | 2 | 12-14 12:28 | https://www.cls.cn/detail/2561216 |
-| 2连板华电辽能：不涉及算电协同项目 | 36氪快讯 | 2 | - | https://www.36kr.com/newsflashes/4111895154017796 |
-| 明年起部分应税消费品征收环节后移 | NewsNow 微博 | 2 | - | https://s.weibo.com/weibo?q=%23%E6%98%8E%E5%B9%B4%E8%B5%B7%E9%83%A8%E5%88%86%E5%BA%94%E7%A8%8E%E6%B6%88%E8%B4%B9%E5%93%81%E5%BE%81%E6%94%B6%E7%8E%AF%E8%8A%82%E5%90%8E%E7%A7%BB%23&t=31&band_rank=2&Refer=top |
-| 证监会：支持新型消费、现代服务业以及传统产业等领域优质企业融资发展 | Readhub | 2 | - | https://www.yicai.com/news/103481488.html |
-| India's trade secretary: November import growth was driven by gold and oil. | 金十快讯 | 1 | 12-14 18:02 | https://flash.jin10.com/detail/20261214180247753800 |
-| 印度贸易秘书：11月进口增长源于黄金和石油。 | 金十快讯 | 1 | 12-14 18:02 | https://flash.jin10.com/detail/20261214180243117800 |
-| 请升级APP后查看 | 金十快讯 | 1 | 12-14 18:02 | https://flash.jin10.com/detail/72819434 |
-| Bank of Korea resumes gold buying after 13 years, purchases 350 kg of domestic gold | NewsNow MKTNews 快讯 | 1 | 12-14 17:47 | https://mktnews.net/flashDetail.html?id=01a273f3-28e7-7449-b971-09c0e538a988 |
-| The ONS will begin publishing seasonally adjusted monthly CPI data on Wednesday. | NewsNow MKTNews 快讯 | 1 | 12-14 17:46 | https://mktnews.net/flashDetail.html?id=01a273f1-e9ce-7449-b971-033db710daa0 |
-| UK 30-year bond yield falls to 5.488%, its lowest in five months. | NewsNow MKTNews 快讯 | 1 | 12-14 17:45 | https://mktnews.net/flashDetail.html?id=01a273f1-8712-7449-b970-fde8d0a03a71 |
-| 跌破1港元沦为仙股，锅圈让“95后闺女”管起了财务 | 钛媒体 | 1 | 12-14 17:43 | https://www.tmtpost.com/8239285.html |
-| 侯晓楠再变阵，阅文不养“闲干部” | 钛媒体 | 1 | 12-14 17:40 | https://www.tmtpost.com/8239532.html |
-| 克里姆林宫：（回应欧洲领导人试图点名俄罗斯总统普京一事）美国总统特朗普已呼吁他们保持尊重。 | NewsNow 法布财经 快讯 | 1 | 12-14 17:36 | https://www.fastbull.com/cn/fastshort/4379155_1_1 |
+| 三名安全及港口消息人士透露，伊拉克巴士拉石油港附近一艘正在装载燃油的油轮遭到无人机袭击。 | 金十快讯 | 2 | 12-16 00:06 | https://flash.jin10.com/detail/20261216000649511800 |
+| The Dow has fallen below its year-end closing level, turning negative for the year. | 金十快讯 | 2 | 12-15 23:56 | https://flash.jin10.com/detail/20261215235635842800 |
+| 美国总统特朗普结束讲话。 | 金十快讯 | 2 | 12-15 23:48 | https://flash.jin10.com/detail/20261215234841551800 |
+| 习近平出席G20峰会第二阶段会议 | 百度热搜 | 2 | 12-15 23:48 | https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5%E4%BC%9A%E8%AE%AE&sa=fyb_news |
+| 以色列新任总理埃森科特计划近期访美 | NewsNow 凤凰网 | 2 | - | https://news.ifeng.com/c/8ystjVWNB0d |
+| Trump: Iran fired 11 missiles at our aircraft carrier. We destroyed them all. It's incredible. | NewsNow MKTNews 快讯 | 1 | 12-15 23:48 | https://mktnews.net/flashDetail.html?id=01a27a63-e0ff-7449-b99d-5b89aa9b4fbe |
+| 特朗普与哈萨克斯坦和乌兹别克斯坦领导人签署投资美国的意向声明。 | NewsNow 法布财经 快讯 | 1 | 12-15 23:48 | https://www.fastbull.com/cn/fastshort/4380645_212_1 |
+| House Speaker Johnson: The House will give 72 hours’ notice before reconvening if the Senate passes the bill. | NewsNow MKTNews 快讯 | 1 | 12-15 23:47 | https://mktnews.net/flashDetail.html?id=01a27a63-410c-7449-b99d-551990a054b1 |
+| 标普将英国交通运输集团FirstGroup的评级展望调整为正面，并确认其“BBB”长期信用评级。 | NewsNow 法布财经 快讯 | 1 | 12-15 23:47 | https://www.fastbull.com/cn/fastshort/4380641_204_1 |
+| 特朗普：我们曾有几套爱国者系统由外国人员操作时发生爆炸。他们对此毫无头绪，因为操作很复杂。 | NewsNow 法布财经 快讯 | 1 | 12-15 23:46 | https://www.fastbull.com/cn/fastshort/4380640_212_1 |
+| U.S. President Trump: I am an expert on the North Sea issue. | NewsNow MKTNews 快讯 | 1 | 12-15 23:45 | https://mktnews.net/flashDetail.html?id=01a27a61-5bec-7449-b99d-45cc1162b467 |
+| 幕墙主业失速下的突围，恒尚节能5.5亿押注存储标的｜并购一线 | 钛媒体 | 1 | 12-15 22:59 | https://www.tmtpost.com/8242003.html |
+| DeepSeek Trains Models on Huawei Chips, Steps Up AI Agent | 钛媒体 | 1 | 12-15 22:00 | https://www.tmtpost.com/8241990.html |
+| 从制造到调用，187页报告，拆解中美算力布局 | 钛媒体 | 1 | 12-15 21:51 | https://www.tmtpost.com/8239519.html |
+| 5天3板中旗新材：目前未开展半导体设备制造业务 | 36氪快讯 | 1 | - | https://www.36kr.com/newsflashes/4113467160037127 |
 
 ## 产品（15 条，同一个源最多 3 条，72 小时内的在前、多平台优先、再按发布时间从新到旧，过期的垫底）
 
 | 题 | 源 | 平台数 | 发布时间 | 链接 |
 |---|---|---|---|---|
-| OpenAI证明π与e代数独立，只用21页 | 量子位 | 2 | 12-14 14:55 | https://www.qbitai.com/2026/12/516837.html |
-| 来感受一下GPT-6.3 Astra迭代持续24小时的视觉盛宴吧。 | 人人都是产品经理 | 1 | 12-14 17:58 | https://www.woshipm.com/ai/6510236.html |
-| 烧掉6亿token，我决定开源1个专为GPT 6.3 Astra而生的3D PPT Skill | 人人都是产品经理 | 1 | 12-14 17:57 | https://www.woshipm.com/ai/6510234.html |
-| 机器越跑越快，人反而更需要知道要往哪跑。 | 人人都是产品经理 | 1 | 12-14 17:56 | https://www.woshipm.com/ai/6510227.html |
-| Counter-Strike 2 | NewsNow Steam | 1 | 12-14 17:42 | https://store.steampowered.com/app/730/CounterStrike_2/ |
-| Dota 2 | NewsNow Steam | 1 | 12-14 17:42 | https://store.steampowered.com/app/570/Dota_2/ |
-| PUBG: BATTLEGROUNDS | NewsNow Steam | 1 | 12-14 17:42 | https://store.steampowered.com/app/578080/PUBG_BATTLEGROUNDS/ |
-| 从 iPhone Duo 到 Mac，听开发者聊 Apple 游戏体验 | 少数派 | 1 | 12-14 16:12 | https://sspai.com/post/120661 |
-| 鸡毛蒜皮 | V2EX 热门 | 1 | 12-14 15:40 | https://www.v2ex.com/t/1264585 |
-| [送码][macOS] iShot 又要续订阅了，自己做了个截图录屏工具 PokoShot：一个 App 替代 iShot + Snipaste + Screen Studio | V2EX 热门 | 1 | 12-14 15:16 | https://www.v2ex.com/t/1264572 |
-| 这个月杠杆赚了 32.1W 刀，怎么运回国难住我了，特来请教 | V2EX 热门 | 1 | 12-14 13:38 | https://www.v2ex.com/t/1264519 |
+| Grand Theft Auto V Enhanced | NewsNow Steam | 1 | 12-16 00:06 | https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/ |
+| Counter-Strike 2 | NewsNow Steam | 1 | 12-16 00:06 | https://store.steampowered.com/app/730/CounterStrike_2/ |
+| Dota 2 | NewsNow Steam | 1 | 12-16 00:06 | https://store.steampowered.com/app/570/Dota_2/ |
+| 拆解腾讯WorkBuddy：AI Agent 背后的企业级AICC可信机密计算推理实践 | 人人都是产品经理 | 1 | 12-15 20:30 | https://www.woshipm.com/ai/6510809.html |
+| 产品可以当天上线，业务交付却卡在最后一步？？ | 人人都是产品经理 | 1 | 12-15 20:14 | https://www.woshipm.com/pd/6510756.html |
+| 红果上线[果条]，张一鸣又多了个收费站？ | 人人都是产品经理 | 1 | 12-15 19:39 | https://www.woshipm.com/ai/6510744.html |
+| 社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物 | 少数派 | 1 | 12-15 17:03 | https://sspai.com/post/120727 |
+| 具透 ｜ 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性 | 少数派 | 1 | 12-15 15:37 | https://sspai.com/post/120587 |
+| 《王国之泪》PC 原生移植版 TotK PC Recomp v0.5.3 发布：性能提升 9%～21%，9 年前的 GTX 1050 Ti 也能跑到 60 FPS | 小众软件 | 1 | 12-15 15:15 | https://www.appinn.com/totk-pc-recomp-0-5-3/ |
+| Strata 0.2.31 发布：新增 7 款量化模型，优化模型加载与下载 | 小众软件 | 1 | 12-15 15:01 | https://www.appinn.com/strata-0-2-31/ |
+| 这个跨年夜，来贵阳和科技一起过节 | 少数派 | 1 | 12-15 11:57 | https://sspai.com/post/120730 |
+| 上架 deepseek-v4.1-flash-1214，送 ¥10 测试，全天闲时价 | V2EX 热门 | 1 | 12-15 11:56 | https://www.v2ex.com/t/1264800 |
+| 感觉人生没什么新鲜的事物 | V2EX 热门 | 1 | 12-15 11:49 | https://www.v2ex.com/t/1264795 |
+| 临近年末突然被约谈了，被卡在试用期最后一个月，求助，要找律师么？ | V2EX 热门 | 1 | 12-15 11:16 | https://www.v2ex.com/t/1264779 |
 | TailRemote – 仅 500KB 的开源远程桌面工具，基于 Tailscale 网络，最高 120 帧 | 小众软件 | 1 | 12-14 12:17 | https://www.appinn.com/tailremote/ |
-| 年末特惠，正版软件大促 6 折起！Fences 7、Start11 v3、Unfold 等多款软件 | 小众软件 | 1 | 12-14 11:09 | https://www.appinn.com/lizhi-2612122/ |
-| 新服务器入门指南[1]：两条命令，让 Ubuntu / Debian 自动更新，从此告别每日登录服务器 | 小众软件 | 1 | 12-14 10:58 | https://www.appinn.com/ubuntu-debian-automatic-security-updates/ |
-| 不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感 | 少数派 | 1 | 12-14 10:00 | https://sspai.com/post/120610 |
 
 ## 海外（15 条，同一个源最多 3 条，72 小时内的在前、多平台优先、再按发布时间从新到旧，过期的垫底）
 
 | 题 | 源 | 平台数 | 发布时间 | 链接 |
 |---|---|---|---|---|
-| Meta resolves outage after Instagram, Facebook and WhatsApp go down | BBC Technology | 2 | 12-14 17:52 | https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss |
-| Researchers found that video games like Tetris can hinder AI cyberattacks | TechCrunch | 2 | 12-13 23:00 | https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/ |
-| 两个朋友，一个梦想，无数灾难——过于诚实的影评 | BestBlogs | 1 | 12-15 21:00 | https://www.bestblogs.dev/en/article/902b137943?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item |
-| 不受约束的权力带来的末日幻梦——过于坦诚的影评 | BestBlogs | 1 | 12-14 21:00 | https://www.bestblogs.dev/en/article/57e703b4d1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item |
-| DFIRST | Product Hunt | 1 | 12-14 18:04 | https://www.producthunt.com/products/dfirst |
-| Jason AI GTM Harness | Product Hunt | 1 | 12-14 18:04 | https://www.producthunt.com/products/reply-io |
-| PixVerse V7 | Product Hunt | 1 | 12-14 18:04 | https://www.producthunt.com/products/pixverse |
-| 纽约市启用了近 20 间免费公共厕所，市政府称已有数千人使用 | BestBlogs | 1 | 12-14 18:00 | https://www.bestblogs.dev/en/article/bcaec25102?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item |
-| horb of the mivvel | Lobsters | 1 | 12-14 17:48 | https://dn42.burble.com/additional/horb/ |
-| Lawmaker Calls for Jensen Huang to Step Down After Testimony | The Information | 1 | 12-14 17:46 | https://www.theinformation.com/briefings/lawmaker-calls-jensen-huang-step-testimony |
-| Thinking Machines Lab Strikes AI Partnership With Palantir | The Information | 1 | 12-14 17:46 | https://www.theinformation.com/briefings/thinking-machines-strikes-ai-partnership-palantir |
-| OpenAI Hires New CMO From Uber | The Information | 1 | 12-14 17:46 | https://www.theinformation.com/briefings/openai-hires-new-cmo-uber |
-| なぜ「今年の漢字」の5位に「旺」 | Yahoo Japan 热门（日文） | 1 | 12-14 17:37 | https://news.yahoo.co.jp/pickup/6606241?source=rss |
-| China's top envoy calls for winter tourism cooperation with N. Korea at key ski resort | 韩联社（英文） | 1 | 12-14 17:32 | https://en.yna.co.kr/view/AEN20261214009900315 |
-| own.page 2.0 - 粘贴一个链接，AI 即可为你打造便当式个人主页链接 | Product Hunt 中文 | 1 | 12-14 17:26 | https://www.producthunt.com/r/AO6UXDQ3KE3FL5 |
+| Claude now lets you create widgets on iOS and Android | TechCrunch | 2 | 12-16 00:05 | https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/ |
+| Apple expands the App Store’s business model by letting devs offer group subscriptions | TechCrunch | 1 | 12-16 00:07 | https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/ |
+| Karpo Land | Product Hunt | 1 | 12-16 00:07 | https://www.producthunt.com/products/karpo-land |
+| SciSpace API | Product Hunt | 1 | 12-16 00:07 | https://www.producthunt.com/products/typeset |
+| Supercedric | Product Hunt | 1 | 12-16 00:06 | https://www.producthunt.com/products/supercedric |
+| Public’s new trading platform is built around AI | The Verge | 1 | 12-16 00:03 | https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform |
+| Tesla gets the green light for FSD rollout in Europe | The Verge | 1 | 12-16 00:03 | https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout |
+| Science Corp. Is Making a ‘Living’ Brain Implant | Wired | 1 | 12-16 00:00 | https://www.wired.com/story/science-corp-living-brain-implant/ |
+| Ash 使用 8 GB Jetson 驱动真实机械臂，技能全部在模拟环境中习得 | BestBlogs | 1 | 12-15 23:47 | https://www.bestblogs.dev/en/article/3b2a2d06c7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item |
+| 韩国 HD Hyundai Electric 押注美国 AI 电力热潮，投资 $85mn | BestBlogs | 1 | 12-15 23:40 | https://www.bestblogs.dev/en/article/bb1afe478f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item |
+| 本田汽车业务可为自身投资提供资金：首席财务官 | BestBlogs | 1 | 12-15 23:35 | https://www.bestblogs.dev/en/article/3dd9b03a57?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item |
+| Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening | The Verge | 1 | 12-15 23:35 | https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening |
+| Arctic saw record greening, worsening ocean acidification in 2026 | Ars Technica | 1 | 12-15 23:33 | https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/ |
+| ローソン アバター接客を大幅増へ | Yahoo Japan 热门（日文） | 1 | 12-15 23:20 | https://news.yahoo.co.jp/pickup/6606387?source=rss |
+| Haiku 活动与合同报告，2026年11月 | HN 中文 | 1 | 12-15 23:15 | https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026 |
 
 ## 热搜词（15 条，同一个源最多 3 条，72 小时内的在前、多平台优先、再按发布时间从新到旧，过期的垫底）
 
 | 题 | 源 | 平台数 | 发布时间 | 链接 |
 |---|---|---|---|---|
-| fred vasseur | Google Trends 美国 | 3 | 12-14 17:50 | https://trends.google.com/trending/rss?geo=US |
-| icc cwc qualifiers playoff | Google Trends 英国 | 2 | 12-14 17:00 | https://trends.google.com/trending/rss?geo=GB |
-| mackenzie scott | Google Trends 美国 | 1 | 12-14 17:50 | https://trends.google.com/trending/rss?geo=US |
-| crwv | Google Trends 美国 | 1 | 12-14 17:50 | https://trends.google.com/trending/rss?geo=US |
-| glazer ownership of manchester united | Google Trends 英国 | 1 | 12-14 17:50 | https://trends.google.com/trending/rss?geo=GB |
-| 自衛隊 給料 | Google Trends 日本 | 1 | 12-14 17:50 | https://trends.google.com/trending/rss?geo=JP |
-| 障害者福祉 | Google Trends 日本 | 1 | 12-14 17:40 | https://trends.google.com/trending/rss?geo=JP |
-| ジュマンジ | Google Trends 日本 | 1 | 12-14 17:40 | https://trends.google.com/trending/rss?geo=JP |
-| 貨幣 | Google Trends 台湾 | 1 | 12-14 17:40 | https://trends.google.com/trending/rss?geo=TW |
-| nissan skyline | Google Trends 英国 | 1 | 12-14 17:30 | https://trends.google.com/trending/rss?geo=GB |
-| 出口 管制 | Google Trends 台湾 | 1 | 12-14 17:30 | https://trends.google.com/trending/rss?geo=TW |
-| china earthquake | Google Trends 新加坡 | 1 | 12-14 17:00 | https://trends.google.com/trending/rss?geo=SG |
-| bias | Google Trends 韩国 | 1 | 12-14 17:00 | https://trends.google.com/trending/rss?geo=KR |
-| 詳細說明今日台股開高走低收漲213點的盤勢變化與台積電表現 | Google Trends 台湾 | 1 | 12-14 17:00 | https://trends.google.com/trending/rss?geo=TW |
-| 1호선 | Google Trends 韩国 | 1 | 12-14 16:30 | https://trends.google.com/trending/rss?geo=KR |
+| ppi | Google Trends 韩国 | 2 | 12-15 21:50 | https://trends.google.com/trending/rss?geo=KR |
+| british airways new route launch | Google Trends 英国 | 1 | 12-15 23:50 | https://trends.google.com/trending/rss?geo=GB |
+| playstation plus january 2027 departures | Google Trends 英国 | 1 | 12-15 23:50 | https://trends.google.com/trending/rss?geo=GB |
+| palworld 1.1 update | Google Trends 英国 | 1 | 12-15 23:50 | https://trends.google.com/trending/rss?geo=GB |
+| 白銀の城 最強 | Google Trends 日本 | 1 | 12-15 23:50 | https://trends.google.com/trending/rss?geo=JP |
+| south carolina gamecocks football | Google Trends 美国 | 1 | 12-15 23:40 | https://trends.google.com/trending/rss?geo=US |
+| sherrod brown | Google Trends 美国 | 1 | 12-15 23:40 | https://trends.google.com/trending/rss?geo=US |
+| heidi klum avengers doomsday premiere | Google Trends 美国 | 1 | 12-15 23:40 | https://trends.google.com/trending/rss?geo=US |
+| ウォーキングデッド | Google Trends 日本 | 1 | 12-15 23:40 | https://trends.google.com/trending/rss?geo=JP |
+| 美股最新走勢與ai網攻風險對道瓊費半的影響 | Google Trends 台湾 | 1 | 12-15 23:40 | https://trends.google.com/trending/rss?geo=TW |
+| 六合彩 結果 | Google Trends 香港 | 1 | 12-15 23:40 | https://trends.google.com/trending/rss?geo=HK |
+| 夜の音 | Google Trends 日本 | 1 | 12-15 23:30 | https://trends.google.com/trending/rss?geo=JP |
+| 高雄 | Google Trends 台湾 | 1 | 12-15 23:30 | https://trends.google.com/trending/rss?geo=TW |
+| 指數型基金 | Google Trends 台湾 | 1 | 12-15 23:30 | https://trends.google.com/trending/rss?geo=TW |
+| 위대한 | Google Trends 韩国 | 1 | 12-15 22:50 | https://trends.google.com/trending/rss?geo=KR |
 
 ## 源的变动
 
@@ -216,4 +223,4 @@
   NON_GOALS: 替我定题 搬运原文 没报价就扣积分
 ```
 
-生成时间 2026-12-14 18:04。
+生成时间 2026-12-16 00:07。
