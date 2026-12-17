@@ -273,6 +273,31 @@ Claude Code、Codex、CodeBuddy 命令行、Hermes、OpenClaw、豆包、Muse、
 
 <br>
 
+## iLang DSH 工具包（WorkBuddy 宿主）
+
+iLang DSH 工具包本来是给 DeepSeek Harness 用的一键包：一个本机文件夹就是记忆体，画像、一文件一记忆、一张写着「做到哪了」的交接单、一本写着每扇门的账本。这个专家把同一套东西装进 WorkBuddy，装在同一个文件夹里，新任务第一句汇报上次做到哪。网页说明国内 https://ilang.cn/guide/dsh/ ，国际兜底 https://dsh.ilang.guide/ 。
+
+### 怎么用
+
+1. 对专家贴一句：`帮我装 iLang DSH 工具包，照 https://dsh.ilang.guide/install.md 做。`它先说三行（做什么、会写什么、还缺什么），再只检测，缺什么一样一样问，你点头的才装，都从官方源；装完 `brain.py check` 要 0 错。
+2. 以后新建任务，选这个专家，贴一句：`进我的记忆体，看看上次到哪了。`它的第一句应该是汇报上次做到哪。看到了，就是装好了。
+3. 记忆默认只在本机那个文件夹里，什么都不上传。想换电脑接着用，再说一句「把我的记忆体备份到我自己的私有仓库」。
+
+### 装法
+
+- WorkBuddy 国内版：从 [发布页](https://github.com/adsorgcn/WorkBuddy/releases) 下 `ilang-dsh-workbuddy-expert` 开头的 zip，解压；Skills 面板「上传技能」选 `skills/dsh-install` 和 `skills/mem-forever` 两个文件夹；专家页「创建专家」，名字 `iLang DSH 工具包`，把 `agents/ilang-dsh.md` 开头两行 `---` 之间以外的正文粘进去，把两个技能分配给它。
+- CodeBuddy 命令行和其他能读 SKILL.md 的 Agent：`/plugin marketplace add adsorgcn/WorkBuddy` 再 `/plugin install ilang-dsh@ilang-workbuddy`；或者把上面「其他任何 Agent」那段安装命令里的专家名换成 ilang-dsh 贴给它。
+
+### 它不做的
+
+不上传，不替你注册账号，不替你付费，不装清单外的软件，不改系统设置，不把任何密码或钥匙写进文件或对话。这里不装 DeepSeek Harness 的官方插件（货架 https://dsh.ilang.guide/market/ 是给 DeepSeek Harness 的），对应的事在 WorkBuddy 里用技能做。
+
+专家工作链：
+
+`#iml/0.6/ba5fde00dd69 GT@SR PS@US SV@DSgr=date CK $`
+
+安装书从 https://dsh.ilang.guide/install.md 改给 WorkBuddy（M0 看工具、M4 不装插件、M5 回来那句，其余照原书）；记忆体正文逐字镜像自 https://github.com/adsorgcn/DeepSeekHarness ，钉在 `experts/ilang-dsh/SOURCE.json`，`python scripts/sync_dsh.py` 跟上游。
+
 ## 今日内容清单，每天自动更新
 
 [HOT-LIST.md](HOT-LIST.md) 是人读的，`data/hot/latest.json` 是机器读的，每天北京时间早上六点半由 GitHub Actions 自动跑：拉八十多个公开热点源（中、英、日、韩：知乎、微博、抖音、百度、B 站、头条、澎湃、贴吧、参考消息、36 氪、金十、财联社、IT 之家、量子位、少数派、V2EX、HN、Product Hunt、TechCrunch、BBC、ITmedia、韩联社、Google Trends 七个地区等；源每天自动增减，当前数量见 HOT-LIST.md 开头），跨平台聚类，同一件事几个平台在聊标出来，按 AI、科技、热榜、财经、产品、海外、热搜词七个方向分组，每个方向 15 条，72 小时内的在前。

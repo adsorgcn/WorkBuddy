@@ -273,6 +273,21 @@ Read the source and permissions before installing any unofficial skill. The scri
 
 <br>
 
+## iLang DSH Kit (WorkBuddy host)
+
+The iLang DSH Kit is the one-paste kit built for DeepSeek Harness: one local folder is the memory body, with a profile, one file per memory, a hand-off note that says where you stopped, and a ledger of the keys. This expert installs the same kit into WorkBuddy, in the same folder, and every new task opens by reporting where the last one stopped. Pages: https://dsh.ilang.guide/ (international), https://ilang.cn/guide/dsh/ (China).
+
+- Install: paste `帮我装 iLang DSH 工具包，照 https://dsh.ilang.guide/install.md 做。` to the expert. It detects first, asks item by item, installs only what you approved and only from official sources, and ends with `brain.py check` at zero errors.
+- Come back: start a new task with this expert and paste `进我的记忆体，看看上次到哪了。` Its first line should be where you stopped.
+- Never: uploads, registers accounts, pays, installs anything off the list, changes system settings, or writes a key into any file. DeepSeek Harness plugins are not installed here.
+- Install the expert: WorkBuddy China edition, upload `skills/dsh-install` and `skills/mem-forever` in the Skills panel and create the expert from `agents/ilang-dsh.md`; CodeBuddy CLI and any agent that reads SKILL.md: `/plugin marketplace add adsorgcn/WorkBuddy` then `/plugin install ilang-dsh@ilang-workbuddy`.
+
+Expert work chain:
+
+`#iml/0.6/ba5fde00dd69 GT@SR PS@US SV@DSgr=date CK $`
+
+The memory skill body is mirrored verbatim from https://github.com/adsorgcn/DeepSeekHarness and pinned in `experts/ilang-dsh/SOURCE.json`.
+
 ## Today's topic list, refreshed daily
 
 [HOT-LIST.md](HOT-LIST.md) is for people, `data/hot/latest.json` for agents. GitHub Actions rebuilds both every morning at 06:30 Beijing time: 80+ public sources in Chinese, English, Japanese and Korean (Zhihu, Weibo, Douyin, Baidu, Bilibili, Toutiao, The Paper, Tieba, Reference News, 36Kr, Jin10, CLS, IT Home, QbitAI, SSPAI, V2EX, Hacker News, Product Hunt, TechCrunch, BBC, ITmedia, Yonhap, Google Trends for seven regions and more; sources are added and retired automatically, the current count is at the top of HOT-LIST.md), clustered across platforms so the same story on several platforms is marked, grouped into seven directions with 15 items each, items from the last 72 hours first.

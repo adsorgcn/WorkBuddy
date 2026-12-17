@@ -56,6 +56,30 @@
         "推特"
       ],
       "category": "writing"
+    },
+    {
+      "name": "ilang-dsh",
+      "source": "./experts/ilang-dsh",
+      "description": "iLang DSH 工具包：把给 DeepSeek Harness 的一键包装进 WorkBuddy。一个本机文件夹就是记忆体：画像、一文件一记忆、交接单、账本；贴一句话安装，先检测再逐项问，都从官方源；新任务第一句汇报上次做到哪；默认什么都不上传。",
+      "version": "2.3.93",
+      "author": {
+        "name": "iLang Inc.",
+        "email": "info@ilang.app"
+      },
+      "homepage": "https://ilang.ai",
+      "repository": "https://github.com/adsorgcn/WorkBuddy",
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "deepseek-harness",
+        "memory",
+        "handoff",
+        "ilang",
+        "mem-forever",
+        "记忆体",
+        "交接单"
+      ],
+      "category": "productivity"
     }
   ]
 }

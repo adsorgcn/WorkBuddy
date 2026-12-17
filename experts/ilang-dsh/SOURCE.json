@@ -1,0 +1,28 @@
+{
+  "source": "adsorgcn/DeepSeekHarness",
+  "commit": "6252efef2df120c55edd1ea660295844bb39ea9d",
+  "tag": "v1.1.95",
+  "fetched_at": "2026-12-16",
+  "raw": [
+    "https://raw.githubusercontent.com/adsorgcn/DeepSeekHarness/main/",
+    "https://gitee.com/monetize/DeepSeekHarness/raw/main/"
+  ],
+  "mirrors": [
+    {
+      "upstream": "skills/mem-forever/SKILL.md",
+      "here": "skills/mem-forever/SKILL.md",
+      "upstream_version": "3.3.0",
+      "body_sha256": "b0f8ce1c583931a30377e19eaa3d94f536b7c37a0827ce00bc93567c32b96445",
+      "how": "frontmatter 换成 WorkBuddy 的，加一段镜像头和工作链，正文从标记行起逐字",
+      "marker": "<!-- 下面正文逐字来自源仓库 不在这里改 -->"
+    }
+  ],
+  "derived": [
+    {
+      "upstream": "docs/install.md (DSH-INSTALL 1.2)",
+      "here": "skills/dsh-install/SKILL.md",
+      "how": "改给 WorkBuddy 宿主：M0 看工具 M4 不装插件 M5 回来那句 其余照原书"
+    }
+  ],
+  "sync": "python scripts/sync_dsh.py   # 拉上游正文比哈希 变了就重写镜像文件并更新本清单"
+}

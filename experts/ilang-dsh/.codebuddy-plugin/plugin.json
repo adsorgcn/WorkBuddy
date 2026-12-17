@@ -1,0 +1,80 @@
+{
+  "name": "ilang-dsh",
+  "version": "2.3.93",
+  "description": "iLang DSH Kit as a WorkBuddy expert. Installs the open-source DeepSeekHarness memory body into a folder on this computer (git clone from the Gitee mirror or GitHub, brain.py check), then works inside it: reads the hand-off note first, keeps one file per memory, writes the hand-off at every milestone, never writes a key or password into any file, uploads nothing unless told. Chinese-first. By iLang.",
+  "author": {
+    "name": "iLang Inc.",
+    "email": "info@ilang.app"
+  },
+  "homepage": "https://ilang.ai",
+  "repository": "https://github.com/adsorgcn/WorkBuddy",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "memory",
+    "handoff",
+    "ledger",
+    "ilang",
+    "mem-forever",
+    "记忆体",
+    "交接单",
+    "工具包"
+  ],
+  "agents": [
+    "./agents/ilang-dsh.md"
+  ],
+  "skills": [
+    "./skills/dsh-install",
+    "./skills/mem-forever"
+  ],
+  "expertType": "agent",
+  "agentName": "ilang-dsh",
+  "displayName": {
+    "en": "iLang DSH Kit",
+    "zh": "iLang DSH 工具包"
+  },
+  "profession": {
+    "en": "Agent Memory Expert",
+    "zh": "记忆体专家"
+  },
+  "displayDescription": {
+    "en": "Installs the iLang DSH Kit, the open-source DeepSeekHarness memory body, into a local folder and works inside it: hand-off note first, one file per memory, decisions and lessons recorded as they happen, nothing uploaded unless you say so. By iLang.",
+    "zh": "把 iLang DSH 工具包装进 WorkBuddy：本机记忆体、交接单、账本，新任务接着上次做。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "04-DataAI",
+  "defaultInitPrompt": {
+    "zh": "帮我装 iLang DSH 工具包，照 https://dsh.ilang.guide/install.md 做。",
+    "en": "Install the iLang DSH Kit for me, following https://dsh.ilang.guide/install.md."
+  },
+  "plugin": "ilang-dsh",
+  "tags": [
+    {
+      "en": "Memory Body",
+      "zh": "记忆体"
+    },
+    {
+      "en": "Hand-off Note",
+      "zh": "交接单"
+    },
+    {
+      "en": "One-paste Install",
+      "zh": "一句话安装"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "帮我装 iLang DSH 工具包，照 https://dsh.ilang.guide/install.md 做。",
+      "en": "Install the iLang DSH Kit for me, following https://dsh.ilang.guide/install.md."
+    },
+    {
+      "zh": "进我的记忆体，看看上次到哪了。",
+      "en": "Open my memory body and tell me where we stopped."
+    },
+    {
+      "zh": "把今天做的事写进交接单。",
+      "en": "Write today's progress into the hand-off note."
+    }
+  ]
+}

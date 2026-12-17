@@ -25,8 +25,10 @@ CHAINS = {
     "x-topic-hunter": "[PARS:@USER]=>[GET:@SRC]=>[CHEK]=>[SAVE:@DST|grp=date]=>[Ω]",
     "x-post": "[GET:@SRC]=>[CHEK]=>[SEND:@DST]=>[CHEK]=>[Ω]",
     "x-comment-patrol": "[GET:@SRC]=>[CHEK]=>[SEND:@DST]=>[SAVE:@DST|grp=date]=>[Ω]",
+    "dsh-install": "[PARS:@USER]=>[GET:@SRC]=>[CHEK]=>[SAVE:@DST]=>[CHEK]=>[Ω]",
+    "mem-forever": "[GET:@SRC]=>[PARS:@USER]=>[SAVE:@DST|grp=date]=>[CHEK]=>[Ω]",
 }
-AGENT_CHAIN = {"ilang-wechat-awesome": "wechat-article", "ilang-x-awesome": "x-post"}   # 专家正文带哪条技能的链
+AGENT_CHAIN = {"ilang-wechat-awesome": "wechat-article", "ilang-x-awesome": "x-post", "ilang-dsh": "mem-forever"}   # 专家正文带哪条技能的链
 try:
     sys.stdout.reconfigure(encoding="utf-8")
 except Exception:
@@ -120,7 +122,7 @@ def check_expert(name, market, ver, expected):
     afm, abody = frontmatter(read(agent_path))
     if afm is None: fail("agent frontmatter unparsable"); abody = ""
     else:
-        for k in ("name", "description", "displayName", "profession", "tools", "skills"):
+        for k in ("name", "description", "displayName", "profession", "skills"):   # tools 不再必填：WorkBuddy 专家规范 v2.0 的校验器拒绝 frontmatter 里出现 tools
             if k not in afm: fail("agent frontmatter missing " + k)
         if afm.get("name") != plugin["agentName"]: fail("agent name != plugin.agentName")
         if sorted(afm.get("skills") or []) != skill_dirs: fail("agent skills %s != %s" % (afm.get("skills"), skill_dirs))
@@ -152,12 +154,16 @@ def check_expert(name, market, ver, expected):
             if expected.get(agent_chain) not in iml_lines(read(p)): fail("README %s lacks the agent IML line" % os.path.relpath(p, ROOT))
 
     bad_dash = re.compile("[—–]")
+    mirrored = set()   # files whose body is mirrored verbatim from upstream (SOURCE.json): dash rule skipped, control-char rule kept
+    src_json = os.path.join(exp, "SOURCE.json")
+    if os.path.exists(src_json):
+        mirrored = {os.path.normpath(os.path.join(exp, m["here"])) for m in json.load(io.open(src_json, encoding="utf-8")).get("mirrors", [])}
     for root, _, files in os.walk(exp):
         for f in files:
             if not f.endswith((".md", ".json")): continue
             p = os.path.join(root, f); t = read(p)
             if [c for c in t if ord(c) < 32 and c not in "\n\t"]: fail("control chars in " + os.path.relpath(p, ROOT))
-            if f.endswith(".md"):
+            if f.endswith(".md") and os.path.normpath(p) not in mirrored:
                 flagged = [ln for ln in t.splitlines() if bad_dash.search(ln) and not ln.lstrip().startswith(("T:", "A:", "|", "-", "::", "#")) and "破折号" not in ln and "em-dash" not in ln and "em_dash" not in ln]
                 if flagged: fail("dash in prose of %s: %r" % (os.path.relpath(p, ROOT), flagged[:2]))
     ok("control-char and dash scan done")
