@@ -1,0 +1,1 @@
+document.querySelectorAll(`[data-tabs]`).forEach(e=>{let t=[...e.querySelectorAll(`:scope > [role='tablist'] [data-tab-button]`)],n=[...e.querySelector(`:scope > [data-tab-panels]`)?.children??[]],r=e=>{t.forEach((t,n)=>t.setAttribute(`aria-selected`,String(n===e))),n.forEach((t,n)=>t.hidden=n!==e)};t.forEach((e,t)=>e.addEventListener(`click`,()=>r(t))),r(0)});

@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/docs/hero-mobile-en-2026-10-23.png">
-    <img src="docs/hero-en-2026-10-23.png" alt="Two experts, one chain: the X expert and the WeChat expert" width="100%">
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/docs/hero-mobile-en-2026-12-17.svg">
+    <img src="docs/hero-en-2026-12-17.svg" alt="Three experts, one sentence into WorkBuddy: memory body, WeChat, X" width="100%">
   </picture>
 </p>
 
@@ -17,16 +17,16 @@
 
 <br>
 
-**AI runs the execution. You set direction and decide.** Two experts live in this repository, each with its own chain: find topics, write, publish, answer replies. Skills are standard `SKILL.md` plus stdlib Python: WorkBuddy, Claude Code, Codex, Muse, Hermes, OpenClaw, Doubao and any agent that reads skill files can install them.
+**AI runs the execution. You set direction and decide.** Three experts live in this repository, each with its own chain: remember you and carry on; find topics, write, publish, answer replies. Companion site: https://adsorgcn.github.io/WorkBuddy/ . Skills are standard `SKILL.md` plus stdlib Python: WorkBuddy, Claude Code, Codex, Muse, Hermes, OpenClaw, Doubao and any agent that reads skill files can install them.
 
-| | X expert <sub>new on 23 Oct</sub> | WeChat expert |
-|---|---|---|
-| For&nbsp;whom | People who want AI to run an X (Twitter) account | People who write a WeChat Official Account |
-| Topics&nbsp;from | The public X榜单 boards for what is hot today, then a benchmark piece on WeChat, Zhihu, Bilibili, Douyin or Xiaohongshu | 40+ hot sources pulled every day, plus real WeChat read and share numbers from wxrank or Apify, or viral posts across platforms from RedFox's official MCP |
-| It&nbsp;does | Rewrites, posts, patrols the replies under your own posts and answers them | Writes, makes the cover prompt, pushes the draft, reads the numbers back |
-| You&nbsp;do | State your positioning once; pick a topic and nod each time | Pick the topic, review the draft, tap publish on your phone |
-| Cost | Manual posting is free; the API route starts at $5 plus $5 matched | data credit only: wxrank at 1 credit per hot-list query, or Apify pay per result, or RedFox pay per call |
-| Install | GitHub, any agent that reads SKILL.md | One click in the domestic WorkBuddy marketplace, or any agent |
+| | iLang DSH Kit <sub>new on 16 Dec</sub> | X expert | WeChat expert |
+|---|---|---|---|
+| For&nbsp;whom | People who want their AI to remember them and carry on next time | People who want AI to run an X (Twitter) account | People who write a WeChat Official Account |
+| Topics&nbsp;from | No topics: it reads the hand-off note and continues | The public X榜单 boards for what is hot today, then a benchmark piece on WeChat, Zhihu, Bilibili, Douyin or Xiaohongshu | 40+ hot sources pulled every day, plus real WeChat read and share numbers from wxrank or Apify, or viral posts across platforms from RedFox's official MCP |
+| It&nbsp;does | Installs the memory body into one local folder; every new task opens by reporting where the last one stopped | Rewrites, posts, patrols the replies under your own posts and answers them | Writes, makes the cover prompt, pushes the draft, reads the numbers back |
+| You&nbsp;do | Paste one sentence; nod when it asks | State your positioning once; pick a topic and nod each time | Pick the topic, review the draft, tap publish on your phone |
+| Cost | Zero: a local folder, nothing uploaded | Manual posting is free; the API route starts at $5 plus $5 matched | data credit only: wxrank at 1 credit per hot-list query, or Apify pay per result, or RedFox pay per call |
+| Install | Release zip, upload the skills and create the expert, or any agent | GitHub, any agent that reads SKILL.md | One click in the domestic WorkBuddy marketplace, or any agent |
 
 <br>
 

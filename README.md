@@ -1,12 +1,12 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/docs/hero-mobile-2026-10-23.png">
-    <img src="docs/hero-2026-10-23.png" alt="两个专家，一条链：X 运营专家和公众号爆文专家" width="100%">
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/docs/hero-mobile-2026-12-17.svg">
+    <img src="docs/hero-2026-12-17.svg" alt="三个专家，一句话装进 WorkBuddy：记忆体、公众号、X 账号" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <a href="README.en.md">English</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="HOT-LIST.md">今日内容清单</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/adsorgcn/WorkBuddy/releases">发布页</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="UPDATES.md">更新记录</a>
+  <a href="README.en.md">English</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://adsorgcn.github.io/WorkBuddy/">伴生页</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="HOT-LIST.md">今日内容清单</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/adsorgcn/WorkBuddy/releases">发布页</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="UPDATES.md">更新记录</a>
 </p>
 
 <p align="center">
@@ -17,16 +17,16 @@
 
 <br>
 
-**AI 跑执行，人只定方向和拍板。** 仓库里两个专家，各自一条链：找题、写稿、发出去、回评论。技能都是标准 `SKILL.md` 加 Python 标准库脚本，WorkBuddy、Claude Code、Codex、Muse、Hermes、OpenClaw、豆包，能读技能文件的 Agent 都能装。
+**AI 跑执行，人只定方向和拍板。** 仓库里三个专家，各自一条链：记住你、接着干；找题、写稿、发出去、回评论。技能都是标准 `SKILL.md` 加 Python 标准库脚本，WorkBuddy、Claude Code、Codex、Muse、Hermes、OpenClaw、豆包，能读技能文件的 Agent 都能装。装前先问你，只从官方源装，默认什么都不上传。
 
-| | X 运营专家 <sub>10 月 23 日新上</sub> | 公众号爆文专家 |
-|---|---|---|
-| 给⁠谁 | 想让 AI 跑 X（Twitter）账号的人 | 写公众号的人 |
-| 找⁠题 | X榜单 公开榜看今天什么热，回公众号、知乎、B 站、抖音、小红书找对标文 | 每天自动拉的四十多个热点源，加 wxrank 或 Apify 的公众号真实阅读分享，或红狐官方 MCP 的多平台爆文 |
-| 它⁠做 | 改写成帖、发帖、巡查你帖子下的评论并回复 | 写稿、出封面提示词、推进草稿箱、回查数据 |
-| 你⁠做 | 定位说一次；每条挑题、点头 | 定题、审稿、手机上点发 |
-| 花⁠钱 | 手动发零成本；走接口新号充 5 送 5 | 只有数据额度：wxrank 看一次榜 1 积分，或 Apify 按条计费，或红狐按次计费 |
-| 装⁠法 | GitHub，任何能读 SKILL.md 的 Agent | WorkBuddy 国内市场一键，或任何 Agent |
+| | iLang DSH 工具包 <sub>12 月 16 日新上</sub> | X 运营专家 | 公众号爆文专家 |
+|---|---|---|---|
+| 给⁠谁 | 想让 AI 记住自己、下次接着干的人 | 想让 AI 跑 X（Twitter）账号的人 | 写公众号的人 |
+| 找⁠题 | 不找题：读交接单，接着上次 | X榜单 公开榜看今天什么热，回公众号、知乎、B 站、抖音、小红书找对标文 | 每天自动拉的四十多个热点源，加 wxrank 或 Apify 的公众号真实阅读分享，或红狐官方 MCP 的多平台爆文 |
+| 它⁠做 | 把记忆体装进本机一个文件夹；每个新任务第一句汇报上次做到哪，做完写回交接单 | 改写成帖、发帖、巡查你帖子下的评论并回复 | 写稿、出封面提示词、推进草稿箱、回查数据 |
+| 你⁠做 | 贴一句话，缺什么它问你点头 | 定位说一次；每条挑题、点头 | 定题、审稿、手机上点发 |
+| 花⁠钱 | 零：本机文件夹，不上传 | 手动发零成本；走接口新号充 5 送 5 | 只有数据额度：wxrank 看一次榜 1 积分，或 Apify 按条计费，或红狐按次计费 |
+| 装⁠法 | 发布页 zip 上传技能＋创建专家，或任何 Agent | GitHub，任何能读 SKILL.md 的 Agent | WorkBuddy 国内市场一键，或任何 Agent |
 
 <br>
 
