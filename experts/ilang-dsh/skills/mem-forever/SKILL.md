@@ -3,7 +3,7 @@ name: mem-forever
 description: "Every AI tool forgets you. This one doesn't. Ever. One Git repo is your agent brain: profile, one file per memory, a hand-off note that says where you stopped, and a ledger of the keys that opens every door the brain can enter. Any tool that reads files can use it; a chat AI with no tools gets it pasted. Use this skill at session start to load the brain, at every milestone to save, and before merging a hand-off another model wrote."
 description_zh: "记忆体本体：一个文件夹就是 Agent 的大脑，画像、一文件一记忆、一张写着做到哪了的交接单、一本写着每扇门的账本。任务开头读，里程碑存，合并别人交回的交接单前先审。正文逐字来自 DeepSeekHarness 仓库，这里不改。"
 description_en: "The memory body itself: one folder is the agent brain, profile, one file per memory, a hand-off note that says where you stopped, a ledger of the keys. Load at task start, save at every milestone, review before merging a hand-off another model wrote. Body mirrored verbatim from the DeepSeekHarness repository."
-version: 2.3.93
+version: 2.3.94
 author: iLang Inc.
 license: MIT
 display_name: 记忆体
@@ -12,7 +12,7 @@ category: productivity
 ---
 
 ::ILANG::v5.0
-[TYPE:skill][PROJECT:dsh][VERSION:2.3.93][DATE:2026-12-16][LANG:zh]
+[TYPE:skill][PROJECT:dsh][VERSION:2.3.94][DATE:2026-12-16][LANG:zh]
 ::STATE{@MIRROR, source:https://github.com/adsorgcn/DeepSeekHarness, path:skills/mem-forever/SKILL.md, commit:6252efe, tag:v1.1.95, upstream_version:3.3.0, body_sha256:b0f8ce1c583931a30377e19eaa3d94f536b7c37a0827ce00bc93567c32b96445, rule:下面的正文逐字来自源仓库 要改去源仓库改 这里只换外壳 同步命令 python scripts/sync_dsh.py}
 #iml/0.6/ba5fde00dd69 GT@SR PS@US SV@DSgr=date CK $
 
