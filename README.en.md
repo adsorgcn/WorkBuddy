@@ -280,6 +280,7 @@ The iLang DSH Kit is the one-paste kit built for DeepSeek Harness: one local fol
 - Install: paste `帮我装 iLang DSH 工具包，照 https://dsh.ilang.guide/install.md 做。` to the expert. It detects first, asks item by item, installs only what you approved and only from official sources, and ends with `brain.py check` at zero errors.
 - Come back: start a new task with this expert and paste `进我的记忆体，看看上次到哪了。` Its first line should be where you stopped.
 - Never: uploads, registers accounts, pays, installs anything off the list, changes system settings, or writes a key into any file. DeepSeek Harness plugins are not installed here.
+- After installing, check against the standard answer instead of a test machine: paste `照 https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/experts/ilang-dsh/CHECK.ilang.md 核对，回一行加一张表。` The agent checks eleven items, fixes what it can, quotes the fallback line for what it cannot, and reports every difference from the book as one line. Linux was walked end to end on 2026-12-16; Windows and macOS ship the standard answer.
 - Install the expert: WorkBuddy China edition, upload `skills/dsh-install` and `skills/mem-forever` in the Skills panel and create the expert from `agents/ilang-dsh.md`; CodeBuddy CLI and any agent that reads SKILL.md: `/plugin marketplace add adsorgcn/WorkBuddy` then `/plugin install ilang-dsh@ilang-workbuddy`.
 
 Expert work chain:

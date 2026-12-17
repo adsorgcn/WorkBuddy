@@ -32,6 +32,7 @@ WorkBuddy 国内版：市场里有的搜名字点一下；没有的从发布页 
 
 - README：https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/README.md
 - 市场清单：https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/.codebuddy-plugin/marketplace.json
+- 装完核对的标答（十一项、五条命令尺、兜底表）：https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/experts/ilang-dsh/CHECK.ilang.md
 - 记忆体正文钉在哪个上游提交：https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/experts/ilang-dsh/SOURCE.json
 - 每天自动更新的内容清单：https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/data/hot/latest.json
 

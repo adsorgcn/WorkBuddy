@@ -288,6 +288,10 @@ iLang DSH 工具包本来是给 DeepSeek Harness 用的一键包：一个本机�
 - WorkBuddy 国内版：从 [发布页](https://github.com/adsorgcn/WorkBuddy/releases) 下 `ilang-dsh-workbuddy-expert` 开头的 zip，解压；Skills 面板「上传技能」选 `skills/dsh-install` 和 `skills/mem-forever` 两个文件夹；专家页「创建专家」，名字 `iLang DSH 工具包`，把 `agents/ilang-dsh.md` 开头两行 `---` 之间以外的正文粘进去，把两个技能分配给它。
 - CodeBuddy 命令行和其他能读 SKILL.md 的 Agent：`/plugin marketplace add adsorgcn/WorkBuddy` 再 `/plugin install ilang-dsh@ilang-workbuddy`；或者把上面「其他任何 Agent」那段安装命令里的专家名换成 ilang-dsh 贴给它。
 
+### 装完核对：标答，不靠真机
+
+Linux 上维护者 2026-12-16 真机走通过；Windows 和 macOS 不另测真机，给的是标答 `experts/ilang-dsh/CHECK.ilang.md`：十一项核对、五条命令尺、一张兜底表。装完对专家贴一句：`照 https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/experts/ilang-dsh/CHECK.ilang.md 核对，回一行加一张表。`它逐项对照，对不上自己修到对，修不动把兜底表那一行原样给你；和标答不同的地方它写成一行，那一行就是你的回报。这是 iLang 的模式：书是标准，执行在你那边，验收尺随书走。
+
 ### 它不做的
 
 不上传，不替你注册账号，不替你付费，不装清单外的软件，不改系统设置，不把任何密码或钥匙写进文件或对话。这里不装 DeepSeek Harness 的官方插件（货架 https://dsh.ilang.guide/market/ 是给 DeepSeek Harness 的），对应的事在 WorkBuddy 里用技能做。

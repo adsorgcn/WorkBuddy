@@ -11,6 +11,7 @@
 ## 专家
 
 - iLang DSH 工具包：https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/experts/ilang-dsh/agents/ilang-dsh.md ；技能 dsh-install、mem-forever；上游钉点 https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/experts/ilang-dsh/SOURCE.json
+- 核对标答（装完贴「照它核对，回一行加一张表」）：https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/experts/ilang-dsh/CHECK.ilang.md
 - 公众号爆文专家：https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/experts/ilang-wechat-awesome/agents/ilang-wechat-awesome.md
 - X运营专家：https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/experts/ilang-x-awesome/agents/ilang-x-awesome.md
 
