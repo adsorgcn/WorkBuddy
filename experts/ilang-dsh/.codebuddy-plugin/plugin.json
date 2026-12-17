@@ -1,6 +1,6 @@
 {
   "name": "ilang-dsh",
-  "version": "2.3.96",
+  "version": "2.3.97",
   "description": "iLang DSH Kit as a WorkBuddy expert. Installs the open-source DeepSeekHarness memory body into a folder on this computer (git clone from the Gitee mirror or GitHub, brain.py check), then works inside it: reads the hand-off note first, keeps one file per memory, writes the hand-off at every milestone, never writes a key or password into any file, uploads nothing unless told. Chinese-first. By iLang.",
   "author": {
     "name": "iLang Inc.",
