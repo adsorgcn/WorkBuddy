@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>iLang 专家安装源 · 三个专家，一句话装进 WorkBuddy</title>
+<meta name="description" content="adsorgcn/WorkBuddy 是 iLang 给 WorkBuddy 的专家安装源：iLang DSH 工具包、公众号爆文专家、X运营专家。国内版从市场或上传技能装，其他任何能读 SKILL.md 的 Agent 贴一条命令自己装。默认什么都不上传。">
+<link rel="canonical" href="https://adsorgcn.github.io/WorkBuddy/">
+<link rel="alternate" type="text/markdown" href="https://adsorgcn.github.io/WorkBuddy/index.md">
+<link rel="icon" type="image/png" href="../experts/ilang-dsh/avatars/expert.png">
+<meta name="theme-color" content="#0b0e16">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="iLang 专家安装源">
+<meta property="og:title" content="三个专家，一句话装进 WorkBuddy">
+<meta property="og:description" content="iLang DSH 工具包、公众号爆文专家、X运营专家。国内版从市场或上传技能装，其他 Agent 贴一条命令自己装。">
+<meta property="og:url" content="https://adsorgcn.github.io/WorkBuddy/">
+<meta property="og:image" content="https://adsorgcn.github.io/WorkBuddy/hero-2026-10-23.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareSourceCode","@id":"https://adsorgcn.github.io/WorkBuddy/#code","name":"adsorgcn/WorkBuddy","alternateName":"iLang experts for WorkBuddy","codeRepository":"https://github.com/adsorgcn/WorkBuddy","programmingLanguage":"Python","runtimePlatform":"WorkBuddy","license":"https://opensource.org/licenses/MIT","inLanguage":"zh-CN","url":"https://adsorgcn.github.io/WorkBuddy/","author":{"@type":"Organization","name":"iLang Inc.","url":"https://ilang.ai/"},"description":"iLang 给 WorkBuddy 的专家安装源：iLang DSH 工具包、公众号爆文专家、X运营专家。","hasPart":[{"@type":"SoftwareApplication","name":"iLang DSH 工具包","applicationCategory":"DeveloperApplication","url":"https://github.com/adsorgcn/WorkBuddy/tree/main/experts/ilang-dsh"},{"@type":"SoftwareApplication","name":"公众号爆文专家","applicationCategory":"BusinessApplication","url":"https://github.com/adsorgcn/WorkBuddy/tree/main/experts/ilang-wechat-awesome"},{"@type":"SoftwareApplication","name":"X运营专家","applicationCategory":"BusinessApplication","url":"https://github.com/adsorgcn/WorkBuddy/tree/main/experts/ilang-x-awesome"}]}
+</script>
+<style>
+:root{
+  --bg:#0b0e16;--bg-2:#10141f;--line:rgba(212,168,88,.18);--line-2:rgba(255,255,255,.08);
+  --ink:#eef0f4;--ink-2:#aeb4c2;--ink-3:#6f7585;--gold:#d4a858;--gold-2:#f0d287;--gold-ink:#1a1407;
+  --serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","Noto Serif SC","Times New Roman",serif;
+  --sans:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+  --w:1120px;--pad:clamp(20px,5vw,64px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1!important;transform:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:
+  radial-gradient(900px 500px at 85% -10%,rgba(212,168,88,.14),transparent 60%),
+  radial-gradient(700px 420px at -10% 110%,rgba(212,168,88,.07),transparent 60%);z-index:0}
+.grid{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;background-image:linear-gradient(var(--line-2) 1px,transparent 1px),linear-gradient(90deg,var(--line-2) 1px,transparent 1px);background-size:96px 96px;mask-image:radial-gradient(1200px 700px at 50% 0,#000 20%,transparent 75%)}
+a{color:inherit;text-decoration:none}
+.sr{position:absolute;left:-9999px}
+.sr:focus{left:16px;top:16px;background:var(--gold);color:var(--gold-ink);padding:8px 12px;z-index:50}
+.wrap{position:relative;z-index:1;max-width:var(--w);margin:0 auto;padding:0 var(--pad)}
+header.nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(11,14,22,.72);border-bottom:1px solid var(--line-2)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:13px;letter-spacing:.04em;color:var(--ink-2)}
+.brand b{display:inline-grid;place-items:center;width:30px;height:30px;border:1px solid var(--line);border-radius:8px;color:var(--gold);font-family:var(--mono);font-weight:600;background:linear-gradient(180deg,rgba(212,168,88,.12),rgba(212,168,88,.03))}
+.nav nav{display:flex;gap:26px;font-size:14px;color:var(--ink-2)}
+.nav nav a{position:relative;padding:4px 0;transition:color .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--gold);transition:right .25s cubic-bezier(.2,.7,.2,1)}
+.nav nav a:hover{color:var(--ink)}.nav nav a:hover::after{right:0}
+.nav nav .gh{font-family:var(--mono);font-size:12.5px}
+@media (max-width:720px){.nav nav a.hide{display:none}}
+/* hero */
+.hero{padding:clamp(72px,12vh,140px) 0 clamp(48px,8vh,88px)}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--gold);opacity:.7}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(40px,7.2vw,92px);line-height:1.08;letter-spacing:-.01em;margin:22px 0 26px;max-width:16ch}
+h1 em{font-style:normal;color:var(--gold-2);background:linear-gradient(90deg,var(--gold-2),var(--gold));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.lede{font-size:clamp(17px,1.6vw,20px);color:var(--ink-2);max-width:46ch;margin:0 0 40px}
+.say{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:stretch;max-width:860px;border:1px solid var(--line);border-radius:16px;padding:18px 20px;background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.01));box-shadow:0 30px 80px -40px rgba(212,168,88,.35)}
+.say .q{font-family:var(--serif);font-size:clamp(17px,2vw,22px);line-height:1.5;color:var(--ink)}
+.say .q small{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--ink-3);margin-bottom:8px;text-transform:uppercase}
+.copy{align-self:center;border:1px solid var(--gold);background:var(--gold);color:var(--gold-ink);font:600 13px/1 var(--sans);letter-spacing:.06em;padding:12px 18px;border-radius:999px;cursor:pointer;transition:transform .15s,background .2s,color .2s;white-space:nowrap}
+.copy:hover{transform:translateY(-1px)}.copy:active{transform:translateY(0)}
+.copy.done{background:transparent;color:var(--gold)}
+@media (max-width:640px){.say{grid-template-columns:1fr}.copy{justify-self:start}}
+.hero .note{margin-top:16px;font-size:13.5px;color:var(--ink-3)}
+.hero .note code{font-family:var(--mono);color:var(--ink-2)}
+/* sections */
+section.sec{padding:clamp(56px,9vh,104px) 0;border-top:1px solid var(--line-2)}
+.sec-head{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:baseline;margin-bottom:40px}
+.num{font-family:var(--mono);font-size:13px;color:var(--gold);letter-spacing:.1em}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(28px,3.6vw,44px);line-height:1.2;margin:0;letter-spacing:-.005em}
+.sub{color:var(--ink-2);max-width:60ch;margin:10px 0 0;font-size:15.5px}
+/* experts */
+.experts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:960px){.experts{grid-template-columns:1fr}}
+.card{position:relative;border:1px solid var(--line-2);border-radius:18px;padding:26px 24px 22px;background:var(--bg-2);display:flex;flex-direction:column;gap:14px;transition:border-color .25s,transform .25s;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px 200px at 20% 0,rgba(212,168,88,.12),transparent 60%);opacity:0;transition:opacity .3s}
+.card:hover{border-color:var(--line);transform:translateY(-3px)}.card:hover::before{opacity:1}
+.card .k{font-family:var(--mono);font-size:12px;color:var(--ink-3);letter-spacing:.1em}
+.card h3{font-family:var(--serif);font-weight:500;font-size:26px;margin:0;line-height:1.25}
+.card h3 span{display:block;font-family:var(--sans);font-size:13px;color:var(--ink-3);margin-top:4px;font-weight:400}
+.card p{margin:0;color:var(--ink-2);font-size:14.5px}
+.card .chain{font-family:var(--mono);font-size:11.5px;color:var(--gold);opacity:.85;word-break:break-all;border-top:1px dashed var(--line);padding-top:12px;margin-top:auto}
+.card .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.card .acts a{font-size:12.5px;padding:7px 11px;border:1px solid var(--line-2);border-radius:999px;color:var(--ink-2);transition:border-color .2s,color .2s}
+.card .acts a:hover{border-color:var(--gold);color:var(--ink)}
+.card.new .k::after{content:"NEW";margin-left:10px;padding:2px 7px;border-radius:999px;background:var(--gold);color:var(--gold-ink);font-weight:700;font-size:10px;letter-spacing:.12em}
+/* steps */
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:860px){.steps{grid-template-columns:1fr}}
+.step{border:1px solid var(--line-2);border-radius:18px;padding:28px 26px;background:linear-gradient(180deg,rgba(255,255,255,.025),transparent)}
+.step h3{margin:0 0 14px;font-family:var(--serif);font-weight:500;font-size:22px}
+.step ol{margin:0;padding-left:1.2em;color:var(--ink-2);font-size:14.5px}
+.step li{margin:8px 0}
+.step li::marker{color:var(--gold);font-family:var(--mono)}
+.step code{font-family:var(--mono);font-size:12.5px;background:rgba(255,255,255,.06);padding:2px 6px;border-radius:6px;color:var(--ink)}
+.step .cmd{margin-top:14px;font-family:var(--mono);font-size:12.5px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--gold-2);background:rgba(212,168,88,.05);overflow:auto}
+/* never */
+.never{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 28px;color:var(--ink-2);font-size:14.5px}
+.never div{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line-2)}
+.never div::before{content:"";flex:none;width:9px;height:9px;margin-top:9px;border:1px solid var(--gold);border-radius:50%}
+/* agent */
+.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.files a{display:block;border:1px solid var(--line-2);border-radius:14px;padding:16px 18px;font-family:var(--mono);font-size:13px;color:var(--ink);transition:border-color .2s,background .2s}
+.files a span{display:block;font-family:var(--sans);font-size:12.5px;color:var(--ink-3);margin-top:6px}
+.files a:hover{border-color:var(--gold);background:rgba(212,168,88,.05)}
+.agent-line{margin-top:26px}
+/* footer */
+footer{border-top:1px solid var(--line-2);padding:40px 0 60px;color:var(--ink-3);font-size:13px}
+footer .row{display:flex;flex-wrap:wrap;gap:10px 26px;margin-bottom:12px}
+footer a:hover{color:var(--ink)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<a class="sr" href="#main">跳到内容</a>
+<div class="grid" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="./"><b>[i]</b>adsorgcn / WorkBuddy</a>
+    <nav aria-label="站内">
+      <a href="#experts">专家</a>
+      <a href="#install" class="hide">装法</a>
+      <a href="#agent" class="hide">给 Agent</a>
+      <a class="gh" href="https://github.com/adsorgcn/WorkBuddy" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow reveal">iLang 给 WorkBuddy 的专家安装源</div>
+      <h1 class="reveal">三个专家，<br><em>一句话</em>装进 WorkBuddy。</h1>
+      <p class="lede reveal">记忆体、公众号、X 账号。国内版从市场或上传技能装；其他任何能读 SKILL.md 的 Agent，贴一条命令让它自己学、自己装。装前先问你，软件只从官方源装，默认什么都不上传。</p>
+      <div class="say reveal">
+        <div class="q"><small>对 iLang DSH 工具包专家贴这句</small><span id="line-dsh">帮我装 iLang DSH 工具包，照 https://dsh.ilang.guide/install.md 做。</span></div>
+        <button class="copy" data-copy="#line-dsh" type="button">复制</button>
+      </div>
+      <p class="note reveal">装完以后，新建任务贴一句 <code>进我的记忆体，看看上次到哪了。</code>它的第一句应该是汇报上次做到哪。</p>
+    </div>
+  </section>
+
+  <section class="sec" id="experts">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="num">01</span><div><h2>三个专家</h2><p class="sub">每个专家是一个文件夹：人设、技能、工作链。全部 MIT，全部 iLang 写的，最后一行是给机器读的 IML 工作链。</p></div></div>
+      <div class="experts">
+        <article class="card new reveal">
+          <div class="k">EXPERTS / ILANG-DSH</div>
+          <h3>iLang DSH 工具包<span>记忆体专家 · 从 DeepSeek Harness 的一键包来</span></h3>
+          <p>一个本机文件夹就是记忆体：画像、一文件一记忆、一张写着「做到哪了」的交接单、一本写着每扇门的账本。贴一句话安装，先检测再逐项问；新任务第一句汇报上次做到哪。</p>
+          <div class="chain">#iml/0.6/ba5fde00dd69 GT@SR PS@US SV@DSgr=date CK $</div>
+          <div class="acts"><a href="https://github.com/adsorgcn/WorkBuddy/tree/main/experts/ilang-dsh" target="_blank" rel="noopener">源码</a><a href="https://github.com/adsorgcn/WorkBuddy/releases/latest" target="_blank" rel="noopener">zip</a><a href="https://dsh.ilang.guide/" target="_blank" rel="noopener">工具包主页</a></div>
+        </article>
+        <article class="card reveal">
+          <div class="k">EXPERTS / ILANG-WECHAT-AWESOME</div>
+          <h3>公众号爆文专家<span>投喂素材，出可发的正文、标题、封面词</span></h3>
+          <p>先看榜选题，按 200 多篇实战文章验证的写作基因重组，12 项自查，内置去 AI 味；定稿一句话推进公众号草稿箱，默认只到草稿箱。</p>
+          <div class="chain">#iml/0.6/ba5fde00dd69 PS@US GT@SR DRst=casual CK SV@DSgr=date $</div>
+          <div class="acts"><a href="https://github.com/adsorgcn/WorkBuddy/tree/main/experts/ilang-wechat-awesome" target="_blank" rel="noopener">源码</a><a href="https://github.com/adsorgcn/WorkBuddy/releases/latest" target="_blank" rel="noopener">zip</a></div>
+        </article>
+        <article class="card reveal">
+          <div class="k">EXPERTS / ILANG-X-AWESOME</div>
+          <h3>X运营专家<span>说清定位，它替你跑 X 账号的执行</span></h3>
+          <p>选题从公开榜或仓库每天更新的内容清单来；写单帖、串帖、长文；发帖二选一，走官方接口花你自己的积分，或开编辑框你手动点；只回你自己帖子下的评论。</p>
+          <div class="chain">#iml/0.6/ba5fde00dd69 GT@SR CK SN@DS CK $</div>
+          <div class="acts"><a href="https://github.com/adsorgcn/WorkBuddy/tree/main/experts/ilang-x-awesome" target="_blank" rel="noopener">源码</a><a href="https://github.com/adsorgcn/WorkBuddy/releases/latest" target="_blank" rel="noopener">zip</a><a href="https://github.com/adsorgcn/WorkBuddy/blob/main/HOT-LIST.md" target="_blank" rel="noopener">今日清单</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="install">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="num">02</span><div><h2>两条装法</h2><p class="sub">WorkBuddy 国内版点一点；其他任何 Agent 贴一条命令。界面上的字以你看到的为准，装错了它自己会纠。</p></div></div>
+      <div class="steps">
+        <div class="step reveal">
+          <h3>WorkBuddy 国内版</h3>
+          <ol>
+            <li>市场里有的（公众号爆文专家），搜名字点一下。</li>
+            <li>市场里没有的（iLang DSH 工具包、X运营专家），从 <a href="https://github.com/adsorgcn/WorkBuddy/releases/latest" target="_blank" rel="noopener"><code>发布页</code></a> 下对应 zip，解压。</li>
+            <li>Skills 面板「上传技能」，选 <code>skills/</code> 下的文件夹，一个一个传。</li>
+            <li>专家页「创建专家」，名字照专家名，把 <code>agents/*.md</code> 开头两行 <code>---</code> 之间以外的正文粘进去，把技能分配给它。</li>
+          </ol>
+        </div>
+        <div class="step reveal">
+          <h3>其他任何 Agent</h3>
+          <ol>
+            <li>Claude Code、Codex、CodeBuddy 命令行、Hermes、OpenClaw、WorkBuddy 海外版，还有以后出的，都是同一条。</li>
+            <li>CodeBuddy 命令行直接加市场：</li>
+          </ol>
+          <div class="cmd">/plugin marketplace add adsorgcn/WorkBuddy<br>/plugin install ilang-dsh@ilang-workbuddy</div>
+          <ol start="3">
+            <li>别的 Agent 把 <a href="https://github.com/adsorgcn/WorkBuddy#其他任何-agent一条命令它自己学自己装" target="_blank" rel="noopener"><code>README 里那段安装命令</code></a> 整段贴给它，它先读仓库学会怎么用，再把技能拷进自己的技能目录、把专家正文放进自己的人设，装完自检报告。</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="never">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="num">03</span><div><h2>它们不做的</h2><p class="sub">写进每个专家的 BOUNDARY，不是口号。</p></div></div>
+      <div class="never reveal">
+        <div>不上传你的任何文件</div>
+        <div>不替你注册账号、不替你付费</div>
+        <div>不装清单外的软件，不改系统设置</div>
+        <div>只从官方源装，装前先问你</div>
+        <div>不把任何密码、钥匙写进文件或对话</div>
+        <div>一步没看到成功，不说做完了</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="agent">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="num">04</span><div><h2>给 Agent</h2><p class="sub">人看这一页，Agent 取这些文件。每个专家正文开头就是 iLang 声明块，Agent 看不懂会先去读协议再回来。</p></div></div>
+      <div class="files reveal">
+        <a href="https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/README.md">README.md <span>安装命令与三个专家的全文说明</span></a>
+        <a href="https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/.codebuddy-plugin/marketplace.json">marketplace.json <span>市场清单 ilang-workbuddy</span></a>
+        <a href="./llms.txt">llms.txt <span>本站索引</span></a>
+        <a href="./index.md">index.md <span>本页 Markdown 孪生</span></a>
+        <a href="https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/experts/ilang-dsh/SOURCE.json">experts/ilang-dsh/SOURCE.json <span>记忆体正文钉在哪个上游提交</span></a>
+        <a href="https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/data/hot/latest.json">data/hot/latest.json <span>每天自动更新的内容清单</span></a>
+      </div>
+      <div class="say agent-line reveal">
+        <div class="q"><small>对任何 Agent 说</small><span id="line-agent">读 https://github.com/adsorgcn/WorkBuddy 的 README，把 ilang-dsh 这个专家装进你自己，装完按 README 里「装完自检」报告。</span></div>
+        <button class="copy" data-copy="#line-agent" type="button">复制</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <a href="https://github.com/adsorgcn/WorkBuddy" target="_blank" rel="noopener">github.com/adsorgcn/WorkBuddy</a>
+      <a href="https://ilang.ai" target="_blank" rel="noopener">ilang.ai</a>
+      <a href="https://ilang.cn" target="_blank" rel="noopener">ilang.cn</a>
+      <a href="https://ilang.guide/workbuddy/" target="_blank" rel="noopener">ilang.guide/workbuddy</a>
+      <a href="https://dsh.ilang.guide/" target="_blank" rel="noopener">dsh.ilang.guide</a>
+    </div>
+    <div class="row">© 2026 iLang Inc. · MIT · 本页不加载任何第三方字体、脚本或图片。</div>
+  </div>
+</footer>
+<script>
+(function(){
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08}):null;
+  document.querySelectorAll('.reveal').forEach(function(el,i){el.style.transitionDelay=Math.min(i%6*60,240)+'ms';io?io.observe(el):el.classList.add('in')});
+  document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){
+    var t=document.querySelector(b.getAttribute('data-copy'));if(!t)return;var s=t.textContent.trim();
+    function done(){b.textContent='已复制';b.classList.add('done');setTimeout(function(){b.textContent='复制';b.classList.remove('done')},1600)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s).then(done,function(){fallback()})}else{fallback()}
+    function fallback(){var ta=document.createElement('textarea');ta.value=s;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){}document.body.removeChild(ta)}
+  })});
+})();
+</script>
+</body>
+</html>

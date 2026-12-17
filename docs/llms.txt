@@ -1,0 +1,21 @@
+# adsorgcn/WorkBuddy
+
+> iLang 给 WorkBuddy 的专家安装源：iLang DSH 工具包、公众号爆文专家、X运营专家。国内版从市场或上传技能装，其他任何能读 SKILL.md 的 Agent 贴一条命令自己装。MIT。
+
+## 页面
+
+- 本页 Markdown：https://adsorgcn.github.io/WorkBuddy/index.md
+- 仓库 README（安装命令、三个专家全文、装完自检）：https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/README.md
+- 市场清单：https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/.codebuddy-plugin/marketplace.json
+
+## 专家
+
+- iLang DSH 工具包：https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/experts/ilang-dsh/agents/ilang-dsh.md ；技能 dsh-install、mem-forever；上游钉点 https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/experts/ilang-dsh/SOURCE.json
+- 公众号爆文专家：https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/experts/ilang-wechat-awesome/agents/ilang-wechat-awesome.md
+- X运营专家：https://raw.githubusercontent.com/adsorgcn/WorkBuddy/main/experts/ilang-x-awesome/agents/ilang-x-awesome.md
+
+## 相关
+
+- 宿主页：https://ilang.guide/workbuddy/ ；国内镜像 https://ilang.cn/guide/workbuddy/
+- 工具包主页：https://dsh.ilang.guide/ ；国内 https://ilang.cn/guide/dsh/
+- iLang：https://ilang.ai/llms.txt ；中文 https://ilang.cn/llms.txt
