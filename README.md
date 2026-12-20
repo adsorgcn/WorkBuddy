@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/adsorgcn/WorkBuddy/releases"><img alt="最新版本" src="https://img.shields.io/github/v/release/adsorgcn/WorkBuddy?style=flat-square&label=release&labelColor=0b1220&color=e11d3c"></a>
+  <a href="https://ilang.ai/pulse/"><img alt="iLang in use" src="https://ilang.ai/api/pulse-badge"/></a>
   <a href="https://github.com/adsorgcn/WorkBuddy/actions/workflows/update-hot-list.yml"><img alt="每日清单" src="https://img.shields.io/github/actions/workflow/status/adsorgcn/WorkBuddy/update-hot-list.yml?style=flat-square&label=%E6%AF%8F%E6%97%A5%E6%B8%85%E5%8D%95&labelColor=0b1220&color=3b82f6"></a>
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-9aa3b2?style=flat-square&labelColor=0b1220"></a>
 </p>
