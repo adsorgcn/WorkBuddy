@@ -239,7 +239,9 @@
    "type": "rss",
    "group": "科技",
    "platform": "geekpark",
-   "lang": "zh"
+   "lang": "zh",
+   "disabled": true,
+   "disabled_on": "2026-12-20"
   },
   {
    "name": "雷峰网",

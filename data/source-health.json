@@ -9,11 +9,11 @@
  },
  "量子位": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "InfoQ 中文": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "橘鸦AI早报": {
   "fails": 7,
@@ -21,79 +21,79 @@
  },
  "Readhub": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "阮一峰周刊": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "知乎热榜": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "百度热搜": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "百度热搜直连": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "B站热门": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "头条热榜": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "澎湃热榜": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "贴吧热议": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "参考消息": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 微博": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 抖音": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 掘金": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 虎扑": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 财联社热门": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "金十快讯": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "36氪快讯": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "IT之家": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "钛媒体": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "华尔街见闻快讯": {
   "fails": 7,
@@ -101,143 +101,143 @@
  },
  "新浪科技": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "爱范儿": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "极客公园": {
-  "fails": 6,
+  "fails": 7,
   "last_ok": "2026-12-13"
  },
  "雷峰网": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "cnBeta": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "Solidot": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "开源中国": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "少数派": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "人人都是产品经理": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "小众软件": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "V2EX 热门": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "HelloGitHub": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "HN 中文": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "Product Hunt 中文": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "BestBlogs": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 联合早报": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 酷安": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow MKTNews 快讯": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 懂球帝": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 卫星通讯社": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 远景论坛 Win11": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 雪球 热门股票": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 格隆汇": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 法布财经 快讯": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow Github Today": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "TechCrunch": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "The Verge": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "Ars Technica": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "MIT Technology Review": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "BBC Technology": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "Wired": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "The Information": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "Lobsters": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "Product Hunt": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "Google News AI（英文）": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "VentureBeat AI": {
   "fails": 7,
@@ -245,106 +245,106 @@
  },
  "OpenAI News": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "Reddit r/artificial": {
   "fails": 7,
   "last_ok": "2026-11-17"
  },
  "arXiv cs.AI": {
-  "fails": 0,
+  "fails": 1,
   "last_ok": "2026-12-19"
  },
  "ITmedia AI+（日文）": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "Yahoo Japan 热门（日文）": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NHK 主要（日文）": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "韩联社（英文）": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "Google Trends 美国": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "Google Trends 英国": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "Google Trends 新加坡": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "Google Trends 日本": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "Google Trends 韩国": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "Google Trends 台湾": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "Google Trends 香港": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 牛客": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 凤凰网": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 虫部落 最新": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 豆瓣": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow Steam": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 腾讯新闻 综合早报": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow Freebuf": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 腾讯视频 热搜榜": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 爱奇艺 热播榜": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 靠谱新闻": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow 华尔街见闻 最新": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  },
  "NewsNow AIHOT": {
   "fails": 0,
-  "last_ok": "2026-12-19"
+  "last_ok": "2026-12-20"
  }
 }
