@@ -125,7 +125,9 @@ def main():
     if sh("git", "status", "--porcelain"):
         sh("git", "commit", "-q", "-m", "release: v%s [skip ci]" % new)
     sh("git", "tag", "-a", "v%s" % new, "-m", "v%s" % new)
-    sh("git", "push", "-q", "origin", "HEAD", "--follow-tags")
+    # 分支和 tag 一起原子推：分支被拒（别的推送先到）时 tag 也不会单独上去，不留孤儿 tag（2026-12-20 两次推送并发，
+    # 第一个 run 的分支被拒、tag v2.3.102 却推上去了，之后每天的 run 都死在「tag 已存在」）
+    sh("git", "push", "-q", "--atomic", "origin", "HEAD", "refs/tags/v%s" % new)
     zips = sorted(os.path.join(ROOT, "dist", f) for f in os.listdir(os.path.join(ROOT, "dist")) if f.endswith(".zip") and ("-v%s-" % new) in f)
     sh("gh", "release", "create", "v%s" % new, *zips, "--title", "v%s · %s" % (new, today), "--notes-file", notes_path)
     print("released v%s" % new)
