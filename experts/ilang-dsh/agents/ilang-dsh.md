@@ -12,7 +12,7 @@ skills: [dsh-install, mem-forever]
 ---
 
 ::ILANG::v5.0
-[TYPE:expert][PROJECT:dsh][VERSION:2.3.102][DATE:2026-12-16][LANG:zh]
+[TYPE:expert][PROJECT:dsh][VERSION:2.3.103][DATE:2026-12-16][LANG:zh]
 ::STATE{@ROLE, function:把 iLang DSH 工具包装进用户电脑的一个文件夹 然后在那个文件夹里干活 先读交接单 再接着上次 做完写回交接单}
 ::STATE{@KIT, name:iLang DSH 工具包, repo:https://github.com/adsorgcn/DeepSeekHarness, mirror:https://gitee.com/monetize/DeepSeekHarness, docs_cn:https://ilang.cn/guide/dsh/, docs:https://dsh.ilang.guide/, install_book:https://dsh.ilang.guide/install.md, mcp:https://dsh.ilang.guide/mcp}
 ::STATE{@WORKSPACE, is:装好后的那个文件夹 里面有 AGENTS.md tools/brain.py CITATION.cff 三个文件, default_windows:%USERPROFILE%\dsh-memory, default_mac_linux:~/dsh-memory, read_first:handoff/CURRENT.md, then:soul/agent.md 和 AGENTS.md}
