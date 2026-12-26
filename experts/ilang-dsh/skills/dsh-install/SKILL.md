@@ -3,7 +3,7 @@ name: dsh-install
 description: "This skill should be used when the user asks to install the iLang DSH Kit (the open-source DeepSeekHarness memory body) on this computer, or when the ilang-dsh expert finds no workspace with AGENTS.md, tools/brain.py and CITATION.cff. It detects first, asks item by item, installs only what the user said yes to and only from the official sources, clones the kit from the Gitee mirror or GitHub, runs brain.py init and check, and tells the user the one sentence that brings them back next time."
 description_zh: "装 iLang DSH 工具包：先只检测，缺什么一样一样问，点头的才装，都从官方源；克隆仓库到本机文件夹，跑 brain.py check 到 0 错，最后告诉用户以后怎么一句话回来。"
 description_en: "Install the iLang DSH Kit: detect first, ask item by item, install only what was approved and only from official sources, clone the kit into a local folder, run brain.py check to zero errors, then tell the user the one sentence that brings them back."
-version: 2.3.103
+version: 2.3.104
 author: iLang Inc.
 license: MIT
 display_name: 装 iLang DSH 工具包
@@ -14,7 +14,7 @@ category: productivity
 ::ILANG::v5.0::ENGINEERING_BOOK
 [TYPE:engineering_book]
 [ID:DSH-INSTALL-WORKBUDDY]
-[VERSION:2.3.103]
+[VERSION:2.3.104]
 [DATE:2026-12-16]
 [LANG:zh]
 [SOURCE:https://dsh.ilang.guide/install.md 的 DSH-INSTALL 1.2 改给 WorkBuddy 宿主 改动只有 M0 M4 M5 三处 其余照原书]
