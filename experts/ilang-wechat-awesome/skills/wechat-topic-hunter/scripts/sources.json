@@ -239,9 +239,7 @@
    "type": "rss",
    "group": "科技",
    "platform": "geekpark",
-   "lang": "zh",
-   "disabled": true,
-   "disabled_on": "2026-12-20"
+   "lang": "zh"
   },
   {
    "name": "雷峰网",
@@ -249,7 +247,9 @@
    "type": "rss",
    "group": "科技",
    "platform": "leiphone",
-   "lang": "zh"
+   "lang": "zh",
+   "disabled": true,
+   "disabled_on": "2026-12-31"
   },
   {
    "name": "cnBeta",
