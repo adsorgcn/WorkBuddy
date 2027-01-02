@@ -1,196 +1,198 @@
-# 今日内容清单 · 2027-01-01
+# 今日内容清单 · 2027-01-02
 
 需求侧：今天各平台在聊什么，80 个源（中、英、日、韩），每天早上自动拉一次，机器生成。供给侧（公众号上这些题读了多少、爆没爆）用你自己的 wxrank key 查，两边对上才是题。机器可读版 `data/hot/latest.json`。「几个平台」是按标题相似度合并出来的候选数，不是核实过的同一事件，成员标题都列着，自己核。
 
 ## 多个平台同时在聊（20 组，按标题相似度合并的候选，成员标题在下面，自己核）
 
-- **[6 个平台]** 法院裁定：恒大地产集团破产（百度热搜） https://m.baidu.com/s?word=%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%EF%BC%9A%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E9%9B%86%E5%9B%A2%E7%A0%B4%E4%BA%A7&sa=fyb_news
-    - 头条热榜：法院裁定恒大地产集团破产 https://www.toutiao.com/trending/7725624267743694387/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725624267743694387%22%2C%22hot_board_impr_id%22%3A%22202701011059266B786FF126765DF4723E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E9%9B%86%E5%9B%A2%E7%A0%B4%E4%BA%A7%22%7D&rank=&style_id=40132&topic_id=7725624267743694387
-    - 36氪快讯：法院裁定：恒大地产集团破产 https://www.36kr.com/newsflashes/4136831724709639
-    - NewsNow 联合早报：评论：广州中院裁定恒大地产集团破产 https://www.zaochenbao.com/news/opinion/202701/0188115.html
-    - NewsNow 靠谱新闻：广州中院裁定宣告恒大地产集团破产 https://kaopu.news/story/2027-01-01/guangzhou-court-declares-evergrande-property-bankrupt-fba363?utm_source=rss&utm_medium=feed
-    - NewsNow 华尔街见闻 最新：广州中院裁定：恒大地产集团破产 https://wallstreetcn.com/articles/3789362
-- **[3 个平台]** 印控克什米尔地区发生雪崩致65人死亡（NewsNow 联合早报） https://www.zaochenbao.com/news/politics/202612/3188104.html
-    - NewsNow 卫星通讯社：印控克什米尔地区雪崩已致超65人死亡 https://sputniknews.cn/20270101/1074908497.html
-    - NewsNow 腾讯新闻 综合早报：印控克什米尔地区雪崩事故已致至少65人死亡 https://view.inews.qq.com/a/20261231A0E5M600
-- **[3 个平台]** 听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？（知乎热榜） https://api.zhihu.com/questions/2122045653853409331
-    - 澎湃热榜：视频丨国家主席习近平发表二〇二七年新年贺词 https://www.thepaper.cn/newsDetail_forward_34826298
-    - NewsNow 财联社热门：国家主席习近平发表二〇二七年新年贺词 https://www.cls.cn/detail/2578821
+- **[4 个平台]** 消息称以色列试图刺杀伊朗最高领袖，伊朗方面表示已向敌方目标发射导弹，本轮冲突可能会持续多久？（知乎热榜） https://api.zhihu.com/questions/2122599232750347990
+    - 贴吧热议：以色列试图刺杀伊朗最高领袖 https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28390296&topic_name=%E4%BB%A5%E8%89%B2%E5%88%97%E8%AF%95%E5%9B%BE%E5%88%BA%E6%9D%80%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96
+    - NewsNow 微博：以色列试图刺杀伊朗最高领袖 https://s.weibo.com/weibo?q=%23%E4%BB%A5%E8%89%B2%E5%88%97%E8%AF%95%E5%9B%BE%E5%88%BA%E6%9D%80%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%23&t=31&band_rank=10&Refer=top
+    - NewsNow 抖音：以色列试图刺杀伊朗最高领袖 https://www.douyin.com/hot/2853104
+- **[4 个平台]** 美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？（知乎热榜） https://api.zhihu.com/questions/2122273599398614875
+    - 百度热搜：美国对伊朗发动新一轮大规模空袭 https://m.baidu.com/s?word=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E6%96%B0%E4%B8%80%E8%BD%AE%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD&sa=fyb_news
+    - 贴吧热议：美国对伊朗发动大规模空袭 https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28390293&topic_name=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD
+    - NewsNow 微博：美国对伊朗发动大规模空袭 https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD%23&t=31&band_rank=4&Refer=top
+- **[3 个平台]** iran（Google Trends 新加坡） https://trends.google.com/trending/rss?geo=SG
+    - Google Trends 韩国：iran https://trends.google.com/trending/rss?geo=KR
+    - Google Trends 香港：iran https://trends.google.com/trending/rss?geo=HK
+- **[3 个平台]** 安徽卫视跨年晚会全员AI？平台制作，主持人演员观众均为AI生成（澎湃热榜） https://www.thepaper.cn/newsDetail_forward_34833005
+    - NewsNow 抖音：安徽卫视跨年全员AI https://www.douyin.com/hot/2852486
+    - NewsNow 联合早报：中国AI跨年晚会节目 主持人演员观众都是AI https://www.zaochenbao.com/news/china/202701/0288169.html
+- **[3 个平台]** 元旦假期多个热门景点“首日即高峰”（百度热搜） https://m.baidu.com/s?word=%E5%85%83%E6%97%A6%E5%81%87%E6%9C%9F%E5%A4%9A%E4%B8%AA%E7%83%AD%E9%97%A8%E6%99%AF%E7%82%B9%E2%80%9C%E9%A6%96%E6%97%A5%E5%8D%B3%E9%AB%98%E5%B3%B0%E2%80%9D&sa=fyb_news
+    - 澎湃热榜：元旦假期多个热门景点“首日即高峰”，一万余名游客登顶泰山共迎新年第一缕阳光 https://www.thepaper.cn/newsDetail_forward_34834344
+    - NewsNow 腾讯新闻 综合早报：元旦假期多个热门景点“首日即高峰” https://view.inews.qq.com/a/20270101A0EYR400
+- **[3 个平台]** 手机国补退出后，部分机型降价千元，如何看待这一现象?（知乎热榜） https://api.zhihu.com/questions/2122291834911208614
+    - 百度热搜：国补退出后部分手机降价千元 https://m.baidu.com/s?word=%E5%9B%BD%E8%A1%A5%E9%80%80%E5%87%BA%E5%90%8E%E9%83%A8%E5%88%86%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E5%8D%83%E5%85%83&sa=fyb_news
+    - 爱范儿：早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝 https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign
 - **[3 个平台]** 新年启新程 开篇先清朗（百度热搜） https://m.baidu.com/s?word=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B+%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97&sa=fyb_news
-    - 头条热榜：新年启新程 开篇先清朗 https://www.toutiao.com/trending/7725454156101697599/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725454156101697599%22%2C%22hot_board_impr_id%22%3A%22202701011059266B786FF126765DF4723E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B+%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97%22%7D&rank=&style_id=40132&topic_id=7725454156101697599
+    - 头条热榜：新年启新程 开篇先清朗 https://www.toutiao.com/trending/7725454156101697599/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725454156101697599%22%2C%22hot_board_impr_id%22%3A%2220270102104732B32CDC185A57FE73D513%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B+%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97%22%7D&rank=&style_id=40132&topic_id=7725454156101697599
     - NewsNow 抖音：新年启新程 开篇先清朗 https://www.douyin.com/hot/2850477
-- **[2 个平台]** pelicans vs lakers（Google Trends 新加坡） https://trends.google.com/trending/rss?geo=SG
-    - Google Trends 台湾：pelicans vs lakers https://trends.google.com/trending/rss?geo=TW
-- **[2 个平台]** 理想汽车：2026年12月交付41553辆（36氪快讯） https://www.36kr.com/newsflashes/4136939829110274
-    - IT之家：理想汽车 2026 年 12 月交付 41,553 辆、全年 409,264 辆，L6 获 2026 年度增程车型销冠 https://www.ithome.com/1/050/708.htm
-- **[2 个平台]** Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？（InfoQ 中文） https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article
-    - NewsNow AIHOT：Anthropic 说明两起 Claude 事件 https://aihot.news/items/i28iia4m5444kwaqjumrufpz0
-- **[2 个平台]** 2026年电影总票房超341亿元（澎湃热榜） https://www.thepaper.cn/newsDetail_forward_34831661
-    - 36氪快讯：2026年电影总票房超341亿元 https://www.36kr.com/newsflashes/4136926020708098
-- **[2 个平台]** 最高提速 58 倍：Blender 新开源引擎 Tambora 登场，33 秒出 624 帧高清动画（IT之家） https://www.ithome.com/1/050/706.htm
-    - NewsNow AIHOT：Blender 开源渲染引擎 Tambora 登场：动画渲染最高提速 58 倍 https://aihot.news/items/crywas1ck9mius7lun4hgkrp2
-- **[2 个平台]** 小鹏集团：2026年全年累计交付新车454897台（36氪快讯） https://www.36kr.com/newsflashes/4136909461432073
-    - IT之家：小鹏集团 2026 年 12 月交付新车 60,252 台、全年超 45.4 万台，月、季、年均创新高 https://www.ithome.com/1/050/705.htm
-- **[2 个平台]** Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks（The Information） https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks
-    - Google News AI（英文）：Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks - The Information https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmlJazJJYnUzUjJtSXF6b01TZFN5ZGIweDM3NzdmTDNRRUNVdkQ5MW54bUFjRk00ZUNTUDZRZ09QeFl5UGRTNFFtTmVvZnFQVlVmYkR5RXNXU0RIVmNxOUMwZ3hxX1dtNFdIZWc2cEM4eDNTWElUdlVpd0VUZkZFWUhaT0JMMkpvV0RIUGFTMXd3WUlMQzRDZ1liVTU3bnZTR0E?oc=5
-- **[2 个平台]** 阿曼湾一艘油轮遭到不明炮弹袭击（NewsNow 卫星通讯社） https://sputniknews.cn/20270101/1074909550.html
-    - NewsNow 法布财经 快讯：英国海事贸易行动办公室：一艘油轮报告称，船体左侧遭到不明炮弹袭击并发生爆炸。 https://www.fastbull.com/cn/fastshort/4390301_212_1
-- **[2 个平台]** SpaceX推出Grok 5测试版Grok Bot 首次回复速度提升约六成（cnBeta） https://www.cnbeta.com.tw/articles/tech/1593604.htm
-    - NewsNow AIHOT：SpaceXSI 推出 Grok 5 测试版：首次回复提速约 60% https://aihot.news/items/pldhxmfurkx7rikhay5kzpueu
-- **[2 个平台]** 天安门广场新年升旗仪式（百度热搜） https://m.baidu.com/s?word=%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA%E6%96%B0%E5%B9%B4%E5%8D%87%E6%97%97%E4%BB%AA%E5%BC%8F&sa=fyb_news
-    - B站热门：【完整版】2027年天安门广场第一场升国旗仪式 https://b23.tv/BV1Kt28zbEuA
-- **[2 个平台]** 特朗普禁止中国汽车进入美国市场（贴吧热议） https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28389891&topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA
-    - NewsNow 联合早报：特朗普禁中国车进入美国市场至少15年 商务部可无限期延长禁令 https://www.zaochenbao.com/news/politics/202701/0188111.html
-- **[2 个平台]** 2027年祝大家新年快乐！（NewsNow 酷安） https://www.coolapk.com/feed/75899078
-    - NewsNow 虫部落 最新：2027 年新年快乐 https://www.chongbuluo.com/thread-25700-1-1.html
+- **[2 个平台]** 特朗普称尚无法确认伊朗最高领袖生死（百度热搜） https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%B0%9A%E6%97%A0%E6%B3%95%E7%A1%AE%E8%AE%A4%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%94%9F%E6%AD%BB&sa=fyb_news
+    - 澎湃热榜：特朗普称尚无法确认伊朗最高领袖及革命卫队负责人是否死亡 https://www.thepaper.cn/newsDetail_forward_34838330
+- **[2 个平台]** scarlett johansson thriller streaming free（Google Trends 美国） https://trends.google.com/trending/rss?geo=US
+    - Google Trends 新加坡：scarlett johansson https://trends.google.com/trending/rss?geo=SG
+- **[2 个平台]** 孔明（Google Trends 台湾） https://trends.google.com/trending/rss?geo=TW
+    - Google Trends 香港：孔明 https://trends.google.com/trending/rss?geo=HK
+- **[2 个平台]** 从氛围编程到人肉代理：英国《卫报》教你读懂 AI 时代 40 个英文“流行语”（IT之家） https://www.ithome.com/1/050/871.htm
+    - NewsNow AIHOT：英国《卫报》整理 AI 时代 40 个英文流行语术语表 https://aihot.news/items/g0qrkj7122a9vafrg2p0n16wr
+- **[2 个平台]** 美众议员将提交针对特朗普的弹劾条款（澎湃热榜） https://www.thepaper.cn/newsDetail_forward_34837600
+    - NewsNow 凤凰网：美众议员：将提交针对特朗普的弹劾条款 https://news.ifeng.com/c/8zLnjSXWrDt
+- **[2 个平台]** AI 越强律师越忙，美国私营律所就业人数创近 40 年新高（IT之家） https://www.ithome.com/1/050/866.htm
+    - NewsNow AIHOT：AI 越强律师越忙，美国私营律所就业人数创近 40 年新高 https://aihot.news/items/fz7mpmkp66njjmfhaero4hoce
+- **[2 个平台]** 科技巨头将与美国会对峙最明确信号！民主党候任众议长呼吁暂停先进AI模型开发（NewsNow 华尔街见闻 最新） https://wallstreetcn.com/articles/3789381
+    - NewsNow AIHOT：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发 https://aihot.news/items/v0e7m3s21t5mizvl2yio7dgyd
+- **[2 个平台]** 直击美以对伊朗联合军事行动（百度热搜） https://m.baidu.com/s?word=%E7%9B%B4%E5%87%BB%E7%BE%8E%E4%BB%A5%E5%AF%B9%E4%BC%8A%E6%9C%97%E8%81%94%E5%90%88%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8&sa=fyb_news
+    - NewsNow 靠谱新闻：美以重启对伊朗联合军事打击行动 https://kaopu.news/story/2027-01-01/us-israel-resume-strikes-iran-targets-1270f6?utm_source=rss&utm_medium=feed
 - **[2 个平台]** 伟大的长征（NewsNow 腾讯视频 热搜榜） https://v.qq.com/x/cover/mzc00200p1ilkw3.html
     - NewsNow 爱奇艺 热播榜：伟大的长征 https://www.iqiyi.com/v_1jm50v4hx7c.html
-- **[2 个平台]** 新浏览器 Ladybird 释出首个 Windows 版本（Solidot） https://www.solidot.org/story?sid=86302
-    - 开源中国：独立开源浏览器 Ladybird 发布 Windows 版本 https://www.oschina.net/news/504694/ladybird-windows-alpha
-- **[2 个平台]** 美相关法案将禁止中国汽车在美销售，外交部：强烈不满，坚决反对（澎湃热榜） https://www.thepaper.cn/newsDetail_forward_34823734
-    - NewsNow 腾讯新闻 综合早报：美法案禁止中国汽车在美销售，外交部坚决反对 https://view.inews.qq.com/a/20261231A0A6YL00
-- **[2 个平台]** DeepSeek 比Kimi 好在哪里？（知乎热榜） https://api.zhihu.com/questions/1885121338173289950
-    - 极客公园：实测Kimi Flash：定价与 DeepSeek 拉平，月之暗面补齐小模型缺口 http://www.geekpark.net/news/376140
+- **[2 个平台]** Anthropic误向反欺诈厂商共享数据，涉及Claude用户聊天标题与位置信息（NewsNow Freebuf） https://www.freebuf.com/articles/database/521450.html
+    - NewsNow 靠谱新闻：Anthropic误共享Claude数据给Sift https://kaopu.news/story/2027-01-01/anthropic-accidentally-shared-claude-data-with-sift-7f1f45?utm_source=rss&utm_medium=feed
+- **[2 个平台]** 长安汽车2026年交付255.39万辆（36氪快讯） https://www.36kr.com/newsflashes/4138259059975687
+    - NewsNow 靠谱新闻：零跑汽车2026年交付量首次突破百万辆 https://kaopu.news/story/2027-01-01/leapmotor-2026-deliveries-top-million-9b5630?utm_source=rss&utm_medium=feed
+- **[2 个平台]** 蔚来李斌发布新年全员信：2027年四季度纯电新车渗透率有望突破三分之二（36氪快讯） https://www.36kr.com/newsflashes/4138277215643138
+    - 新浪科技：蔚来李斌全员信：2027年将至少建设1000座换电站，第四季度纯电新车渗透率有望突破三分之二 https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcxpz9744838.shtml
+- **[2 个平台]** 中汽协会：坚决反对美《2026年网联汽车安全法案》成法（澎湃热榜） https://www.thepaper.cn/newsDetail_forward_34832630
+    - NewsNow 财联社热门：【早报】商务部发声！坚决反对美2026年网联汽车安全法案，将适时公布反制措施；美国白宫宣布对加拿大乘用车加征关税 https://www.cls.cn/detail/2579315
 
 ## AI（15 条，同一个源最多 3 条，72 小时内的在前、多平台优先、再按发布时间从新到旧，过期的垫底）
 
 | 题 | 源 | 平台数 | 发布时间 | 链接 |
 |---|---|---|---|---|
-| Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？ | InfoQ 中文 | 2 | 01-01 10:24 | https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article |
-| Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks | The Information | 2 | 01-01 08:18 | https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks |
-| Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议 | InfoQ 中文 | 1 | 01-01 18:00 | https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq?utm_source=rss&utm_medium=article |
-| Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning - Yahoo Finance | Google News AI（英文） | 1 | 01-01 10:43 | https://news.google.com/rss/articles/CBMimwFBVV95cUxPMXMwMncyUWEyMlY4UU5ybThxMjloV081NjFBTmpoVk12aFFiSzFPel80OEt4SWJfNVJIR2Q1ZVJBZXpUT2NBWWJVbnN5bjVadkw5THVUcElsaEF6ZmVMU2N6RDJCbWJnVnJjNUNEam5vQUVJTGMteXNlTlJXN2RlLWQ1U3Y0SUxWcG5yX1YwX1VHb08yRnFobEVqRQ?oc=5 |
-| Anthropic 工程负责人就隐私事件致歉 | NewsNow AIHOT | 1 | 01-01 10:24 | https://aihot.news/items/th0gh5mso7daz27hdl1hs9fve |
-| Grok 5 早期测试版发布：综合排名第 3，知识工作与 AI 研究居首 | NewsNow AIHOT | 1 | 01-01 10:03 | https://aihot.news/items/vd6dgv8nsio01uzd9s0oy975s |
-| Perplexity CLI 支持验证式编码循环 | NewsNow AIHOT | 1 | 01-01 10:00 | https://aihot.news/items/cbp5az3s08gpxp7g2sbhgm3md |
-| Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers - The New York Times | Google News AI（英文） | 1 | 01-01 09:24 | https://news.google.com/rss/articles/CBMifEFVX3lxTE1kVklUZ212UmpWMDBONjdjTXRtb2FVdlZhS0FqRkhtQVo2MXl5TUtOVFItbWxZbFpkZUJHRVVFSDRQaHljekczc29Ia0t1ZzlaZE5EMU5BelgwRGlHUTFzNk5GV0tEY2l3dVkwM2VDaVhXNnlmU2lLUGJCM08?oc=5 |
-| Why China is worried about AI’s encryption threat - Financial Times | Google News AI（英文） | 1 | 01-01 09:04 | https://news.google.com/rss/articles/CBMihAFBVV95cUxQcU5QRHJoUnZ2N3RZeGxTSHlTcTZHZnFDZjYyVDJndU9fR2FObk04NDJGN1R4cm11R0RrTENIODVIMjY4RWpWZExZcjJJVldPZXlTZE5tWjFUVFZfWkxLTHpFUl8tZlAtbHlHOXdUQUFoVGJvUHdueUVqWFZhZTZ2ZnlqSnA?oc=5 |
+| 从氛围编程到人肉代理：英国《卫报》教你读懂 AI 时代 40 个英文“流行语” | IT之家 | 2 | 01-02 09:50 | https://www.ithome.com/1/050/871.htm |
+| AI 越强律师越忙，美国私营律所就业人数创近 40 年新高 | IT之家 | 2 | 01-02 09:15 | https://www.ithome.com/1/050/866.htm |
+| Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」 | 量子位 | 2 | 12-31 21:41 | https://www.qbitai.com/2026/12/520317.html |
+| Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用 | InfoQ 中文 | 1 | 01-02 18:00 | https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article |
+| Gov.-elect Becerra faces pressure to prioritize AI safety as he prepares to take office - CBS News | Google News AI（英文） | 1 | 01-02 10:45 | https://news.google.com/rss/articles/CBMigwFBVV95cUxPS2wxV0ZWRjRYZU1KS0s3ZWxZeGJSQTBCR3lzbzBTRzA2LTNVd2ktMG9EZ29rQlh6R3liT3BMck41cEg1TW5zUVBwN1hyMWp3bkVNdDFBcmZQTlM3T1NIcDl5MF9sdDN4U0hjdmxnQVV2dTBQczNoQmNqeU5DcDhSeHc4UQ?oc=5 |
+| 人类自制科教视频时代结束 | NewsNow AIHOT | 1 | 01-02 10:15 | https://aihot.news/items/av4srp3hauboyezm8gdzyb05c |
+| Redwood Research 的 Buck Shlegeris 发布 2027 年 AI 宾果卡预测 | NewsNow AIHOT | 1 | 01-02 09:29 | https://aihot.news/items/z2evjg40ay9mfne4d9dej4hlg |
+| China Draft AI Law Could Force Destruction of Risky Models - Gizmodo | Google News AI（英文） | 1 | 01-02 09:08 | https://news.google.com/rss/articles/CBMiowFBVV95cUxNWGtMMGRxNUpQZk5GdWs2dnJfZzFjT3IwUmQ2R0MxaTFHSzFYbmFESW5zWHlMVnF2TFpENXY1QlozbXB1Y2FRZTBIaWEwOTdyTDFLUlZNSFpQclBycXBHNE1Fb19MSkFHeDBUb0o3Wl82V2hXaGRuRm1FYXQxYnBkNzNUc3ozOUNKQXRKXy02UW1iN25uS0FqZzBFNmdZeGp5RTUw?oc=5 |
+| xAI 澄清 Grok 模型使用条款 | NewsNow AIHOT | 1 | 01-02 09:01 | https://aihot.news/items/m6o91nywro7sy7k5yvi941mbk |
+| Thinking AI Is a Person Isn’t Just Weird—It’s Risky - WSJ | Google News AI（英文） | 1 | 01-02 09:00 | https://news.google.com/rss/articles/CBMiekFVX3lxTFBYV2llb01QQ1lUaTVlU241b0NES2ZIam9pUkRHbWN3bFNzYjUycmhBTWZFTjZtMXVVZzBQeFprRHRXWXQ3SlNOejdIbzBoUUhUREVSWENXdUxrRkNmZDZJYzcwdE8xTjZLcnl5Szk4QXhtWHd1cmhjVlZR?oc=5 |
+| 膨らむ“AIコスト“にご用心　「4つの問い」で分かるAI投資の判断軸とは | ITmedia AI+（日文） | 1 | 01-02 07:00 | https://www.itmedia.co.jp/business/articles/2701/02/news002.html |
+| 2027年を“AI実装元年”にできるか否かの分かれ道とは | ITmedia AI+（日文） | 1 | 01-02 04:00 | https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html |
+| 深入解析 Honeycomb 从 Lambda 函数向托管实例的转型 | InfoQ 中文 | 1 | 01-01 20:00 | https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL?utm_source=rss&utm_medium=article |
+| Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量 | InfoQ 中文 | 1 | 01-01 19:00 | https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article |
 | 図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック | ITmedia AI+（日文） | 1 | 01-01 07:00 | https://www.itmedia.co.jp/business/articles/2701/01/news005.html |
-| Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤 | InfoQ 中文 | 1 | 01-01 06:53 | https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article |
-| 200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了 | 量子位 | 1 | 12-31 11:41 | https://www.qbitai.com/2026/12/520277.html |
-| 威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地 | 量子位 | 1 | 12-31 11:16 | https://www.qbitai.com/2026/12/520260.html |
-| ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究 | ITmedia AI+（日文） | 1 | 12-31 11:00 | https://www.itmedia.co.jp/news/article/2612/31/2000004461/ |
-| PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す | ITmedia AI+（日文） | 1 | 12-31 09:00 | https://www.itmedia.co.jp/news/article/2612/31/2000004474/ |
 
 ## 科技（15 条，同一个源最多 3 条，72 小时内的在前、多平台优先、再按发布时间从新到旧，过期的垫底）
 
 | 题 | 源 | 平台数 | 发布时间 | 链接 |
 |---|---|---|---|---|
-| 最高提速 58 倍：Blender 新开源引擎 Tambora 登场，33 秒出 624 帧高清动画 | IT之家 | 2 | 01-01 10:15 | https://www.ithome.com/1/050/706.htm |
-| SpaceX推出Grok 5测试版Grok Bot 首次回复速度提升约六成 | cnBeta | 2 | 01-01 08:01 | https://www.cnbeta.com.tw/articles/tech/1593604.htm |
 | 新浏览器 Ladybird 释出首个 Windows 版本 | Solidot | 2 | 12-31 18:35 | https://www.solidot.org/story?sid=86302 |
-| 美政府五部门联合声明：AI 开始威胁现行密码体系，部分算法将提前 8 年淘汰 | Readhub | 1 | 01-01 10:52 | - |
-| 马斯克透露 Grok 5 迭代节奏 目标直指榜首位置 | Readhub | 1 | 01-01 10:52 | - |
-| 税务总局公布《非居民企业机构、场所企业所得税管理办法》 | Readhub | 1 | 01-01 10:27 | - |
-| 郎酒庄园光影秀改版启幕，内容叙事场景全面重塑 | 新浪科技 | 1 | 01-01 10:27 | https://finance.sina.com.cn/tech/2027-01-01/doc-inkhcakm9960264.shtml |
+| 1985 年的 40MHz “386 处理器”成功跑起 WinXP，光是装系统就要 12 小时 | IT之家 | 1 | 01-02 10:33 | https://www.ithome.com/1/050/880.htm |
+| 比亚迪乘用车 2026 年销量明细曝光：王朝元系列近 80 万辆，方程豹钛 7 超 29 万辆 | IT之家 | 1 | 01-02 10:29 | https://www.ithome.com/1/050/879.htm |
+| 九州风神 CG570 4F 海景房机箱上架：预装 4 把 ARGB 风扇、兼容 360mm 水冷，459 元 | IT之家 | 1 | 01-02 10:17 | https://www.ithome.com/1/050/878.htm |
+| 私自上传用户未提交代码？OpenAI回应 | 新浪科技 | 1 | 01-02 09:03 | https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkhffip9890213.shtml |
+| 李斌披露蔚来 2027 规划：多品牌新车及补能等多线推进 | Readhub | 1 | 01-02 08:47 | - |
+| 苹果 iPhone 18 标准版曝光；华强北二手 DDR4 内存价格跳水；马斯克称 Grok 5 正在高速进化｜极客早知道 | 极客公园 | 1 | 01-02 08:15 | http://www.geekpark.net/news/376246 |
+| Meta首席AI官就争议言论向员工道歉 | Readhub | 1 | 01-02 06:20 | - |
+| 2026 年可能是程序员停止手写代码的第一年 | Solidot | 1 | 01-01 23:07 | https://www.solidot.org/story?sid=86317 |
+| 英国对未成年人的终身禁烟令正式生效 | Solidot | 1 | 01-01 22:37 | https://www.solidot.org/story?sid=86316 |
+| 李斌发布新年全员信：第三代 ES6 年内上市 乐道二季度再推中大型 SUV | Readhub | 1 | 01-01 20:42 | - |
+| 网传尚界合作模式调整，客服回应：“尚界退出鸿蒙智行”消息并不属实 | 新浪科技 | 1 | 01-01 20:12 | https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcxqf5386660.shtml |
+| 掉进焦虑的泥潭怎么办？张朝阳：用价值观当绳子拽着爬出来 | 新浪科技 | 1 | 01-01 19:15 | https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcxpz9723779.shtml |
 | 科技爱好者周刊（第 425 期）：数学末日 | 阮一峰周刊 | 1 | 01-01 10:19 | http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html |
-| 广汽丰田 2026 年销量 660,106 辆，铂智品牌全年交付 118,236 辆 | IT之家 | 1 | 01-01 10:18 | https://www.ithome.com/1/050/707.htm |
-| 迅雷超级会员 12.9 元 / 月元旦直降，12T 网盘 + 每天 1000 次云添加 | IT之家 | 1 | 01-01 10:12 | https://www.ithome.com/1/050/703.htm |
 | SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁 | 极客公园 | 1 | 01-01 08:44 | http://www.geekpark.net/news/376244 |
-| 早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝 | 爱范儿 | 1 | 01-01 08:35 | https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign |
-| 刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖 | 爱范儿 | 1 | 01-01 07:50 | https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign |
-| 网传NS2版3D《超级马里奥》新作最早2027年6月亮相 | cnBeta | 1 | 01-01 07:06 | https://www.cnbeta.com.tw/articles/tech/1593612.htm |
-| 18岁男子与兄弟争用PS5后涉嫌在祖母家纵火被捕 | cnBeta | 1 | 01-01 07:06 | https://www.cnbeta.com.tw/articles/game/1593610.htm |
 
 ## 热榜（15 条，同一个源最多 3 条，72 小时内的在前、多平台优先、再按发布时间从新到旧，过期的垫底）
 
 | 题 | 源 | 平台数 | 发布时间 | 链接 |
 |---|---|---|---|---|
-| 法院裁定：恒大地产集团破产 | 百度热搜 | 6 | 01-01 09:41 | https://m.baidu.com/s?word=%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%EF%BC%9A%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E9%9B%86%E5%9B%A2%E7%A0%B4%E4%BA%A7&sa=fyb_news |
-| 印控克什米尔地区发生雪崩致65人死亡 | NewsNow 联合早报 | 3 | 12-31 22:50 | https://www.zaochenbao.com/news/politics/202612/3188104.html |
-| 听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？ | 知乎热榜 | 3 | 12-31 19:59 | https://api.zhihu.com/questions/2122045653853409331 |
+| 消息称以色列试图刺杀伊朗最高领袖，伊朗方面表示已向敌方目标发射导弹，本轮冲突可能会持续多久？ | 知乎热榜 | 4 | 01-02 07:44 | https://api.zhihu.com/questions/2122599232750347990 |
+| 美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？ | 知乎热榜 | 4 | 01-01 10:10 | https://api.zhihu.com/questions/2122273599398614875 |
+| 安徽卫视跨年晚会全员AI？平台制作，主持人演员观众均为AI生成 | 澎湃热榜 | 3 | 01-02 09:30 | https://www.thepaper.cn/newsDetail_forward_34833005 |
+| 元旦假期多个热门景点“首日即高峰” | 百度热搜 | 3 | 01-01 19:47 | https://m.baidu.com/s?word=%E5%85%83%E6%97%A6%E5%81%87%E6%9C%9F%E5%A4%9A%E4%B8%AA%E7%83%AD%E9%97%A8%E6%99%AF%E7%82%B9%E2%80%9C%E9%A6%96%E6%97%A5%E5%8D%B3%E9%AB%98%E5%B3%B0%E2%80%9D&sa=fyb_news |
+| 手机国补退出后，部分机型降价千元，如何看待这一现象? | 知乎热榜 | 3 | 01-01 11:23 | https://api.zhihu.com/questions/2122291834911208614 |
 | 新年启新程 开篇先清朗 | 百度热搜 | 3 | - | https://m.baidu.com/s?word=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B+%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97&sa=fyb_news |
-| 天安门广场新年升旗仪式 | 百度热搜 | 2 | 01-01 07:42 | https://m.baidu.com/s?word=%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA%E6%96%B0%E5%B9%B4%E5%8D%87%E6%97%97%E4%BB%AA%E5%BC%8F&sa=fyb_news |
-| 特朗普禁止中国汽车进入美国市场 | 贴吧热议 | 2 | 01-01 07:36 | https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28389891&topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA |
-| 2027年祝大家新年快乐！ | NewsNow 酷安 | 2 | 01-01 07:18 | https://www.coolapk.com/feed/75899078 |
-| 伟大的长征 | NewsNow 腾讯视频 热搜榜 | 2 | 01-01 00:00 | https://v.qq.com/x/cover/mzc00200p1ilkw3.html |
-| 美相关法案将禁止中国汽车在美销售，外交部：强烈不满，坚决反对 | 澎湃热榜 | 2 | 12-31 15:59 | https://www.thepaper.cn/newsDetail_forward_34823734 |
-| DeepSeek 比Kimi 好在哪里？ | 知乎热榜 | 2 | 12-30 11:22 | https://api.zhihu.com/questions/1885121338173289950 |
-| 跨年演唱会各卫视收视率 | NewsNow 微博 | 2 | - | https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%90%84%E5%8D%AB%E8%A7%86%E6%94%B6%E8%A7%86%E7%8E%87%23&t=31&band_rank=2&Refer=top |
-| 奥克兰FCvs阿德莱德联：酒井宏树、德弗里斯首发，穆尼斯、尤尔出战 | NewsNow 懂球帝 | 1 | 01-01 10:44 | https://www.dongqiudi.com/article/6799961 |
-| 韩媒：裴峻浩攻入赛季首球后，战西布朗冲击主力位置 | NewsNow 懂球帝 | 1 | 01-01 10:42 | https://www.dongqiudi.com/article/6799957 |
-| 76人官方体系内小尼尔森表现抢眼，或成对手关注目标 | NewsNow 懂球帝 | 1 | 01-01 10:40 | https://www.dongqiudi.com/article/6799955 |
-| 特朗普将提高加拿大汽车关税，加总理：将损害整个北美汽车业 | 澎湃热榜 | 1 | 01-01 10:21 | https://www.thepaper.cn/newsDetail_forward_34831660 |
+| 特朗普称尚无法确认伊朗最高领袖生死 | 百度热搜 | 2 | 01-02 10:42 | https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%B0%9A%E6%97%A0%E6%B3%95%E7%A1%AE%E8%AE%A4%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%94%9F%E6%AD%BB&sa=fyb_news |
+| 美众议员将提交针对特朗普的弹劾条款 | 澎湃热榜 | 2 | 01-02 09:47 | https://www.thepaper.cn/newsDetail_forward_34837600 |
+| 伟大的长征 | NewsNow 腾讯视频 热搜榜 | 2 | 01-02 00:00 | https://v.qq.com/x/cover/mzc00200p1ilkw3.html |
+| Anthropic误向反欺诈厂商共享数据，涉及Claude用户聊天标题与位置信息 | NewsNow Freebuf | 2 | 01-01 23:38 | https://www.freebuf.com/articles/database/521450.html |
+| 伊朗最高领袖地堡遭袭 | 头条热榜 | 2 | - | https://www.toutiao.com/trending/7726003268156919311/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227726003268156919311%22%2C%22hot_board_impr_id%22%3A%2220270102104732B32CDC185A57FE73D513%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E5%9C%B0%E5%A0%A1%E9%81%AD%E8%A2%AD%22%7D&rank=&style_id=40132&topic_id=7726003268156919311 |
+| 偷扫电脑、外传数据，Anthropic跨年夜道歉 | NewsNow 凤凰网 | 2 | - | https://news.ifeng.com/c/8zKrAAJuzJj |
+| 超级投资人｜“私市之王”单伟建：为什么我对中国未来有信心 | 澎湃热榜 | 1 | 01-02 10:47 | https://www.thepaper.cn/newsDetail_forward_34838371 |
+| 马德兴：新国奥一半是老面孔，新人来自三级职业联赛 | NewsNow 懂球帝 | 1 | 01-02 10:43 | https://www.dongqiudi.com/article/6802467 |
+| 主客表现：蒙扎近10个主场仅1平，AC米兰近10个客场5胜 | NewsNow 懂球帝 | 1 | 01-02 10:42 | https://www.dongqiudi.com/article/6802466 |
 
 ## 财经（15 条，同一个源最多 3 条，72 小时内的在前、多平台优先、再按发布时间从新到旧，过期的垫底）
 
 | 题 | 源 | 平台数 | 发布时间 | 链接 |
 |---|---|---|---|---|
-| 理想汽车：2026年12月交付41553辆 | 36氪快讯 | 2 | 01-01 10:25 | https://www.36kr.com/newsflashes/4136939829110274 |
-| 2026年电影总票房超341亿元 | 澎湃热榜 | 2 | 01-01 10:22 | https://www.thepaper.cn/newsDetail_forward_34831661 |
-| 小鹏集团：2026年全年累计交付新车454897台 | 36氪快讯 | 2 | 01-01 10:13 | https://www.36kr.com/newsflashes/4136909461432073 |
-| 阿曼湾一艘油轮遭到不明炮弹袭击 | NewsNow 卫星通讯社 | 2 | 01-01 08:11 | https://sputniknews.cn/20270101/1074909550.html |
-| “巴基斯坦防长称会采购歼-35”，国防部回应 | NewsNow 财联社热门 | 2 | - | https://www.cls.cn/detail/2578920 |
-| 小米汽车2026年交付量 | NewsNow 微博 | 2 | - | https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A62026%E5%B9%B4%E4%BA%A4%E4%BB%98%E9%87%8F%23&t=31&band_rank=5&Refer=top |
-| 美国弗吉尼亚州因网络攻击宣布进入紧急状态 特朗普称尚未决定是否再袭伊朗 ｜ 环球市场 | NewsNow 财联社热门 | 2 | - | https://www.cls.cn/detail/2579094 |
-| 美股三大指数集体收跌，Anthropic跌超5% | 36氪快讯 | 2 | - | https://www.36kr.com/newsflashes/4136827565614848 |
-| U.S. Energy Minister Wright: And this is only just beginning. | 金十快讯 | 1 | 01-01 10:52 | https://flash.jin10.com/detail/20270101105227599800 |
-| 美国能源部长赖特：而这一切才刚刚开始。 | 金十快讯 | 1 | 01-01 10:52 | https://flash.jin10.com/detail/20270101105223918800 |
-| 美国能源部长赖特：在特朗普总统的领导下，我们正在兑现承诺，释放美国能源潜力，提供价格实惠、可靠且充足的能源，增强国家安全，并推动经济繁荣。 | 金十快讯 | 1 | 01-01 10:52 | https://flash.jin10.com/detail/20270101105203487800 |
-| 印度央行行长表示，上市有助于改善企业治理，这对公共利益至关重要。 | NewsNow 法布财经 快讯 | 1 | 01-01 10:22 | https://www.fastbull.com/cn/fastshort/4390330_212_1 |
-| 由美国总统特朗普主导的委员会投票赞成修建一条连接林肯纪念堂与波托马克河的步道，作为改造华盛顿的努力之一。 | NewsNow 法布财经 快讯 | 1 | 01-01 10:21 | https://www.fastbull.com/cn/fastshort/4390329_1_1 |
-| Qunar: Tourist attractions see peak crowds on first day of New Year holiday | NewsNow MKTNews 快讯 | 1 | 01-01 10:19 | https://mktnews.net/flashDetail.html?id=01a2cf0b-6329-7772-a643-c903a8f6a7c4 |
-| 印度央行行长表示，金融体系能够抵御日益上升的网络威胁。 | NewsNow 法布财经 快讯 | 1 | 01-01 10:19 | https://www.fastbull.com/cn/fastshort/4390328_212_1 |
+| 科技巨头将与美国会对峙最明确信号！民主党候任众议长呼吁暂停先进AI模型开发 | NewsNow 华尔街见闻 最新 | 2 | 01-02 08:27 | https://wallstreetcn.com/articles/3789381 |
+| 长安汽车2026年交付255.39万辆 | 36氪快讯 | 2 | 01-01 21:41 | https://www.36kr.com/newsflashes/4138259059975687 |
+| 蔚来李斌发布新年全员信：2027年四季度纯电新车渗透率有望突破三分之二 | 36氪快讯 | 2 | 01-01 19:59 | https://www.36kr.com/newsflashes/4138277215643138 |
+| 中汽协会：坚决反对美《2026年网联汽车安全法案》成法 | 澎湃热榜 | 2 | 01-01 13:47 | https://www.thepaper.cn/newsDetail_forward_34832630 |
+| AI网络攻击席卷美国政府系统！已有五州宣布进入紧急状态 | NewsNow 财联社热门 | 2 | - | https://www.cls.cn/detail/2579285 |
+| 极氪：2026交付新车超38万辆，同比增长70.4% | 36氪快讯 | 2 | - | https://www.36kr.com/newsflashes/4137118957954823 |
+| 据纽约时报：美国总统特朗普承认，美国尚未发现任何证据表明伊朗曾试图获取其储存的约2万磅核材料。谈及这批核材料时，特朗普表示：“它被埋在地下。” | 金十快讯 | 1 | 01-02 10:47 | https://flash.jin10.com/detail/20270102104703078800 |
+| 据伊朗媒体：伊朗发布红色网络警报，以应对可能发生的网络安全事件。 | 金十快讯 | 1 | 01-02 10:46 | https://flash.jin10.com/detail/20270102104626280800 |
+| 伊朗最高国家安全委员会秘书雷扎伊：我们将给敌人以历史性、令人难忘的教训，让他们付出惨痛代价。 | 金十快讯 | 1 | 01-02 10:45 | https://flash.jin10.com/detail/20270102104534431800 |
+| 据沙特媒体哈达斯（Alhadath）援引伊朗媒体报道，伊朗最高国家安全委员会秘书副手阿里·巴盖里已身亡。 | NewsNow 法布财经 快讯 | 1 | 01-02 10:33 | https://www.fastbull.com/cn/fastshort/4390717_1_1 |
+| Saudi Civil Defense issued an alert warning of a possible threat in Al-Sulayyil Governorate, Riyadh Region. | NewsNow MKTNews 快讯 | 1 | 01-02 10:32 | https://mktnews.net/flashDetail.html?id=01a2d43d-b0f4-7772-a650-00a2cb4f256b |
+| Trump says he cannot confirm whether Iran's supreme leader and IRGC chief were killed | NewsNow MKTNews 快讯 | 1 | 01-02 10:31 | https://mktnews.net/flashDetail.html?id=01a2d43c-8bca-7772-a64f-fa18aa557c0a |
+| Iran’s Mehr News Agency reported that U.S. and Israeli strikes on Bandar Abbas in southern Iran killed four people. | NewsNow MKTNews 快讯 | 1 | 01-02 10:27 | https://mktnews.net/flashDetail.html?id=01a2d438-fbc5-7772-a64f-cdc0e7440ba2 |
+| 伊朗卫生部发言人：导弹击中了伊朗最大城市之一马什哈德的一家酒店及多处居民住宅。目前尚未有人员伤亡的确认消息。 | NewsNow 法布财经 快讯 | 1 | 01-02 10:27 | https://www.fastbull.com/cn/fastshort/4390715_1_1 |
+| 万斯：愿上帝保佑我们的军人。他们在各自的岗位上是世界上最出色的，他们的奉献精神激励着我们所有人。愿上帝保护并指引他们。 | NewsNow 法布财经 快讯 | 1 | 01-02 10:26 | https://www.fastbull.com/cn/fastshort/4390714_212_1 |
 
 ## 产品（15 条，同一个源最多 3 条，72 小时内的在前、多平台优先、再按发布时间从新到旧，过期的垫底）
 
 | 题 | 源 | 平台数 | 发布时间 | 链接 |
 |---|---|---|---|---|
-| Counter-Strike 2 | NewsNow Steam | 1 | 01-01 10:54 | https://store.steampowered.com/app/730/CounterStrike_2/ |
-| Dota 2 | NewsNow Steam | 1 | 01-01 10:54 | https://store.steampowered.com/app/570/Dota_2/ |
-| Path of Exile 2 | NewsNow Steam | 1 | 01-01 10:54 | https://steamcommunity.com/app/2694490 |
-| 三个办公 AI 的免费额度一对比还是workbuddy靠谱 | 人人都是产品经理 | 1 | 01-01 10:20 | https://www.woshipm.com/ai/6520710.html |
-| 货拉拉MOSS-基于Harness在数据开发AI Agent的落地实践 | 人人都是产品经理 | 1 | 01-01 09:44 | https://www.woshipm.com/ai/6520731.html |
-| 产品经理做到超低消耗Token的AI原生出海合规知识库？ | 人人都是产品经理 | 1 | 01-01 09:17 | https://www.woshipm.com/ai/6520662.html |
-| 每日赛博领鸡蛋（2026 圣诞特别版）1月1日 | 小众软件 | 1 | 01-01 08:14 | https://www.appinn.com/eggs-christmas-2026/ |
-| 总成为被排挤的人 | V2EX 热门 | 1 | 12-31 19:43 | https://www.v2ex.com/t/1269151 |
+| Counter-Strike 2 | NewsNow Steam | 1 | 01-02 10:28 | https://store.steampowered.com/app/730/CounterStrike_2/ |
+| Dota 2 | NewsNow Steam | 1 | 01-02 10:28 | https://store.steampowered.com/app/570/Dota_2/ |
+| Path of Exile 2 | NewsNow Steam | 1 | 01-02 10:28 | https://store.steampowered.com/app/2694490/Path_of_Exile_2/ |
+| 别奢望大盘回暖：2027年消费赛道的5个确定性 | 人人都是产品经理 | 1 | 01-02 10:27 | https://www.woshipm.com/it/6520861.html |
+| 把公司卖给 Pinterest 后，她又做了个帮人挑衣服的 AI，已有200万消费者用过 | 人人都是产品经理 | 1 | 01-02 09:37 | https://www.woshipm.com/chuangye/6520859.html |
+| 每日赛博领鸡蛋（2026 圣诞特别版）1月2日 | 小众软件 | 1 | 01-02 08:18 | https://www.appinn.com/eggs-christmas-2026/ |
+| 一个自动标注难词的 实时翻译字幕 app，送兑换码 | V2EX 热门 | 1 | 01-02 07:16 | https://www.v2ex.com/t/1269358 |
+| 昨天下班水杯没盖严，漏水导致 Macbook 进水了，今天找师傅到家维修花了 1850，靠谱吗？ | V2EX 热门 | 1 | 01-01 22:49 | https://www.v2ex.com/t/1269336 |
+| 复古 BASIC：在浏览器里重返 1991 年，写几行代码 | 小众软件 | 1 | 01-01 19:26 | https://www.appinn.com/qbasically/ |
+| 当AI碾过一切，什么会最先发芽 | 人人都是产品经理 | 1 | 01-01 18:37 | https://www.woshipm.com/ai/6520884.html |
+| 本周看什么 ｜ 最近值得一看的 9 部作品 | 少数派 | 1 | 01-01 17:00 | https://sspai.com/post/122079 |
+| idroid 跑 macos，当 mac mini 平替用怎么样？ | V2EX 热门 | 1 | 01-01 15:24 | https://www.v2ex.com/t/1269266 |
+| Unsloth 推出本地 AI 创作工作台：生成图片、视频、音乐，还能克隆声音 | 小众软件 | 1 | 01-01 13:47 | https://www.appinn.com/unsloth-creative-studio/ |
 | 新玩意 258｜少数派的编辑们最近买了啥？ | 少数派 | 1 | 12-31 18:29 | https://sspai.com/post/122084 |
-| 有必要 claude 吗？ | V2EX 热门 | 1 | 12-31 17:48 | https://www.v2ex.com/t/1269135 |
-| Ladybird（瓢虫）- 不用 Chromium，独立内核的开源浏览器：只开发网页浏览器，别的什么都不做。 | 小众软件 | 1 | 12-31 17:09 | https://www.appinn.com/ladybird-browser/ |
-| 紧急更新：网络硬件厂商 Ubiquiti 修复 10 个 UniFi OS 安全漏洞｜UBNT | 小众软件 | 1 | 12-31 17:01 | https://www.appinn.com/unifi-os-security-update-10-vulnerabilities/ |
 | 告别 2026，用这些数据回顾这一年 | 少数派 | 1 | 12-31 15:58 | https://sspai.com/post/121840 |
-| 怎么追一个刚失恋的女生 or 能去追吗？ | V2EX 热门 | 1 | 12-31 14:44 | https://www.v2ex.com/t/1269072 |
-| 城市漫游指南：在神户、在山与海之间散步 | 少数派 | 1 | 12-31 11:04 | https://sspai.com/post/121822 |
 
 ## 海外（15 条，同一个源最多 3 条，72 小时内的在前、多平台优先、再按发布时间从新到旧，过期的垫底）
 
 | 题 | 源 | 平台数 | 发布时间 | 链接 |
 |---|---|---|---|---|
-| 压在卢拉肩上的世界 | BestBlogs | 1 | 01-01 21:30 | https://www.bestblogs.dev/en/article/03e9b071f6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item |
-| 《大裂缝》，作者 Jordan Kisner | BestBlogs | 1 | 01-01 13:01 | https://www.bestblogs.dev/en/article/e1f803fee6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item |
-| Murror: Practice Care | Product Hunt | 1 | 01-01 10:57 | https://www.producthunt.com/products/murror |
-| Unsloth Creative Studio | Product Hunt | 1 | 01-01 10:56 | https://www.producthunt.com/products/unsloth |
-| 0security | Product Hunt | 1 | 01-01 10:54 | https://www.producthunt.com/products/0security |
-| Fil-C 分叉 | HN 中文 | 1 | 01-01 10:52 | https://fil-c.org/forks |
-| 年越し富士山登山 遭難男性を救助 | Yahoo Japan 热门（日文） | 1 | 01-01 10:51 | https://news.yahoo.co.jp/pickup/6608428?source=rss |
-| 早期现代哲学中的因果与认知 | BestBlogs | 1 | 01-01 10:46 | https://www.bestblogs.dev/en/article/d38e404c1a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item |
-| 福岡県の議会会計 県がチェックへ | Yahoo Japan 热门（日文） | 1 | 01-01 10:31 | https://news.yahoo.co.jp/pickup/6608425?source=rss |
-| 元日に妻子4人失った44歳 歌う今 | Yahoo Japan 热门（日文） | 1 | 01-01 10:13 | https://news.yahoo.co.jp/pickup/6608424?source=rss |
-| N. Korean leader touts 'pivotal breakthrough' in anti-air missile interception | 韩联社（英文） | 1 | 01-01 10:01 | https://en.yna.co.kr/view/AEN20270101001700315 |
-| 人们整天都在做什么？ | HN 中文 | 1 | 01-01 09:32 | https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ |
-| (2nd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales | 韩联社（英文） | 1 | 01-01 09:24 | https://en.yna.co.kr/view/AEN20270101001452320 |
-| Seven out of 10 S. Korean Ph.D. holders in U.S. unwilling to return home: survey | 韩联社（英文） | 1 | 01-01 09:21 | https://en.yna.co.kr/view/AEN20270101001600320 |
-| Ask HN: Claude 的好替代品？ | HN 中文 | 1 | 01-01 09:16 | https://news.ycombinator.com/item?id=51139409 |
+| Metal | Product Hunt | 1 | 01-02 10:47 | https://www.producthunt.com/products/metal-3 |
+| Hum | Product Hunt | 1 | 01-02 10:43 | https://www.producthunt.com/products/hum-9 |
+| Ask HN: 你在 2026 年发布了哪些隐藏的宝藏？ | HN 中文 | 1 | 01-02 10:36 | https://news.ycombinator.com/item?id=51144935 |
+| 俳優・徳永えり 第2子出産を報告 | Yahoo Japan 热门（日文） | 1 | 01-02 10:32 | https://news.yahoo.co.jp/pickup/6608532?source=rss |
+| Skope | Product Hunt | 1 | 01-02 10:31 | https://www.producthunt.com/products/skope-4 |
+| S. Korea ready to mobilize all resources amid fresh U.S.-Israeli strikes on Iran | 韩联社（英文） | 1 | 01-02 10:31 | https://en.yna.co.kr/view/AEN20270102001200320 |
+| U.S., Israel launch fresh strikes against Iran days after U.S. attack on Cuba | 韩联社（英文） | 1 | 01-02 10:26 | https://en.yna.co.kr/view/AEN20270102001100315 |
+| 速報・箱根 中大がトップで4区に | Yahoo Japan 热门（日文） | 1 | 01-02 10:22 | https://news.yahoo.co.jp/pickup/6608534?source=rss |
+| イラン攻撃 数日継続する見通し | Yahoo Japan 热门（日文） | 1 | 01-02 10:19 | https://news.yahoo.co.jp/pickup/6608531?source=rss |
+| 情侣间的哲学问题 | BestBlogs | 1 | 01-02 10:15 | https://www.bestblogs.dev/en/article/b8d891b610?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item |
+| S. Korea to hold meeting on nationals' safety amid U.S.-Israeli strikes on Iran | 韩联社（英文） | 1 | 01-02 10:15 | https://en.yna.co.kr/view/AEN20270102000900315 |
+| 周杰伦 ｜ PureHistory | BestBlogs | 1 | 01-02 10:00 | https://www.bestblogs.dev/en/article/48b0a710fc?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item |
+| 残阵马刺大胜奇才 | BestBlogs | 1 | 01-02 10:00 | https://www.bestblogs.dev/en/article/071b62c1a2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item |
+| 《Crusader Kings III》与 AI 的使用 | HN 中文 | 1 | 01-02 09:01 | https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ |
+| The synthesis of algorithmic systems (1966) | Lobsters | 1 | 01-02 08:23 | https://dl.acm.org/doi/10.1145/1283920.1283921 |
 
 ## 热搜词（15 条，同一个源最多 3 条，72 小时内的在前、多平台优先、再按发布时间从新到旧，过期的垫底）
 
 | 题 | 源 | 平台数 | 发布时间 | 链接 |
 |---|---|---|---|---|
-| pelicans vs lakers | Google Trends 新加坡 | 2 | 01-01 10:30 | https://trends.google.com/trending/rss?geo=SG |
-| 上田と女が吠える夜 占い | Google Trends 日本 | 1 | 01-01 10:50 | https://trends.google.com/trending/rss?geo=JP |
-| 井戸田潤 | Google Trends 日本 | 1 | 01-01 10:50 | https://trends.google.com/trending/rss?geo=JP |
-| 澤穂希 | Google Trends 日本 | 1 | 01-01 10:50 | https://trends.google.com/trending/rss?geo=JP |
-| nelly | Google Trends 美国 | 1 | 01-01 10:40 | https://trends.google.com/trending/rss?geo=US |
-| landman season 3 release date | Google Trends 美国 | 1 | 01-01 10:40 | https://trends.google.com/trending/rss?geo=US |
-| 黃美棋 | Google Trends 香港 | 1 | 01-01 10:40 | https://trends.google.com/trending/rss?geo=HK |
-| 鵜鶘對湖人 | Google Trends 香港 | 1 | 01-01 10:40 | https://trends.google.com/trending/rss?geo=HK |
-| new york times | Google Trends 美国 | 1 | 01-01 10:30 | https://trends.google.com/trending/rss?geo=US |
-| 侯漢廷 | Google Trends 台湾 | 1 | 01-01 10:30 | https://trends.google.com/trending/rss?geo=TW |
-| alex ferguson | Google Trends 新加坡 | 1 | 01-01 10:00 | https://trends.google.com/trending/rss?geo=SG |
-| 工資 | Google Trends 台湾 | 1 | 01-01 10:00 | https://trends.google.com/trending/rss?geo=TW |
-| 郭柏妍 | Google Trends 香港 | 1 | 01-01 10:00 | https://trends.google.com/trending/rss?geo=HK |
-| elon musk | Google Trends 新加坡 | 1 | 01-01 09:50 | https://trends.google.com/trending/rss?geo=SG |
-| 吳明鴻 | Google Trends 台湾 | 1 | 01-01 09:50 | https://trends.google.com/trending/rss?geo=TW |
+| iran | Google Trends 新加坡 | 3 | 01-02 10:20 | https://trends.google.com/trending/rss?geo=SG |
+| scarlett johansson thriller streaming free | Google Trends 美国 | 2 | 01-02 10:20 | https://trends.google.com/trending/rss?geo=US |
+| 孔明 | Google Trends 台湾 | 2 | 01-02 10:10 | https://trends.google.com/trending/rss?geo=TW |
+| 高校サッカー 選手権 テレビ放送 | Google Trends 日本 | 1 | 01-02 10:30 | https://trends.google.com/trending/rss?geo=JP |
+| reese witherspoon | Google Trends 英国 | 1 | 01-02 10:30 | https://trends.google.com/trending/rss?geo=GB |
+| bucks vs 76ers | Google Trends 新加坡 | 1 | 01-02 10:30 | https://trends.google.com/trending/rss?geo=SG |
+| 高速神戸駅 | Google Trends 日本 | 1 | 01-02 10:30 | https://trends.google.com/trending/rss?geo=JP |
+| 黃敏惠 | Google Trends 台湾 | 1 | 01-02 10:30 | https://trends.google.com/trending/rss?geo=TW |
+| collin murray boyles | Google Trends 美国 | 1 | 01-02 10:20 | https://trends.google.com/trending/rss?geo=US |
+| bradley cooper | Google Trends 美国 | 1 | 01-02 10:20 | https://trends.google.com/trending/rss?geo=US |
+| blue light card cyber attack | Google Trends 英国 | 1 | 01-02 10:20 | https://trends.google.com/trending/rss?geo=GB |
+| マクドナルド メニュー | Google Trends 日本 | 1 | 01-02 10:20 | https://trends.google.com/trending/rss?geo=JP |
+| 吳品叡 | Google Trends 台湾 | 1 | 01-02 10:10 | https://trends.google.com/trending/rss?geo=TW |
+| saeed jalili | Google Trends 英国 | 1 | 01-02 10:00 | https://trends.google.com/trending/rss?geo=GB |
+| 货币 | Google Trends 香港 | 1 | 01-02 10:00 | https://trends.google.com/trending/rss?geo=HK |
 
 ## 源的变动
 
@@ -214,4 +216,4 @@
   NON_GOALS: 替我定题 搬运原文 没报价就扣积分
 ```
 
-生成时间 2027-01-01 10:59。
+生成时间 2027-01-02 10:47。
